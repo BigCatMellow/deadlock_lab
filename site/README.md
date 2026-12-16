@@ -8,6 +8,9 @@ A standalone companion built from the same game knowledge with tools that neithe
 | Querying | **SQLite's WebAssembly build** in the browser; **FTS5** full-text index with porter stemming, prefix indexes and BM25 ranking | Hand-written substring matching |
 | Interface | **Svelte 5** (runes) compiled by **Vite** | Hand-written DOM code |
 | Offline | **Installable web app** (service worker precache, about 1.6 MB) | An 86 MB single HTML file |
+| Correctness | **TypeScript** (strict, checked by svelte-check). Row types are generated from the database schema, and every SQL statement lives in one typed module ([queries.ts](src/lib/queries.ts)) that a test runs against the real database | Plain JavaScript |
+| Data | **pydantic** contracts on the source JSON, plus SQLite foreign keys and CHECK constraints. [diff_db.py](data/diff_db.py) lists every changed fact between two data builds for review | Data read as-is |
+| Look | **Playwright screenshot comparison** of 4 views at desktop and phone width (`npm run visual`) | Manual review |
 
 What it does:
 - **Search** (Ctrl+K or /): an exact name first, then "For this need — suggestions", then ranked matches. It suggests names one edit away when nothing matches.
@@ -21,12 +24,18 @@ Not yet built: art, sounds, the draft helper, compare, playtest tracker, learn g
 
 Fresh, pre-registered set 4 ([details](../experiments/search-heldout/heldout-4/README.md)): the lab site found 14 of 40, against 10 for the testing fork. Both got 10/10 exact names first. The lab site showed 0 false positives against the fork's 1. Need queries: 4/30 (lab site) vs 0/30 (fork); wrong-only answers 1 vs 2. The whole offline app is about 1.6 MB, against the companion's 86 MB offline file. It is ready in about 0.4–0.5 s locally.
 
+## Do the checks earn their place?
+
+In a pre-registered experiment ([09](../experiments/defect-catch/README.md)), an independent agent planted 20 realistic bugs. The old checks caught 4. The new ones caught 11 of the 16 the old checks missed: screenshots 8, TypeScript 5, data contracts 3, query test 2. Two of the remaining misses led to new guards (a link check and a no-duplicate-build rule). The other three are logic or data values that no automatic check can judge.
+
 ## Build and check
 
 ```sh
 npm ci
 INCUMBENT=../../deadlock npm run data   # writes public/knowledge.sqlite from the pinned companion checkout
-INCUMBENT=../../deadlock npm test       # search unit tests and threat-rule parity with the companion checkout
+INCUMBENT=../../deadlock npm test       # search, query and threat-rule tests
+npm run check                           # TypeScript (svelte-check)
+npm run visual                          # screenshot comparison (npm run visual:update to accept a change)
 npx vite build                          # dist/
 python tests/browser_smoke.py dist      # real browser: search, team card, pages, 390 px, offline reload
 python tests/heldout_eval.py dist public/knowledge.sqlite ../experiments/search-heldout/queries.json

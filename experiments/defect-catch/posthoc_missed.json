@@ -1,0 +1,123 @@
+{
+ "summary": {
+  "n": 5,
+  "baseline_caught": 1,
+  "any_caught": 3,
+  "missed_by_baseline_caught_by_new": 1,
+  "missed_by_all": [
+   "m04",
+   "m06",
+   "m20"
+  ],
+  "per_layer": {
+   "pin": 2,
+   "data": 1,
+   "unit": 0,
+   "queries": 0,
+   "types": 0,
+   "build": 0,
+   "smoke": 1,
+   "visual": 0
+  },
+  "seconds": 168
+ },
+ "rows": [
+  {
+   "id": "m04",
+   "category": "logic",
+   "description": "The enemy picker silently refuses the sixth hero even though the button stays enabled, so a full enemy team can never be entered.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {}
+  },
+  {
+   "id": "m06",
+   "category": "logic",
+   "description": "Every ordinary item is marked 'limited' on its page and the genuinely limited items are not.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {}
+  },
+  {
+   "id": "m13",
+   "category": "ui",
+   "description": "Clicking an item in a hero's build goes to the home page instead of the item page.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": true,
+    "visual": false
+   },
+   "baseline_caught": true,
+   "new_caught": false,
+   "first_lines": {
+    "smoke": "3.13/site-packages/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n\n"
+   }
+  },
+  {
+   "id": "m18",
+   "category": "data",
+   "description": "Haze's core build lists Swift Striker twice and drops Burst Fire.",
+   "caught": {
+    "pin": true,
+    "data": true,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-3u4urq4a/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/heroes.json is not the pinned revision\n",
+    "data": "ze): 1 validation error for Hero | stages |   Value error, build lists the same item more than once: swift-striker [type=value_error, input_value=[{'label': 'Early foundat...t', 'infinite-rounds']}], input_type=list] |     For further information visit https://errors.pydantic.dev/2.13/v/value_error\n"
+   }
+  },
+  {
+   "id": "m20",
+   "category": "data",
+   "description": "Toxic Bullets is listed as a Spirit item instead of a Weapon item on the home page, item page and hero builds.",
+   "caught": {
+    "pin": true,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-3_75l7z8/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n"
+   }
+  }
+ ]
+}

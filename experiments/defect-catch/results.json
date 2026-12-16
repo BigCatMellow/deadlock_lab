@@ -1,0 +1,434 @@
+{
+ "summary": {
+  "n": 20,
+  "baseline_caught": 4,
+  "any_caught": 17,
+  "missed_by_baseline_caught_by_new": 11,
+  "missed_by_all": [
+   "m04",
+   "m06",
+   "m13",
+   "m18",
+   "m20"
+  ],
+  "per_layer": {
+   "pin": 6,
+   "data": 3,
+   "unit": 2,
+   "queries": 2,
+   "types": 5,
+   "build": 0,
+   "smoke": 3,
+   "visual": 8
+  },
+  "seconds": 681
+ },
+ "rows": [
+  {
+   "id": "m01",
+   "category": "logic",
+   "description": "Heroes with exactly 45% spirit (e.g. Ivy) no longer get the Spirit threat, so the team card stops recommending spirit defense against them.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": true,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": true,
+   "new_caught": false,
+   "first_lines": {
+    "unit": ".139369\n  type: 'test'\n  ...\n# Subtest: edge cases: FTS syntax, long and non-Latin input\nok 6 - edge cases: FTS syntax, long and non-Latin input\n  ---\n  duration_ms: 3.773182\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 5\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 486.889462\n"
+   }
+  },
+  {
+   "id": "m02",
+   "category": "logic",
+   "description": "The 'Against this team' card headlines the threat shared by the fewest enemies instead of the most common one.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": true
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:16] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:16] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:16] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m03",
+   "category": "logic",
+   "description": "'For this need' search suggestions list the weakest-scoring items first, so the best item for a need is often cut from the top three.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": true,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": true,
+    "visual": true
+   },
+   "baseline_caught": true,
+   "new_caught": true,
+   "first_lines": {
+    "unit": ".242356\n  type: 'test'\n  ...\n# Subtest: edge cases: FTS syntax, long and non-Latin input\nok 6 - edge cases: FTS syntax, long and non-Latin input\n  ---\n  duration_ms: 8.448435\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 5\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 559.003651\n",
+    "smoke": "\"stop their healing\"); assert r[0][0].startswith(\"For this need\") and \"Healbane\" in r[0][1], r\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: [['For this need \u2014 suggestions', ['Fortitude', 'Bullet Lifesteal', 'Extra Regen']]]\n",
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:41] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:41] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:28:41] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m04",
+   "category": "logic",
+   "description": "The enemy picker silently refuses the sixth hero even though the button stays enabled, so a full enemy team can never be entered.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {}
+  },
+  {
+   "id": "m05",
+   "category": "logic",
+   "description": "On hero pages the game plan is labelled 'When it goes wrong' and the counter advice is labelled 'Plan'.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": true
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "visual": "dex-x77aCJ3x.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:29:33] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:29:33] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:29:33] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m06",
+   "category": "logic",
+   "description": "Every ordinary item is marked 'limited' on its page and the genuinely limited items are not.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {}
+  },
+  {
+   "id": "m07",
+   "category": "naming",
+   "description": "The hero subtitle shows 'undefined' instead of the weapon class because the camelCase JSON key was used for the snake_case database column.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": true,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "types": "1797449400740 START \"/tmp/defect-3llssg19/site\"\n1797449400741 ERROR \"src/components/Hero.svelte\" 15:34 \"Property 'weaponClass' does not exist on type 'HeroRow'. Did you mean 'weapon_class'?\"\n1797449400750 COMPLETED 226 FILES 1 ERRORS 0 WARNINGS 1 FILES_WITH_PROBLEMS\n"
+   }
+  },
+  {
+   "id": "m08",
+   "category": "naming",
+   "description": "Opening any hero page throws an SQL error (no column i.color), so hero pages fail to render.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": true,
+    "types": false,
+    "build": false,
+    "smoke": true,
+    "visual": true
+   },
+   "baseline_caught": true,
+   "new_caught": true,
+   "first_lines": {
+    "queries": "runs and returns data\n  ---\n  duration_ms: 1.490236\n  type: 'test'\n  ...\n# Subtest: every query is exercised\nok 22 - every query is exercised\n  ---\n  duration_ms: 0.682636\n  type: 'test'\n  ...\n1..22\n# tests 22\n# suites 0\n# pass 21\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 256.867916\n",
+    "smoke": "es/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"h1:text('Wraith')\") to be visible\n\n",
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:32:05] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:32:05] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:32:05] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m09",
+   "category": "naming",
+   "description": "On item pages the build-stage name next to each hero is blank because the query does not return a 'stage' field.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": true,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "types": "1797449531510 START \"/tmp/defect-6afcb3q_/site\"\n1797449531511 ERROR \"src/components/Item.svelte\" 20:116 \"Property 'stage' does not exist on type '{ id: string; name: string; label: string; }'.\"\n1797449531512 COMPLETED 226 FILES 1 ERRORS 0 WARNINGS 1 FILES_WITH_PROBLEMS\n"
+   }
+  },
+  {
+   "id": "m10",
+   "category": "naming",
+   "description": "Every hero page breaks (the Hero component never receives its id) because the prop was renamed at the call site only.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": true,
+    "build": false,
+    "smoke": true,
+    "visual": true
+   },
+   "baseline_caught": true,
+   "new_caught": true,
+   "first_lines": {
+    "types": "1797449551440 START \"/tmp/defect-4rrohr0e/site\"\n1797449551441 ERROR \"src/App.svelte\" 37:45 \"Object literal may only specify known properties, and '\\\"heroId\\\"' does not exist in type '$$ComponentProps'.\"\n1797449551442 COMPLETED 226 FILES 1 ERRORS 0 WARNINGS 1 FILES_WITH_PROBLEMS\n",
+    "smoke": "es/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"h1:text('Wraith')\") to be visible\n\n",
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:34:14] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:34:14] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:34:14] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m11",
+   "category": "naming",
+   "description": "Stopwords are no longer filtered, so natural-language searches must match filler words like 'for' or 'their' and lose their need suggestions and full-text matches.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": true,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "types": "1797449661767 START \"/tmp/defect-_6cpj8mn/site\"\n1797449661769 ERROR \"src/lib/search.ts\" 7:35 \"Property 'stopwords' does not exist on type '{ source: string; words: string[]; }'.\"\n1797449661770 COMPLETED 226 FILES 1 ERRORS 0 WARNINGS 1 FILES_WITH_PROBLEMS\n"
+   }
+  },
+  {
+   "id": "m12",
+   "category": "ui",
+   "description": "The spirit segment of the hero build-mix bar is drawn in the vitality colour, so the bar misrepresents the hero's build.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": true,
+    "build": false,
+    "smoke": false,
+    "visual": true
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "types": "1797449689520 START \"/tmp/defect-vzvbmy4t/site\"\n1797449689521 WARNING \"src/components/Hero.svelte\" 41:95 \"Unused CSS selector \\\".mix .spirit\\\"\\nhttps://svelte.dev/e/css_unused_selector\"\n1797449689522 COMPLETED 226 FILES 0 ERRORS 1 WARNINGS 1 FILES_WITH_PROBLEMS\n",
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:35:11] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:35:11] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:35:11] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m13",
+   "category": "ui",
+   "description": "Clicking an item in a hero's build goes to the home page instead of the item page.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {}
+  },
+  {
+   "id": "m14",
+   "category": "ui",
+   "description": "The search results dropdown is visually hidden (clipped to 1px), so typing a query appears to do nothing.",
+   "caught": {
+    "pin": false,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": true
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:36:02] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:36:02] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:36:02] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m15",
+   "category": "data",
+   "description": "Extra Health's id is typo'd, so the 15 hero builds that reference 'extra-health' break the database build with foreign-key violations.",
+   "caught": {
+    "pin": true,
+    "data": true,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-1h6dl9if/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n",
+    "data": "ge 'Early foundations' names unknown item 'extra-health'\n  hero silver: build stage 'Early foundations' names unknown item 'extra-health'\n  hero victor: build stage 'Early foundations' names unknown item 'extra-health'\n  hero warden: build stage 'Early foundations' names unknown item 'extra-health'\n"
+   }
+  },
+  {
+   "id": "m16",
+   "category": "data",
+   "description": "Celestial Blessing gets tier 6, which is outside the 1-5 tier range, so the knowledge database cannot be built.",
+   "caught": {
+    "pin": true,
+    "data": true,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-i3rfgnx0/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n",
+    "data": "game data failed validation:\n  item #15 (celestial-blessing): 1 validation error for Item | tier |   Input should be less than or equal to 5 [type=less_than_equal, input_value=6, input_type=int] |     For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\n"
+   }
+  },
+  {
+   "id": "m17",
+   "category": "data",
+   "description": "Metal Skin loses its url field, so the database build fails and its Wiki link cannot be shown.",
+   "caught": {
+    "pin": true,
+    "data": true,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-4fxogwaq/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n",
+    "data": "game data failed validation:\n  item #91 (metal-skin): 1 validation error for Item | url |   Field required [type=missing, input_value={'id': 'metal-skin', 'nam...age.', 'limited': False}, input_type=dict] |     For further information visit https://errors.pydantic.dev/2.13/v/missing\n"
+   }
+  },
+  {
+   "id": "m18",
+   "category": "data",
+   "description": "Haze's core build lists Swift Striker twice and drops Burst Fire.",
+   "caught": {
+    "pin": true,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-joro00wr/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/heroes.json is not the pinned revision\n"
+   }
+  },
+  {
+   "id": "m19",
+   "category": "data",
+   "description": "Healbane no longer matches the 'Anti-heal' purpose and is no longer excluded from self-healing searches, so need searches recommend it wrongly.",
+   "caught": {
+    "pin": true,
+    "data": false,
+    "unit": false,
+    "queries": true,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": true
+   },
+   "baseline_caught": false,
+   "new_caught": true,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-x_9981_h/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n",
+    "queries": "runs and returns data\n  ---\n  duration_ms: 1.838351\n  type: 'test'\n  ...\n# Subtest: every query is exercised\nok 22 - every query is exercised\n  ---\n  duration_ms: 0.715065\n  type: 'test'\n  ...\n1..22\n# tests 22\n# suites 0\n# pass 21\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 298.986936\n",
+    "visual": " /registerSW.js HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:38:03] \"GET /knowledge.sqlite HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:38:03] \"GET /icon.svg HTTP/1.1\" 200 -\n[WebServer] 127.0.0.1 - - [16/Dec/2026 14:38:03] \"GET /assets/sqlite3-1OfyVWLO.wasm HTTP/1.1\" 200 -\n"
+   }
+  },
+  {
+   "id": "m20",
+   "category": "data",
+   "description": "Toxic Bullets is listed as a Spirit item instead of a Weapon item on the home page, item page and hero builds.",
+   "caught": {
+    "pin": true,
+    "data": false,
+    "unit": false,
+    "queries": false,
+    "types": false,
+    "build": false,
+    "smoke": false,
+    "visual": false
+   },
+   "baseline_caught": false,
+   "new_caught": false,
+   "first_lines": {
+    "pin": "Traceback (most recent call last):\n  File \"/tmp/defect-brewxono/site/data/build_db.py\", line 26, in <module>\n    assert blob(p) == sha, f\"{p} is not the pinned revision\"\n           ^^^^^^^^^^^^^^\nAssertionError: src/data/items.json is not the pinned revision\n"
+   }
+  }
+ ]
+}

@@ -30,6 +30,13 @@ try:
             r = rows("stop their healing"); assert r[0][0].startswith("For this need") and "Healbane" in r[0][1], r
             r = rows("healbaine"); assert r[-1][0] == "Did you mean" and "Healbane" in r[-1][1], r
             box.fill("wraith"); box.press("Enter"); pg.wait_for_selector("h1:text('Wraith')"); assert "#/hero/wraith" in pg.url
+            for start in ("#/hero/wraith", "#/item/extra-health"):  # every in-app link leads to a real hero or item page
+                pg.goto(base + start); pg.wait_for_selector("h1")
+                links = pg.eval_on_selector_all("main a[href^='#/']", "as => [...new Set(as.map(a => a.getAttribute('href')))]")
+                assert links, start
+                for href in links:
+                    pg.goto(base + href); pg.wait_for_selector("h1", timeout=5000)
+                    assert pg.locator("text=Against this team").count() == 0, f"{start}: link {href} fell back to the home page"
             pg.goto(base + "#/item/healbane"); pg.wait_for_selector("h1:text('Healbane')")
             assert pg.locator("text=In builds for").count() == 1
             pg.goto(base); pg.wait_for_selector("text=Against this team")

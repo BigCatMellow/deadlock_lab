@@ -33,6 +33,14 @@ class Hero(BaseModel):
     stages: Annotated[list[Stage], Field(min_length=1)]
     url: HttpUrl
 
+    @field_validator("stages")
+    @classmethod
+    def no_repeats(cls, v):
+        seen = [i for st in v for i in st.items]
+        dup = sorted({i for i in seen if seen.count(i) > 1})
+        if dup: raise ValueError(f"build lists the same item more than once: {', '.join(dup)}")
+        return v
+
     @field_validator("ratio")
     @classmethod
     def sums_to_100(cls, v):
