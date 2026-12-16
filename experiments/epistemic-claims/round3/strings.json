@@ -1,0 +1,182 @@
+[
+ {
+  "id": "s01",
+  "hero": "Apollo",
+  "field": "loop",
+  "text": "Use ability pressure and follow up with close-range weapon shots."
+ },
+ {
+  "id": "s02",
+  "hero": "Apollo",
+  "field": "counter",
+  "text": "If the enemy escapes your pressure, prioritize range or movement."
+ },
+ {
+  "id": "s03",
+  "hero": "Billy",
+  "field": "loop",
+  "text": "Close distance, pressure with gunfire and survive the return damage."
+ },
+ {
+  "id": "s04",
+  "hero": "Billy",
+  "field": "counter",
+  "text": "Kiting or control: take Enduring Speed or Dispel Magic."
+ },
+ {
+  "id": "s05",
+  "hero": "Deadman Danny",
+  "field": "loop",
+  "text": "Use aerial angles and explosives, then reposition before being focused."
+ },
+ {
+  "id": "s06",
+  "hero": "Deadman Danny",
+  "field": "counter",
+  "text": "Against ranged focus, take Bullet Resilience or Warp Stone."
+ },
+ {
+  "id": "s07",
+  "hero": "Graves",
+  "field": "loop",
+  "text": "Pressure with Spirit abilities and follow up with energy fire."
+ },
+ {
+  "id": "s08",
+  "hero": "Graves",
+  "field": "counter",
+  "text": "If enemies outrange you, take range or mobility."
+ },
+ {
+  "id": "s09",
+  "hero": "Holliday",
+  "field": "loop",
+  "text": "Create trick-shot opportunities with barrels, movement and precision fire."
+ },
+ {
+  "id": "s10",
+  "hero": "Holliday",
+  "field": "counter",
+  "text": "If dives overwhelm you, add stamina or Warp Stone."
+ },
+ {
+  "id": "s11",
+  "hero": "Kelvin",
+  "field": "loop",
+  "text": "Slow pursuit, heal allies and use shelter to divide fights."
+ },
+ {
+  "id": "s12",
+  "hero": "Kelvin",
+  "field": "counter",
+  "text": "Anti-heal and control reduce your value: buy resistance and use shelter for positioning too."
+ },
+ {
+  "id": "s13",
+  "hero": "McGinnis",
+  "field": "loop",
+  "text": "Establish territory with deployables and sustained fire; make enemies fight into your setup."
+ },
+ {
+  "id": "s14",
+  "hero": "McGinnis",
+  "field": "counter",
+  "text": "If opponents bypass your setup, add mobility or pivot toward weapon damage."
+ },
+ {
+  "id": "s15",
+  "hero": "Mo & Krill",
+  "field": "loop",
+  "text": "Close the distance, disrupt enemies and remain durable while controlling them."
+ },
+ {
+  "id": "s16",
+  "hero": "Mo & Krill",
+  "field": "counter",
+  "text": "Avoid being kited: stamina, movement and debuff removal can matter more than damage."
+ },
+ {
+  "id": "s17",
+  "hero": "Paradox",
+  "field": "loop",
+  "text": "Land controlled bursts, use Carbine and walls, then swap only into safe situations."
+ },
+ {
+  "id": "s18",
+  "hero": "Paradox",
+  "field": "counter",
+  "text": "If swaps expose you, pick Warp Stone or a defensive active; don't assume Spirit boosts Carbine's weapon scaling."
+ },
+ {
+  "id": "s19",
+  "hero": "Rem",
+  "field": "loop",
+  "text": "Stay close enough to support allies and keep protective or disruptive tools available."
+ },
+ {
+  "id": "s20",
+  "hero": "Rem",
+  "field": "counter",
+  "text": "If the ally you're supporting is focused, prioritize protection and a safe escape."
+ },
+ {
+  "id": "s21",
+  "hero": "Silver",
+  "field": "loop",
+  "text": "Use the gun and transformation windows to change how you pressure enemies."
+ },
+ {
+  "id": "s22",
+  "hero": "Silver",
+  "field": "counter",
+  "text": "If the enemy disengages during your power window, add movement and control."
+ },
+ {
+  "id": "s23",
+  "hero": "The Doorman",
+  "field": "loop",
+  "text": "Set up routes and displacement opportunities, then exploit enemies' positioning mistakes."
+ },
+ {
+  "id": "s24",
+  "hero": "The Doorman",
+  "field": "counter",
+  "text": "If a portal play exposes you, take protection; don't rely on an elaborate setup every fight."
+ },
+ {
+  "id": "s25",
+  "hero": "Vindicta",
+  "field": "loop",
+  "text": "Find safe long sightlines and exploit precision shot opportunities."
+ },
+ {
+  "id": "s26",
+  "hero": "Vindicta",
+  "field": "counter",
+  "text": "Against dives, take Warp Stone or Stamina Mastery and reposition early."
+ },
+ {
+  "id": "s27",
+  "hero": "Vyper",
+  "field": "loop",
+  "text": "Maintain slide-and-shoot pressure with fire rate and sustain."
+ },
+ {
+  "id": "s28",
+  "hero": "Vyper",
+  "field": "counter",
+  "text": "If crowd control stops the slide, prioritize Debuff Reducer or Dispel Magic."
+ },
+ {
+  "id": "s29",
+  "hero": "Yamato",
+  "field": "loop",
+  "text": "Use mobility to enter, land ability burst and reset or disengage."
+ },
+ {
+  "id": "s30",
+  "hero": "Yamato",
+  "field": "counter",
+  "text": "Against control, prioritize Dispel Magic, resistance or a defensive active."
+ }
+]
