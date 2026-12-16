@@ -28,4 +28,19 @@ First-wave effort cap: one small fixture, two interaction modes, at most one add
 
 ## Current continuation
 
-Phase 2 started: [pinned incumbent and relevance probe](experiments/search-relevance/README.md) found existing universal search with grouped results and keyboard navigation; the first [synthetic lookup experiment](experiments/lookup/README.md) is a control harness, not a new capability. The reduced 393-record probe recovered five author-selected misspellings but is not independent or end-to-end proof. Next eligible work: independent frozen query cases, full incumbent UI/direct-file checks in an authorized checkout/browser, and a same-behavior native versus compiled component prototype; keep architecture choice open. GitHub PRs own candidate revision and review state. Parent remains open.
+Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b36027`).
+
+| DONE criterion | Status | Evidence |
+|---|---|---|
+| Incumbent behavior reproduced at a pinned revision | Met | Incumbent `check.py` 0 failures; `browser_check.py` PASS at 1440 and 390 px via file://; real search UI driven in [exp. 03](experiments/search-heldout/README.md); load and memory in [exp. 05](experiments/distribution-cost/README.md) |
+| Native, compiled and one structurally distinct approach compared | Met (small scale) | [Exp. 04](experiments/native-vs-compiled/README.md): same behavior and pixels, Svelte about 6× bytes plus toolchain. Distinct approach: a zero-input / pre-match surface (the incumbent's threat card) and a knowledge layer, [discovery](research/capability-discovery-2026-12-16.md) |
+| Same frozen tasks and data for two or more prototypes | Partly met | Held-out 60-query set across 5 designs (exp. 03); synthetic lookup across 3 implementations (exp. 04). No human timings |
+| Beyond-website candidate tested or rejected | Met | Live overlay or feed rejected for now (authority, 60–90 s delay); typed lookup shown structurally unfit for in-match glances (KLM ≥3 s); knowledge layer tested ([exp. 07](experiments/epistemic-claims/README.md)) |
+| Recommendation with cost, downside, uncertainty, next step | Drafted | [Discovery](research/capability-discovery-2026-12-16.md#recommendation-provisional-pending-independent-review) |
+| Independent challenge before adoption | Open | PR review on the exact head |
+
+Provisional direction: retain the incumbent. Invest next in the knowledge beneath it (atomic typed claims with an epistemic class and a purpose index). Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
+
+Owner decisions pending (not blockers for lab work): (a) authorize or decline a read-only trial of public aggregate match data (external integration, licence not stated); (b) whether to transfer the search fix to the incumbent.
+
+Next eligible lab work: a human-rater claim classification; a fresh, independently written intent query set for the purpose index; an art-free offline variant measured on real hardware. GitHub PRs own candidate revision and review state. Parent remains open until independent challenge.

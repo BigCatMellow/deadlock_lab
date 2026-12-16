@@ -2,7 +2,7 @@
 
 A clean-room experimental companion project for Deadlock. The objective is to discover better ways to help players understand the game, make decisions and learn, without inheriting the existing application's architecture.
 
-**Status:** bootstrap; no production framework selected. The existing [Deadlock Companion](https://github.com/BigCatMellow/deadlock) remains independent and unchanged. The lab is a free, unofficial, noncommercial fan project.
+**Status:** discovery arc 1 drafted (see [roadmap](ROADMAP.md#current-continuation)); no production framework selected. The existing [Deadlock Companion](https://github.com/BigCatMellow/deadlock) remains independent and unchanged. The lab is a free, unofficial, noncommercial fan project.
 
 ## Start here
 
