@@ -1,0 +1,21 @@
+{
+  "name": "deadlock-lab-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "python3 data/build_db.py ${INCUMBENT:-../../bigcatmellow/deadlock} public/knowledge.sqlite",
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@sqlite.org/sqlite-wasm": "3.55.0-build1"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.61.1",
+    "vite": "8.4.4",
+    "vite-plugin-pwa": "2.0.0"
+  }
+}
