@@ -1,0 +1,364 @@
+[
+ {
+  "id": "s01",
+  "claims": [
+   {
+    "text": "Use ability pressure",
+    "class": "editorial"
+   },
+   {
+    "text": "follow up with close-range weapon shots",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s02",
+  "claims": [
+   {
+    "text": "If the enemy escapes your pressure, prioritize range or movement",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "claims": [
+   {
+    "text": "Close distance",
+    "class": "editorial"
+   },
+   {
+    "text": "pressure with gunfire",
+    "class": "editorial"
+   },
+   {
+    "text": "survive the return damage",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "claims": [
+   {
+    "text": "For kiting or control, take Enduring Speed or Dispel Magic",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "claims": [
+   {
+    "text": "Use aerial angles and explosives",
+    "class": "editorial"
+   },
+   {
+    "text": "reposition before being focused",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "claims": [
+   {
+    "text": "Against ranged focus, take Bullet Resilience or Warp Stone",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "claims": [
+   {
+    "text": "Pressure with Spirit abilities",
+    "class": "editorial"
+   },
+   {
+    "text": "follow up with energy fire",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "claims": [
+   {
+    "text": "If enemies outrange you, take range or mobility",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "claims": [
+   {
+    "text": "Create trick-shot opportunities with barrels, movement and precision fire",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "claims": [
+   {
+    "text": "If dives overwhelm you, add stamina or Warp Stone",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "claims": [
+   {
+    "text": "Slow pursuit",
+    "class": "editorial"
+   },
+   {
+    "text": "heal allies",
+    "class": "editorial"
+   },
+   {
+    "text": "use shelter to divide fights",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "claims": [
+   {
+    "text": "Anti-heal and control reduce your value",
+    "class": "hypothesis"
+   },
+   {
+    "text": "buy resistance",
+    "class": "editorial"
+   },
+   {
+    "text": "use shelter for positioning too",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "claims": [
+   {
+    "text": "Establish territory with deployables and sustained fire",
+    "class": "editorial"
+   },
+   {
+    "text": "make enemies fight into your setup",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "claims": [
+   {
+    "text": "If opponents bypass your setup, add mobility or pivot toward weapon damage",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "claims": [
+   {
+    "text": "Close the distance",
+    "class": "editorial"
+   },
+   {
+    "text": "disrupt enemies",
+    "class": "editorial"
+   },
+   {
+    "text": "remain durable while controlling them",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "claims": [
+   {
+    "text": "Avoid being kited",
+    "class": "editorial"
+   },
+   {
+    "text": "stamina, movement and debuff removal can matter more than damage",
+    "class": "hypothesis"
+   }
+  ]
+ },
+ {
+  "id": "s17",
+  "claims": [
+   {
+    "text": "Land controlled bursts",
+    "class": "editorial"
+   },
+   {
+    "text": "use Carbine and walls",
+    "class": "editorial"
+   },
+   {
+    "text": "swap only into safe situations",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s18",
+  "claims": [
+   {
+    "text": "If swaps expose you, pick Warp Stone or a defensive active",
+    "class": "editorial"
+   },
+   {
+    "text": "Spirit does not boost Carbine's weapon scaling",
+    "class": "mechanic"
+   }
+  ]
+ },
+ {
+  "id": "s19",
+  "claims": [
+   {
+    "text": "Stay close enough to support allies",
+    "class": "editorial"
+   },
+   {
+    "text": "keep protective or disruptive tools available",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s20",
+  "claims": [
+   {
+    "text": "If the ally you're supporting is focused, prioritize protection and a safe escape",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s21",
+  "claims": [
+   {
+    "text": "Use the gun and transformation windows to change how you pressure enemies",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s22",
+  "claims": [
+   {
+    "text": "If the enemy disengages during your power window, add movement and control",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s23",
+  "claims": [
+   {
+    "text": "Set up routes and displacement opportunities",
+    "class": "editorial"
+   },
+   {
+    "text": "exploit enemies' positioning mistakes",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s24",
+  "claims": [
+   {
+    "text": "If a portal play exposes you, take protection",
+    "class": "editorial"
+   },
+   {
+    "text": "don't rely on an elaborate setup every fight",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s25",
+  "claims": [
+   {
+    "text": "Find safe long sightlines",
+    "class": "editorial"
+   },
+   {
+    "text": "exploit precision shot opportunities",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s26",
+  "claims": [
+   {
+    "text": "Against dives, take Warp Stone or Stamina Mastery",
+    "class": "editorial"
+   },
+   {
+    "text": "reposition early",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s27",
+  "claims": [
+   {
+    "text": "Maintain slide-and-shoot pressure with fire rate and sustain",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s28",
+  "claims": [
+   {
+    "text": "If crowd control stops the slide, prioritize Debuff Reducer or Dispel Magic",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s29",
+  "claims": [
+   {
+    "text": "Use mobility to enter",
+    "class": "editorial"
+   },
+   {
+    "text": "land ability burst",
+    "class": "editorial"
+   },
+   {
+    "text": "reset or disengage",
+    "class": "editorial"
+   }
+  ]
+ },
+ {
+  "id": "s30",
+  "claims": [
+   {
+    "text": "Against control, prioritize Dispel Magic, resistance or a defensive active",
+    "class": "editorial"
+   }
+  ]
+ }
+]

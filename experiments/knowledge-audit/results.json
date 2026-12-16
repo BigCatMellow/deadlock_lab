@@ -1,0 +1,63 @@
+{
+ "blobs": {
+  "heroes": "59350f1fa400a6db2f7999ee7b716fa05f372b1e",
+  "items": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+ },
+ "hero_fields": [
+  "abilities",
+  "burst",
+  "counter",
+  "extra",
+  "id",
+  "label",
+  "loop",
+  "mag",
+  "name",
+  "ratio",
+  "role",
+  "rpm",
+  "shortlist",
+  "stages",
+  "tags",
+  "url",
+  "weapon",
+  "weaponClass"
+ ],
+ "item_fields": [
+  "color",
+  "components",
+  "effect",
+  "id",
+  "limited",
+  "name",
+  "stats",
+  "statsVerifiedOn",
+  "tags",
+  "tier",
+  "url"
+ ],
+ "per_record_provenance_fields": [
+  "statsVerifiedOn"
+ ],
+ "records_with_url": {
+  "heroes": 44,
+  "items": 173,
+  "abilities_with_url": 0
+ },
+ "items_with_stats": 6,
+ "items_statsVerifiedOn_values": [
+  "2026-12-08"
+ ],
+ "items_with_statsVerifiedOn": 6,
+ "guidance_strings_loop_counter": 88,
+ "guidance_imperative": 32,
+ "guidance_with_hedge_word": 30,
+ "build_stage_item_recommendations": 396,
+ "abilities_effect_strings": 176,
+ "abilities_flagged_uncertain": [
+  "graves/borrowed-decree",
+  "mina/rake",
+  "silver/boot-kick",
+  "violet/living-ink"
+ ]
+}

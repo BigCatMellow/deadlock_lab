@@ -1,0 +1,43 @@
+id,class,confidence,reason
+r01,patch-value,3,specific game stat number
+r02,editorial,3,purchase advice
+r03,mechanic,3,describes item effect
+r04,mechanic,3,describes item effect
+r05,patch-value,3,specific game stat number
+r06,hypothesis,2,general strategic claim without evidence
+r07,mechanic,3,describes item effect
+r08,editorial,3,purchase advice
+r09,editorial,3,purchase advice
+r10,editorial,3,purchase advice
+r11,empirical,3,reports counts from study data
+r12,mechanic,3,describes item effect
+r13,editorial,3,purchase advice
+r14,hypothesis,2,general strategic/causal claim
+r15,editorial,3,purchase advice
+r16,mechanic,3,describes item effect
+r17,hypothesis,1,general claim about play; no data given; could be read as logical possibility
+r18,mechanic,3,describes item effect
+r19,patch-value,3,specific game stat number
+r20,patch-value,3,specific game stat number
+r21,mechanic,3,describes item effect
+r22,editorial,3,purchase advice
+r23,empirical,3,reports measured result from series data
+r24,patch-value,3,specific game numbers (20% and 15 m)
+r25,hypothesis,2,general strategic claim
+r26,mechanic,3,describes item effect
+r27,patch-value,3,specific game stat number
+r28,editorial,3,purchase advice
+r29,patch-value,3,specific game stat number
+r30,hypothesis,3,general strategic claim about what matters
+r31,mechanic,3,describes item effect
+r32,editorial,3,app-chosen tag/label mapping
+r33,editorial,3,purchase advice
+r34,mechanic,3,describes item effect
+r35,editorial,3,purchase advice
+r36,editorial,3,app-chosen label rule
+r37,editorial,3,threshold made up by the app
+r38,empirical,3,reports match stats
+r39,empirical,3,reports match stats from a different game
+r40,mechanic,3,describes item effect
+r41,patch-value,3,specific game stat number
+r42,editorial,3,purchase advice

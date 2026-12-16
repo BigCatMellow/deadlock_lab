@@ -1,0 +1,712 @@
+{
+ "incumbent_file_sha256": "be41dfe9a2c8167a5a1081f5801d0f25b0f98e2c21310d606fddb1ddea4450c9",
+ "chrome": "158.0.8127.107",
+ "page_errors": [],
+ "rows": [
+  {
+   "q": "they keep healing",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "anti heal",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Kelvin",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Decay",
+     "reason": "Apply damage over time and reduce healing."
+    },
+    {
+     "group": "item",
+     "name": "Healbane",
+     "reason": "Apply healing reduction with Spirit damage."
+    },
+    {
+     "group": "item",
+     "name": "Spirit Burn",
+     "reason": "Spirit burst triggers burning and healing reduction."
+    },
+    {
+     "group": "item",
+     "name": "Toxic Bullets",
+     "reason": "Build a bleeding and healing-reduction effect through shots."
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "M1, carries and farm priority",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Terminology and abbreviations",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Anti-heal",
+     "reason": "Reduces the health an enemy can recover."
+    }
+   ],
+   "totals": {
+    "hero": 3,
+    "item": 4,
+    "guide": 4,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "i keep dying to guns",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "how do i stop getting stunned all the time",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "spirit dmg melting me",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "keep getting meleed",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "slowed constantly",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "make them stop shooting",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "silence their abilites",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "keep getting one shot",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "they just run away every time",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "remove enemy buffs",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 1
+   }
+  },
+  {
+   "q": "kill tanks",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "guy keeps flying above me",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "more ammo",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "get out of fights faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "lifesteel",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "shoot faster",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Weapon",
+     "reason": "Orange items mainly help you deal damage by shooting enemies. They can make bullets hit harder, let you shoot faster, or reduce the time you spend reloading."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "cooldwon reduction",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "more hp",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and objective trading",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 2
+   }
+  },
+  {
+   "q": "move faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "my spells end too fast",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "i hit lots of headshots what should i buy",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "melee build",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 2
+   }
+  },
+  {
+   "q": "heal my team",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Ivy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paige",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Heroes and team roles",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Healing",
+     "reason": "Gives back health that you or a teammate have lost."
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "guide": 12,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "farm creeps faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "bigger ability radius",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "more charges",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "heal up between fights",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Heroes and team roles",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 1
+   }
+  },
+  {
+   "q": "snipe from far away",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "Extended Magazine",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "McGinnis",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Venator",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Vyper",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Extended Magazine",
+     "reason": "Increase magazine capacity."
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 7,
+    "item": 1,
+    "guide": 1
+   }
+  },
+  {
+   "q": "healbane",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Healbane",
+     "reason": "Apply healing reduction with Spirit damage."
+    },
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "guide": 2
+   }
+  },
+  {
+   "q": "Unstoppable",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Shiv",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Unstoppable",
+     "reason": "Temporary protection from many disabling effects."
+    }
+   ],
+   "totals": {
+    "hero": 5,
+    "item": 1
+   }
+  },
+  {
+   "q": "Warp Stone",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Holliday",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Warp Stone",
+     "reason": "Short teleport and defensive repositioning."
+    }
+   ],
+   "totals": {
+    "hero": 6,
+    "item": 1
+   }
+  },
+  {
+   "q": "Leech",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Drifter",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Nurse Harrow",
+     "reason": "Ability: Leech Therapy \u2014 Apply damaging leeches that shorten buffs"
+    },
+    {
+     "group": "hero",
+     "name": "Rat King",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Leech",
+     "reason": "Recover health through both weapon and Spirit damage."
+    },
+    {
+     "group": "ability",
+     "name": "Leech Therapy",
+     "reason": "Nurse Harrow \u2014 Apply damaging leeches that shorten buffs"
+    }
+   ],
+   "totals": {
+    "hero": 8,
+    "item": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Spirit Lifesteal",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Apollo",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Calico",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Celeste",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Graves",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Infuser",
+     "reason": "Enhance Spirit-based combat sustain."
+    },
+    {
+     "group": "item",
+     "name": "Leech",
+     "reason": "Recover health through both weapon and Spirit damage."
+    },
+    {
+     "group": "item",
+     "name": "Spirit Lifesteal",
+     "reason": "Recover health through Spirit damage."
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "M1, carries and farm priority",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 13,
+    "item": 3,
+    "guide": 2
+   }
+  },
+  {
+   "q": "Abrams",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Shotgun / spread"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Playing from behind",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Feeding and resource distribution",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 5
+   }
+  },
+  {
+   "q": "Lady Geist",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Pistol / revolver"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Mo & Krill",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Shotgun / spread"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Grey Talon",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Marksman / sniper"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "blink dagger",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "mana regen",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "pokeball",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "see through walls",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "asdfgh jkl",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "revive teammate",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "buyback",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "fall damage",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Falloff",
+     "reason": "Damage can decrease at longer distances."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "underwater breathing",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "fishing rod",
+   "visible": [],
+   "totals": {}
+  }
+ ]
+}

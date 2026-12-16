@@ -1,0 +1,197 @@
+{
+  "revision": "ae48aa488d6f88175b0580865e0a3bd2bbc330e5",
+  "sourceBlobs": {
+    "heroes": "59350f1fa400a6db2f7999ee7b716fa05f372b1e",
+    "items": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  "summary": {
+    "records": 393,
+    "groups": {
+      "hero": 44,
+      "item": 173,
+      "ability": 176
+    },
+    "baseline": {
+      "top1": 9,
+      "top5": 9,
+      "negatives": 3
+    },
+    "candidate": {
+      "top1": 14,
+      "top5": 14,
+      "negatives": 3
+    }
+  },
+  "rows": [
+    {
+      "query": "Paradox",
+      "group": "hero",
+      "id": "paradox",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 2,
+      "candidateHits": 2,
+      "suggestion": false
+    },
+    {
+      "query": "Wraith",
+      "group": "hero",
+      "id": "wraith",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 1,
+      "candidateHits": 1,
+      "suggestion": false
+    },
+    {
+      "query": "Healbane",
+      "group": "item",
+      "id": "healbane",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 2,
+      "candidateHits": 2,
+      "suggestion": false
+    },
+    {
+      "query": "Active Reload",
+      "group": "item",
+      "id": "active-reload",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 3,
+      "candidateHits": 3,
+      "suggestion": false
+    },
+    {
+      "query": "Extra Stamina",
+      "group": "item",
+      "id": "extra-stamina",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 17,
+      "candidateHits": 17,
+      "suggestion": false
+    },
+    {
+      "query": "Silence Wave",
+      "group": "item",
+      "id": "silence-wave",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 1,
+      "candidateHits": 1,
+      "suggestion": false
+    },
+    {
+      "query": "Time Wall",
+      "group": "ability",
+      "id": "paradox/time-wall",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 2,
+      "candidateHits": 2,
+      "suggestion": false
+    },
+    {
+      "query": "Sleep Dagger",
+      "group": "ability",
+      "id": "haze/sleep-dagger",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 2,
+      "candidateHits": 2,
+      "suggestion": false
+    },
+    {
+      "query": "Paradx",
+      "group": "hero",
+      "id": "paradox",
+      "baseline": 0,
+      "candidate": 1,
+      "baselineHits": 0,
+      "candidateHits": 1,
+      "suggestion": true
+    },
+    {
+      "query": "Wriath",
+      "group": "hero",
+      "id": "wraith",
+      "baseline": 0,
+      "candidate": 1,
+      "baselineHits": 0,
+      "candidateHits": 1,
+      "suggestion": true
+    },
+    {
+      "query": "Healbnae",
+      "group": "item",
+      "id": "healbane",
+      "baseline": 0,
+      "candidate": 1,
+      "baselineHits": 0,
+      "candidateHits": 1,
+      "suggestion": true
+    },
+    {
+      "query": "Active Relod",
+      "group": "item",
+      "id": "active-reload",
+      "baseline": 0,
+      "candidate": 1,
+      "baselineHits": 0,
+      "candidateHits": 1,
+      "suggestion": true
+    },
+    {
+      "query": "Time Wal",
+      "group": "ability",
+      "id": "paradox/time-wall",
+      "baseline": 1,
+      "candidate": 1,
+      "baselineHits": 2,
+      "candidateHits": 2,
+      "suggestion": false
+    },
+    {
+      "query": "Sleep Daggr",
+      "group": "ability",
+      "id": "haze/sleep-dagger",
+      "baseline": 0,
+      "candidate": 1,
+      "baselineHits": 0,
+      "candidateHits": 1,
+      "suggestion": true
+    },
+    {
+      "query": "zzqxx",
+      "group": null,
+      "id": null,
+      "baseline": 0,
+      "candidate": 0,
+      "baselineHits": 0,
+      "candidateHits": 0,
+      "suggestion": false
+    },
+    {
+      "query": "",
+      "group": null,
+      "id": null,
+      "baseline": 0,
+      "candidate": 0,
+      "baselineHits": 0,
+      "candidateHits": 0,
+      "suggestion": false
+    },
+    {
+      "query": "xy",
+      "group": null,
+      "id": null,
+      "baseline": 0,
+      "candidate": 0,
+      "baselineHits": 0,
+      "candidateHits": 0,
+      "suggestion": false
+    }
+  ]
+}

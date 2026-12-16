@@ -1,0 +1,212 @@
+[
+ {
+  "id": "r01",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r02",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r03",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r04",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r05",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r06",
+  "expected": "hypothesis",
+  "source": "docs/moba-coaching + docs/moba-research"
+ },
+ {
+  "id": "r07",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r08",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r09",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r10",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r11",
+  "expected": "empirical",
+  "source": "docs/moba-research/credit/README.md"
+ },
+ {
+  "id": "r12",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r13",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r14",
+  "expected": "hypothesis",
+  "source": "docs/moba-coaching + docs/moba-research"
+ },
+ {
+  "id": "r15",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r16",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r17",
+  "expected": "hypothesis",
+  "source": "docs/moba-coaching + docs/moba-research"
+ },
+ {
+  "id": "r18",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r19",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r20",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r21",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r22",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r23",
+  "expected": "empirical",
+  "source": "docs/moba-research/credit/README.md"
+ },
+ {
+  "id": "r24",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r25",
+  "expected": "hypothesis",
+  "source": "docs/moba-coaching + docs/moba-research"
+ },
+ {
+  "id": "r26",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r27",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r28",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r29",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r30",
+  "expected": "hypothesis",
+  "source": "docs/moba-coaching + docs/moba-research"
+ },
+ {
+  "id": "r31",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r32",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r33",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r34",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r35",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r36",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r37",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ },
+ {
+  "id": "r38",
+  "expected": "empirical",
+  "source": "docs/moba-research/credit/README.md"
+ },
+ {
+  "id": "r39",
+  "expected": "empirical",
+  "source": "docs/moba-research/credit/README.md"
+ },
+ {
+  "id": "r40",
+  "expected": "mechanic",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r41",
+  "expected": "patch-value",
+  "source": "src/data/items.json"
+ },
+ {
+  "id": "r42",
+  "expected": "editorial",
+  "source": "src/features/threat-answer.js"
+ }
+]

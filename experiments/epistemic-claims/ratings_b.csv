@@ -1,0 +1,35 @@
+id,class,confidence,reason
+c01,editorial,2,app tag-to-threat mapping is a category label; not a game object behavior
+c02,editorial,2,build-mix thresholds are app-made category rules not game numbers
+c03,editorial,2,build-mix threshold is an app-made category rule
+c04,editorial,2,tag-to-threat label assigned by the authors
+c05,editorial,2,tag-to-threat label assigned by the authors
+c06,mechanic,2,Healbane effect of cutting healing; counter mapping also stated
+c07,mechanic,2,Toxic Bullets effect of cutting healing; counter mapping also stated
+c08,mechanic,2,Decay effect of cutting healing; counter mapping also stated
+c09,mechanic,2,Bullet Resilience reduces gun damage
+c10,mechanic,2,Metal Skin reduces gun damage
+c11,mechanic,2,Spirit Resilience reduces spirit damage
+c12,mechanic,2,Spellbreaker reduces spirit damage
+c13,mechanic,2,Dispel Magic removes stuns and disables
+c14,mechanic,2,Unstoppable protects against stuns and disables
+c15,mechanic,2,Warp Stone helps escape divers
+c16,mechanic,2,Extra Stamina helps escape divers
+c17,mechanic,3,Healbane applies healing reduction with spirit damage
+c18,mechanic,3,Toxic Bullets builds bleed and healing reduction through shots
+c19,mechanic,3,Decay applies damage over time and reduces healing
+c20,mechanic,3,Bullet Resilience reduces incoming bullet damage
+c21,mechanic,3,Metal Skin temporarily protects against gun damage
+c22,mechanic,3,Spirit Resilience reduces incoming spirit damage
+c23,mechanic,3,Spellbreaker mitigates large spirit damage events
+c24,mechanic,3,Dispel Magic removes eligible negative effects
+c25,mechanic,3,Unstoppable gives temporary protection from disables
+c26,mechanic,3,Warp Stone is a short teleport
+c27,mechanic,3,Extra Stamina increases stamina capacity
+c28,editorial,3,advice on what to take or avoid against Abrams
+c29,editorial,3,advice on what to take against Deadman Danny
+c30,editorial,3,advice on items to consider against Infernus
+c31,editorial,3,advice to choose mobility over damage against Mirage
+c32,editorial,3,advice to prioritize protection against Rem
+c33,editorial,3,advice on items against Venator
+c34,editorial,3,advice on items against Wraith

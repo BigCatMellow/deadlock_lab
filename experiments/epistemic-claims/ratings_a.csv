@@ -1,0 +1,35 @@
+id,class,confidence,reason
+c01,editorial,2,app-defined threat label or threshold chosen by authors
+c02,editorial,2,app-defined threat label or threshold chosen by authors
+c03,editorial,2,app-defined threat label or threshold chosen by authors
+c04,editorial,2,app-defined threat label or threshold chosen by authors
+c05,editorial,2,app-defined threat label or threshold chosen by authors
+c06,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c07,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c08,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c09,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c10,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c11,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c12,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c13,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c14,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c15,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c16,editorial,2,authors chosen item-to-threat counter pairing; a recommendation not a tooltip fact
+c17,mechanic,3,describes what the item does; checkable against tooltip
+c18,mechanic,2,describes what the item does; checkable against tooltip
+c19,mechanic,3,describes what the item does; checkable against tooltip
+c20,mechanic,3,describes what the item does; checkable against tooltip
+c21,mechanic,3,describes what the item does; checkable against tooltip
+c22,mechanic,3,describes what the item does; checkable against tooltip
+c23,mechanic,3,describes what the item does; checkable against tooltip
+c24,mechanic,3,describes what the item does; checkable against tooltip
+c25,mechanic,3,describes what the item does; checkable against tooltip
+c26,mechanic,3,describes what the item does; checkable against tooltip
+c27,mechanic,3,describes what the item does; checkable against tooltip
+c28,editorial,3,advice on what to buy or do
+c29,editorial,3,advice on what to buy or do
+c30,editorial,3,advice on what to buy or do
+c31,editorial,3,advice on what to buy or do
+c32,editorial,3,advice on what to buy or do
+c33,editorial,3,advice on what to buy or do
+c34,editorial,3,advice on what to buy or do

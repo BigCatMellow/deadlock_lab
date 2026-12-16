@@ -1,0 +1,1257 @@
+[
+ {
+  "q": "enemy keeps healing through my dmg",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healbane"
+   },
+   {
+    "group": "item",
+    "id": "decay"
+   },
+   {
+    "group": "item",
+    "id": "toxic-bullets"
+   },
+   {
+    "group": "item",
+    "id": "spirit-burn"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "venator/consecrating-grenade"
+   }
+  ],
+  "note": "Anti-heal: effects mentioning healing reduction."
+ },
+ {
+  "q": "keep getting cc locked",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "unstoppable"
+   },
+   {
+    "group": "item",
+    "id": "indomitable"
+   },
+   {
+    "group": "item",
+    "id": "debuff-reducer"
+   },
+   {
+    "group": "item",
+    "id": "dispel-magic"
+   },
+   {
+    "group": "item",
+    "id": "reactive-barrier"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "counterspell"
+   }
+  ],
+  "note": "Slang 'cc' = crowd control/disables."
+ },
+ {
+  "q": "their gun carry melts me",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "bullet-resilience"
+   },
+   {
+    "group": "item",
+    "id": "metal-skin"
+   },
+   {
+    "group": "item",
+    "id": "weapon-shielding"
+   },
+   {
+    "group": "item",
+    "id": "battle-vest"
+   },
+   {
+    "group": "item",
+    "id": "plated-armor"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "return-fire"
+   },
+   {
+    "group": "item",
+    "id": "rusted-barrel"
+   },
+   {
+    "group": "item",
+    "id": "suppressor"
+   },
+   {
+    "group": "item",
+    "id": "colossus"
+   }
+  ],
+  "note": "Defence vs weapon damage; no word overlap with 'bullet'."
+ },
+ {
+  "q": "spirit burst one shots me",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "spirit-resilience"
+   },
+   {
+    "group": "item",
+    "id": "spirit-shielding"
+   },
+   {
+    "group": "item",
+    "id": "spellbreaker"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "counterspell"
+   },
+   {
+    "group": "item",
+    "id": "enchanter-s-emblem"
+   },
+   {
+    "group": "item",
+    "id": "spirit-sap"
+   }
+  ],
+  "note": "Spirit damage mitigation."
+ },
+ {
+  "q": "run out of ammo too fast",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "extended-magazine"
+   },
+   {
+    "group": "item",
+    "id": "titanic-magazine"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "active-reload"
+   },
+   {
+    "group": "item",
+    "id": "quicksilver-reload"
+   },
+   {
+    "group": "ability",
+    "id": "billy/blasted"
+   },
+   {
+    "group": "ability",
+    "id": "silver/slam-fire"
+   },
+   {
+    "group": "item",
+    "id": "infinite-rounds"
+   }
+  ],
+  "note": "Magazine capacity; 'ammo' only appears in Infinite Rounds/Blasted effect text."
+ },
+ {
+  "q": "heal my teamates",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healing-nova"
+   },
+   {
+    "group": "item",
+    "id": "rescue-beam"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "healing-booster"
+   },
+   {
+    "group": "item",
+    "id": "guardian-ward"
+   },
+   {
+    "group": "ability",
+    "id": "dynamo/rejuvenating-aurora"
+   },
+   {
+    "group": "ability",
+    "id": "kelvin/frozen-shelter"
+   },
+   {
+    "group": "ability",
+    "id": "kelvin/frost-grenade"
+   },
+   {
+    "group": "ability",
+    "id": "mcginnis/medicinal-specter"
+   },
+   {
+    "group": "ability",
+    "id": "nurse-harrow/healing-needles"
+   },
+   {
+    "group": "ability",
+    "id": "paige/rallying-charge"
+   }
+  ],
+  "note": "Typo 'teamates'. Ally healing."
+ },
+ {
+  "q": "how do i save a teammate about to die",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "rescue-beam"
+   },
+   {
+    "group": "item",
+    "id": "guardian-ward"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "healing-nova"
+   },
+   {
+    "group": "ability",
+    "id": "viscous/the-cube"
+   },
+   {
+    "group": "ability",
+    "id": "solomon/kingside-knight"
+   },
+   {
+    "group": "ability",
+    "id": "paige/plot-armor"
+   }
+  ],
+  "note": "Ally protection/rescue."
+ },
+ {
+  "q": "my abilities are always on cooldwn",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "compress-cooldown"
+   },
+   {
+    "group": "item",
+    "id": "superior-cooldown"
+   },
+   {
+    "group": "item",
+    "id": "transcendent-cooldown"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "refresher"
+   },
+   {
+    "group": "item",
+    "id": "echo-shard"
+   },
+   {
+    "group": "item",
+    "id": "extra-charge"
+   },
+   {
+    "group": "item",
+    "id": "rapid-recharge"
+   },
+   {
+    "group": "item",
+    "id": "omnicharge-signet"
+   }
+  ],
+  "note": "Typo 'cooldwn'."
+ },
+ {
+  "q": "clear jungle camps faster",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "monster-rounds"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "cultist-sacrifice"
+   },
+   {
+    "group": "item",
+    "id": "alchemical-fire"
+   }
+  ],
+  "note": "Non-hero targets / neutral camps."
+ },
+ {
+  "q": "get around the map quicker",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "sprint-boots"
+   },
+   {
+    "group": "item",
+    "id": "enduring-speed"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "fleetfoot"
+   },
+   {
+    "group": "item",
+    "id": "stamina-mastery"
+   },
+   {
+    "group": "item",
+    "id": "extra-stamina"
+   },
+   {
+    "group": "item",
+    "id": "magic-carpet"
+   },
+   {
+    "group": "item",
+    "id": "warp-stone"
+   },
+   {
+    "group": "item",
+    "id": "seraphim-wings"
+   }
+  ],
+  "note": "Travel speed."
+ },
+ {
+  "q": "they keep slowing me down",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "enduring-speed"
+   },
+   {
+    "group": "item",
+    "id": "debuff-reducer"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "dispel-magic"
+   },
+   {
+    "group": "item",
+    "id": "unstoppable"
+   }
+  ],
+  "note": "Resist slows; 'slow' words also hit slow-applying items, which are wrong here."
+ },
+ {
+  "q": "heal off my gun damage",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "bullet-lifesteal"
+   },
+   {
+    "group": "item",
+    "id": "siphon-bullets"
+   },
+   {
+    "group": "item",
+    "id": "leech"
+   },
+   {
+    "group": "item",
+    "id": "restorative-shot"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "headhunter"
+   },
+   {
+    "group": "item",
+    "id": "vampiric-burst"
+   }
+  ],
+  "note": "Weapon lifesteal without saying 'lifesteal'."
+ },
+ {
+  "q": "more dmg on headshts",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "headshot-booster"
+   },
+   {
+    "group": "item",
+    "id": "headhunter"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "crippling-headshot"
+   },
+   {
+    "group": "item",
+    "id": "weakening-headshot"
+   },
+   {
+    "group": "ability",
+    "id": "holliday/crackshot"
+   }
+  ],
+  "note": "Typo 'headshts'; precision-hit damage."
+ },
+ {
+  "q": "i want to snipe from far away",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "long-range"
+   },
+   {
+    "group": "item",
+    "id": "sharpshooter"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "high-velocity-rounds"
+   },
+   {
+    "group": "ability",
+    "id": "vindicta/assassinate"
+   },
+   {
+    "group": "ability",
+    "id": "grey-talon/charged-shot"
+   }
+  ],
+  "note": "Long-range shooting."
+ },
+ {
+  "q": "stop their caster from using abilities",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "silence-wave"
+   },
+   {
+    "group": "item",
+    "id": "silencer"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "cursed-relic"
+   },
+   {
+    "group": "ability",
+    "id": "baba/baba-s-brew"
+   },
+   {
+    "group": "ability",
+    "id": "mina/nox-nostra"
+   },
+   {
+    "group": "ability",
+    "id": "sinclair/rabbit-hex"
+   }
+  ],
+  "note": "Silence / ability denial."
+ },
+ {
+  "q": "make the enemy unable to shoot",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "disarming-hex"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "mo-krill/sand-blast"
+   },
+   {
+    "group": "item",
+    "id": "rusted-barrel"
+   },
+   {
+    "group": "item",
+    "id": "suppressor"
+   }
+  ],
+  "note": "Disarm."
+ },
+ {
+  "q": "enemy tank is way too tanky",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "tankbuster"
+   },
+   {
+    "group": "item",
+    "id": "armor-piercer"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "bullet-resist-shredder"
+   },
+   {
+    "group": "item",
+    "id": "crippling-headshot"
+   },
+   {
+    "group": "item",
+    "id": "weakening-headshot"
+   },
+   {
+    "group": "item",
+    "id": "mystic-vulnerability"
+   },
+   {
+    "group": "item",
+    "id": "escalating-exposure"
+   },
+   {
+    "group": "item",
+    "id": "hunter-s-aura"
+   }
+  ],
+  "note": "Anti-durable; Tankbuster effect says 'durable foes'."
+ },
+ {
+  "q": "need an escape when i get ganked",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "warp-stone"
+   },
+   {
+    "group": "item",
+    "id": "ethereal-shift"
+   },
+   {
+    "group": "item",
+    "id": "majestic-leap"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "cheat-death"
+   },
+   {
+    "group": "item",
+    "id": "sprint-boots"
+   },
+   {
+    "group": "ability",
+    "id": "haze/smoke-bomb"
+   },
+   {
+    "group": "ability",
+    "id": "calico/return-to-shadows"
+   },
+   {
+    "group": "ability",
+    "id": "mina/sanguine-retreat"
+   },
+   {
+    "group": "ability",
+    "id": "apollo/disengaging-sigil"
+   }
+  ],
+  "note": "Slang 'ganked'; repositioning/escape."
+ },
+ {
+  "q": "dont die from lethal damage",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "cheat-death"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "victor/shocking-reanimation"
+   },
+   {
+    "group": "item",
+    "id": "ethereal-shift"
+   },
+   {
+    "group": "ability",
+    "id": "shiv/bloodletting"
+   }
+  ],
+  "note": "Survive killing blow."
+ },
+ {
+  "q": "catch people running away",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "slowing-bullets"
+   },
+   {
+    "group": "item",
+    "id": "slowing-hex"
+   },
+   {
+    "group": "item",
+    "id": "mystic-slow"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "cold-front"
+   },
+   {
+    "group": "item",
+    "id": "arctic-blast"
+   },
+   {
+    "group": "item",
+    "id": "inhibitor"
+   },
+   {
+    "group": "item",
+    "id": "phantom-strike"
+   },
+   {
+    "group": "item",
+    "id": "knockdown"
+   }
+  ],
+  "note": "Applying slows/gap close."
+ },
+ {
+  "q": "enemy keeps flying around in the air",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "knockdown"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "slowing-hex"
+   }
+  ],
+  "note": "Only Knockdown effect names airborne enemies."
+ },
+ {
+  "q": "melee build punch harder",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "crushing-fists"
+   },
+   {
+    "group": "item",
+    "id": "melee-charge"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "lifestrike"
+   },
+   {
+    "group": "item",
+    "id": "melee-lifesteal"
+   },
+   {
+    "group": "item",
+    "id": "spirit-strike"
+   },
+   {
+    "group": "item",
+    "id": "spirit-snatch"
+   },
+   {
+    "group": "item",
+    "id": "runed-gauntlets"
+   }
+  ],
+  "note": "Melee enhancement."
+ },
+ {
+  "q": "enemy keeps meleeing me",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "rebuttal"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "colossus"
+   }
+  ],
+  "note": "Counter melee; only Rebuttal addresses it."
+ },
+ {
+  "q": "shoot faster",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "rapid-rounds"
+   },
+   {
+    "group": "item",
+    "id": "burst-fire"
+   },
+   {
+    "group": "item",
+    "id": "swift-striker"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "blood-tribute"
+   },
+   {
+    "group": "item",
+    "id": "frenzy"
+   },
+   {
+    "group": "item",
+    "id": "intensifying-magazine"
+   },
+   {
+    "group": "item",
+    "id": "express-shot"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/full-auto"
+   },
+   {
+    "group": "ability",
+    "id": "silver/slam-fire"
+   },
+   {
+    "group": "item",
+    "id": "heroic-aura"
+   }
+  ],
+  "note": "Fire rate."
+ },
+ {
+  "q": "hit lots of enemies at once in teamfights",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "alchemical-fire"
+   },
+   {
+    "group": "item",
+    "id": "torment-pulse"
+   },
+   {
+    "group": "item",
+    "id": "tesla-bullets"
+   },
+   {
+    "group": "item",
+    "id": "ricochet"
+   },
+   {
+    "group": "item",
+    "id": "split-shot"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "arctic-blast"
+   },
+   {
+    "group": "item",
+    "id": "mystic-reverb"
+   },
+   {
+    "group": "item",
+    "id": "cold-front"
+   },
+   {
+    "group": "item",
+    "id": "greater-expansion"
+   },
+   {
+    "group": "item",
+    "id": "mystic-expansion"
+   },
+   {
+    "group": "item",
+    "id": "vortex-web"
+   }
+  ],
+  "note": "AoE / multi-target."
+ },
+ {
+  "q": "make my ability area bigger",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "mystic-expansion"
+   },
+   {
+    "group": "item",
+    "id": "greater-expansion"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "mystic-reverb"
+   }
+  ],
+  "note": "Range and radius."
+ },
+ {
+  "q": "my spells end too quickly",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "duration-extender"
+   },
+   {
+    "group": "item",
+    "id": "superior-duration"
+   }
+  ],
+  "acceptable": [],
+  "note": "Ability duration; 'spells' is not data vocabulary."
+ },
+ {
+  "q": "buff my team's guns",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "heroic-aura"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "paige/plot-armor"
+   },
+   {
+    "group": "ability",
+    "id": "paradox/time-wall"
+   },
+   {
+    "group": "ability",
+    "id": "rat-king/rule-ratannia"
+   },
+   {
+    "group": "ability",
+    "id": "ivy/kudzu-connection"
+   }
+  ],
+  "note": "Allied weapon buff."
+ },
+ {
+  "q": "hp regen to stay in lane",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "extra-regen"
+   },
+   {
+    "group": "item",
+    "id": "fortitude"
+   },
+   {
+    "group": "item",
+    "id": "healing-rite"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "mystic-regeneration"
+   },
+   {
+    "group": "item",
+    "id": "restorative-locket"
+   },
+   {
+    "group": "item",
+    "id": "radiant-regeneration"
+   }
+  ],
+  "note": "Passive recovery."
+ },
+ {
+  "q": "sneak up on people invisible",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "shadow-weave"
+   },
+   {
+    "group": "item",
+    "id": "cloak-of-opportunity"
+   },
+   {
+    "group": "item",
+    "id": "stalker"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "shadow-strike"
+   },
+   {
+    "group": "ability",
+    "id": "haze/smoke-bomb"
+   }
+  ],
+  "note": "Concealment/ambush."
+ },
+ {
+  "q": "Leech",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "leech"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "nurse-harrow/leech-therapy"
+   }
+  ],
+  "note": "Item name is substring of Nurse Harrow's Leech Therapy; item must rank top."
+ },
+ {
+  "q": "Stalker",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "stalker"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "drifter/stalker-s-mark"
+   }
+  ],
+  "note": "Item name inside Drifter's Stalker's Mark."
+ },
+ {
+  "q": "Rend",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "drifter/rend"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "spirit-rend"
+   }
+  ],
+  "note": "Ability name inside item Spirit Rend."
+ },
+ {
+  "q": "Wraith",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "wraith"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "wraith/card-trick"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/project-mind"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/full-auto"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/telekinesis"
+   }
+  ],
+  "note": "Hero."
+ },
+ {
+  "q": "Lady Geist",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "lady-geist"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "lady-geist/essence-bomb"
+   },
+   {
+    "group": "ability",
+    "id": "lady-geist/life-drain"
+   },
+   {
+    "group": "ability",
+    "id": "lady-geist/malice"
+   },
+   {
+    "group": "ability",
+    "id": "lady-geist/soul-exchange"
+   }
+  ],
+  "note": "Two-word hero."
+ },
+ {
+  "q": "Mo & Krill",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "mo-krill"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "mo-krill/scorn"
+   },
+   {
+    "group": "ability",
+    "id": "mo-krill/burrow"
+   },
+   {
+    "group": "ability",
+    "id": "mo-krill/sand-blast"
+   },
+   {
+    "group": "ability",
+    "id": "mo-krill/combo"
+   }
+  ],
+  "note": "Ampersand in name."
+ },
+ {
+  "q": "Echo Shard",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "echo-shard"
+   }
+  ],
+  "acceptable": [],
+  "note": "Item."
+ },
+ {
+  "q": "Unstoppable",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "unstoppable"
+   }
+  ],
+  "acceptable": [],
+  "note": "Item."
+ },
+ {
+  "q": "Singularity",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "dynamo/singularity"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "dynamo"
+   }
+  ],
+  "note": "Ability."
+ },
+ {
+  "q": "Flame Dash",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "infernus/flame-dash"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "infernus"
+   }
+  ],
+  "note": "Ability; 'Dash' also in Kinetic Dash."
+ },
+ {
+  "q": "mana potion",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "No mana in data. FP: healing/regen items or Mystic Regeneration on 'potion'."
+ },
+ {
+  "q": "black cleaver",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "League item. FP: armor-shred items (Armor Piercer, Bullet Resist Shredder)."
+ },
+ {
+  "q": "asdfgh qwerty",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Nonsense. Any result is a FP."
+ },
+ {
+  "q": "mute voice chat",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Client setting. FP: Silence Wave/Silencer via 'mute'~silence."
+ },
+ {
+  "q": "reduce fall damage",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "No effect addresses falling. FP: generic 'reduce...damage' items, Majestic Leap."
+ },
+ {
+  "q": "night vision goggles",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "No vision items. FP: Drifter Eternal Night."
+ },
+ {
+  "q": "buy hero skins",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Cosmetics absent. FP: any hero record."
+ },
+ {
+  "q": "fishing rod",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Other-game item. FP: grapple/pull abilities (Grapple Arm, Grapple)."
+ },
+ {
+  "q": "fps drops lag fix",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Tech support. FP: anything."
+ },
+ {
+  "q": "bloodthirster",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "League lifesteal item. FP: lifesteal items or Drifter Bloodscent (shares 'blood')."
+ }
+]

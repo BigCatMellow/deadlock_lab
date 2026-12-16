@@ -1,0 +1,16 @@
+{
+ "abs": {
+  "status_text": 0,
+  "errors": [
+   "Access to script at 'file:///assets/index-1SHOs8mn.js' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ "rel": {
+  "status_text": 0,
+  "errors": [
+   "Access to script at 'file:///tmp/nvc_multi_rel/assets/index-1SHOs8mn.js' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ }
+}

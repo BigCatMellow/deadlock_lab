@@ -1,0 +1,27 @@
+{
+ "n": 30,
+ "mean_jaccard": 1.0,
+ "baseline_editorial_jaccard": {
+  "a": 0.95,
+  "b": 0.95
+ },
+ "per_class": {
+  "editorial": {
+   "kappa": null,
+   "raw_agreement": 1.0,
+   "count_a": 30,
+   "count_b": 30
+  }
+ },
+ "mean_abs_claim_count_diff": 0.133,
+ "claims_total": {
+  "a": 53,
+  "b": 51
+ },
+ "disagreements": [],
+ "acceptance": {
+  "mean_jaccard_ge_0.80": true,
+  "qualifying_kappa_ge_0.60": true,
+  "beats_trivial_baseline": true
+ }
+}
