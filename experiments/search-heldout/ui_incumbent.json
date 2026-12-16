@@ -1,0 +1,1450 @@
+{
+ "incumbent_file_sha256": "be41dfe9a2c8167a5a1081f5801d0f25b0f98e2c21310d606fddb1ddea4450c9",
+ "chrome": "158.0.8127.107",
+ "page_errors": [],
+ "rows": [
+  {
+   "q": "Abrams",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Shotgun / spread"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Playing from behind",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Feeding and resource distribution",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 5
+   }
+  },
+  {
+   "q": "Lady Geist",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Pistol / revolver"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Mo & Krill",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Shotgun / spread"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Warp Stone",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Holliday",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Warp Stone",
+     "reason": "Short teleport and defensive repositioning."
+    }
+   ],
+   "totals": {
+    "hero": 6,
+    "item": 1
+   }
+  },
+  {
+   "q": "Toxic Bullets",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Toxic Bullets",
+     "reason": "Build a bleeding and healing-reduction effect through shots."
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "guide": 1
+   }
+  },
+  {
+   "q": "Unstoppable",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Shiv",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Unstoppable",
+     "reason": "Temporary protection from many disabling effects."
+    }
+   ],
+   "totals": {
+    "hero": 5,
+    "item": 1
+   }
+  },
+  {
+   "q": "Paradoxical Swap",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Ability: Paradoxical Swap \u2014 Trade positions with a target enemy"
+    },
+    {
+     "group": "ability",
+     "name": "Paradoxical Swap",
+     "reason": "Paradox \u2014 Trade positions with a target enemy"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Rejuvenating Aurora",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Dynamo",
+     "reason": "Ability: Rejuvenating Aurora \u2014 Channel group healing"
+    },
+    {
+     "group": "ability",
+     "name": "Rejuvenating Aurora",
+     "reason": "Dynamo \u2014 Channel group healing"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Spirit Snare",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Ability: Spirit Snare \u2014 Place a movement-restricting trap"
+    },
+    {
+     "group": "ability",
+     "name": "Spirit Snare",
+     "reason": "Grey Talon \u2014 Place a movement-restricting trap"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Crimson Slash",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Ability: Crimson Slash \u2014 Slash and heal from hero hits"
+    },
+    {
+     "group": "ability",
+     "name": "Crimson Slash",
+     "reason": "Yamato \u2014 Slash and heal from hero hits"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "spiritsnare",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "abrms",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "vindikta",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "mcginis",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "infernos",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "healbaine",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "warpstone",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "tesla bulets",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "lady giest",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "gray talon",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "ethreal shfit",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "kudzu conection",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "wra",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Wraith",
+     "reason": "SMG"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Map and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Souls and the economy",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit",
+     "reason": "Purple items mainly improve your hero\u2019s special abilities, such as attacks, healing or effects that stop enemies. They can make these abilities stronger, last longer, or become ready to use sooner."
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 26,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "kel",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Kelvin",
+     "reason": "Projectile / launcher"
+    },
+    {
+     "group": "guide",
+     "name": "Map and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Heroes and team roles",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Match phases and objectives",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 16
+   }
+  },
+  {
+   "q": "dyn",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Dynamo",
+     "reason": "Pistol / revolver"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Heroes and team roles",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Match phases and objectives",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 17
+   }
+  },
+  {
+   "q": "echo",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Bebop",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Echo Shard",
+     "reason": "Reset a selected ability under its rules."
+    },
+    {
+     "group": "guide",
+     "name": "Souls and the economy",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "guide": 1
+   }
+  },
+  {
+   "q": "tita",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Titanic Magazine",
+     "reason": "Large magazine capacity upgrade."
+    }
+   ],
+   "totals": {
+    "item": 1
+   }
+  },
+  {
+   "q": "healb",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Healbane",
+     "reason": "Apply healing reduction with Spirit damage."
+    },
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "guide": 2
+   }
+  },
+  {
+   "q": "ya",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "McGinnis",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Rat King",
+     "reason": "Ability: Royal Pestments \u2014 Improve durability and return some incoming bullet pressure."
+    },
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Shotgun / spread"
+    },
+    {
+     "group": "ability",
+     "name": "Royal Pestments",
+     "reason": "Rat King \u2014 Improve durability and return some incoming bullet pressure."
+    },
+    {
+     "group": "guide",
+     "name": "Match phases and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "M1, carries and farm priority",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Feeding and resource distribution",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Scaling, power spikes and tempo",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Pressure, space and map control",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 3,
+    "ability": 1,
+    "guide": 7
+   }
+  },
+  {
+   "q": "sil",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Ability: Infernal Resilience \u2014 Recover a portion of damage taken"
+    },
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Ability: Baba's Brew \u2014 Cycle between barriers, silence and burning tea"
+    },
+    {
+     "group": "hero",
+     "name": "Calico",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Ability: Strix Salvo \u2014 Lay missile marks for charged shots"
+    },
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Bullet Resilience",
+     "reason": "Reduce incoming bullet damage."
+    },
+    {
+     "group": "item",
+     "name": "Cursed Relic",
+     "reason": "Powerful disabling utility; check current effects."
+    },
+    {
+     "group": "item",
+     "name": "Escalating Resilience",
+     "reason": "Build protection through sustained combat."
+    },
+    {
+     "group": "item",
+     "name": "Frenzy",
+     "reason": "Gain combat speed and resilience at low health."
+    },
+    {
+     "group": "item",
+     "name": "Juggernaut",
+     "reason": "Defensive movement and combat resilience."
+    },
+    {
+     "group": "ability",
+     "name": "Infernal Resilience",
+     "reason": "Abrams \u2014 Recover a portion of damage taken"
+    },
+    {
+     "group": "ability",
+     "name": "Baba's Brew",
+     "reason": "Baba \u2014 Cycle between barriers, silence and burning tea"
+    },
+    {
+     "group": "ability",
+     "name": "Strix Salvo",
+     "reason": "Deadman Danny \u2014 Lay missile marks for charged shots"
+    },
+    {
+     "group": "ability",
+     "name": "Nox Nostra",
+     "reason": "Mina \u2014 Release silencing bats; bites grow the swarm"
+    },
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Macro and micro",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Silence",
+     "reason": "Prevents the use of affected abilities for a short time."
+    },
+    {
+     "group": "glossary",
+     "name": "Mobility",
+     "reason": "How easily a hero can reach a different position or escape danger."
+    }
+   ],
+   "totals": {
+    "hero": 9,
+    "item": 9,
+    "ability": 4,
+    "guide": 4,
+    "glossary": 2
+   }
+  },
+  {
+   "q": "anti heal",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Kelvin",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Decay",
+     "reason": "Apply damage over time and reduce healing."
+    },
+    {
+     "group": "item",
+     "name": "Healbane",
+     "reason": "Apply healing reduction with Spirit damage."
+    },
+    {
+     "group": "item",
+     "name": "Spirit Burn",
+     "reason": "Spirit burst triggers burning and healing reduction."
+    },
+    {
+     "group": "item",
+     "name": "Toxic Bullets",
+     "reason": "Build a bleeding and healing-reduction effect through shots."
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "M1, carries and farm priority",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Terminology and abbreviations",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Anti-heal",
+     "reason": "Reduces the health an enemy can recover."
+    }
+   ],
+   "totals": {
+    "hero": 3,
+    "item": 4,
+    "guide": 4,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "cdr",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Team-fight responsibilities",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 1
+   }
+  },
+  {
+   "q": "ammo",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Extended Magazine",
+     "reason": "Increase magazine capacity."
+    },
+    {
+     "group": "item",
+     "name": "Infinite Rounds",
+     "reason": "Legendary ammunition and piercing effect; verify current tooltip."
+    },
+    {
+     "group": "item",
+     "name": "Titanic Magazine",
+     "reason": "Large magazine capacity upgrade."
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "item": 3,
+    "guide": 1
+   }
+  },
+  {
+   "q": "cleanse",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Dispel Magic",
+     "reason": "Remove eligible negative effects."
+    },
+    {
+     "group": "item",
+     "name": "Nullification Burst",
+     "reason": "Legendary defensive utility; exact effect unverified."
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Cleanse",
+     "reason": "Removes certain harmful effects that an enemy has applied to you or an ally."
+    }
+   ],
+   "totals": {
+    "item": 2,
+    "guide": 2,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "spirit shred",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Seven",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Bullet Resist Shredder",
+     "reason": "Spirit damage weakens bullet defenses."
+    },
+    {
+     "group": "item",
+     "name": "Escalating Exposure",
+     "reason": "Repeated Spirit pressure increases vulnerability."
+    },
+    {
+     "group": "item",
+     "name": "Mystic Vulnerability",
+     "reason": "Increase vulnerability to Spirit damage."
+    },
+    {
+     "group": "item",
+     "name": "Spirit Rend",
+     "reason": "Precision pressure that weakens Spirit defenses."
+    },
+    {
+     "group": "item",
+     "name": "Spirit Shredder",
+     "reason": "Use gunfire to increase subsequent Spirit pressure."
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "item": 6,
+    "guide": 2
+   }
+  },
+  {
+   "q": "hs booster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "bullet armor",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Venator",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Vindicta",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Armor Piercer",
+     "reason": "Improve weapon damage against armored targets."
+    },
+    {
+     "group": "item",
+     "name": "Plated Armor",
+     "reason": "Protection against weapon pressure; check exact mitigation."
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "item": 2
+   }
+  },
+  {
+   "q": "invis",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "stop their healing",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "escape",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Apollo",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Pocket",
+     "reason": "Burst damage and escapes"
+    },
+    {
+     "group": "hero",
+     "name": "Rem",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Solomon",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Warden",
+     "reason": "Ability: Binding Word \u2014 Trap an enemy who fails to escape an area"
+    },
+    {
+     "group": "item",
+     "name": "Magic Carpet",
+     "reason": "Travel through the air on a magic carpet."
+    },
+    {
+     "group": "item",
+     "name": "Majestic Leap",
+     "reason": "Launch yourself high for repositioning."
+    },
+    {
+     "group": "item",
+     "name": "Rescue Beam",
+     "reason": "Heal and reposition an allied target."
+    },
+    {
+     "group": "item",
+     "name": "Warp Stone",
+     "reason": "Short teleport and defensive repositioning."
+    },
+    {
+     "group": "ability",
+     "name": "Binding Word",
+     "reason": "Warden \u2014 Trap an enemy who fails to escape an area"
+    },
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Farming efficiency and opportunity cost",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Team-fight responsibilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Vitality",
+     "reason": "Green items mainly help you stay alive. They can let you take more damage, recover lost health, or escape dangerous fights."
+    },
+    {
+     "group": "glossary",
+     "name": "Cooldown",
+     "reason": "The time before you can use an ability or item again."
+    },
+    {
+     "group": "glossary",
+     "name": "CC",
+     "reason": "A short name for effects that stop or limit what an enemy can do, such as moving or using abilities."
+    },
+    {
+     "group": "glossary",
+     "name": "Slow",
+     "reason": "Reduces movement speed or another speed specified by the effect."
+    },
+    {
+     "group": "glossary",
+     "name": "Peeling",
+     "reason": "Protect a teammate by disrupting enemies that attack them."
+    }
+   ],
+   "totals": {
+    "hero": 6,
+    "item": 4,
+    "ability": 1,
+    "guide": 5,
+    "glossary": 8
+   }
+  },
+  {
+   "q": "counter invisible",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "keep getting stunned",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "too much spirit damage",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 2
+   }
+  },
+  {
+   "q": "heal teammates",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Ivy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "guide",
+     "name": "M1, carries and farm priority",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and objective trading",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Team-fight responsibilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Support",
+     "reason": "A way of playing that focuses on helping teammates survive or defeat enemies."
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 3,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "shoot faster",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Weapon",
+     "reason": "Orange items mainly help you deal damage by shooting enemies. They can make bullets hit harder, let you shoot faster, or reduce the time you spend reloading."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "stop them shooting",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "arctic",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Kelvin",
+     "reason": "Ability: Arctic Beam \u2014 Track enemies with slowing ice"
+    },
+    {
+     "group": "item",
+     "name": "Arctic Blast",
+     "reason": "Area Spirit attack with strong movement control."
+    },
+    {
+     "group": "ability",
+     "name": "Arctic Beam",
+     "reason": "Kelvin \u2014 Track enemies with slowing ice"
+    },
+    {
+     "group": "guide",
+     "name": "Heroes and team roles",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "ability": 1,
+    "guide": 1
+   }
+  },
+  {
+   "q": "kinetic",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Dynamo",
+     "reason": "Ability: Kinetic Pulse \u2014 Ground wave knocks targets upward"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Ability: Kinetic Carbine \u2014 Charge a weapon-scaled Spirit shot that stops time"
+    },
+    {
+     "group": "item",
+     "name": "Kinetic Dash",
+     "reason": "Reward dash movement with weapon benefits."
+    },
+    {
+     "group": "ability",
+     "name": "Kinetic Pulse",
+     "reason": "Dynamo \u2014 Ground wave knocks targets upward"
+    },
+    {
+     "group": "ability",
+     "name": "Kinetic Carbine",
+     "reason": "Paradox \u2014 Charge a weapon-scaled Spirit shot that stops time"
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "item": 1,
+    "ability": 2
+   }
+  },
+  {
+   "q": "bola",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Silver",
+     "reason": "Ability: Entangling Bola \u2014 Restrict enemy movement"
+    },
+    {
+     "group": "hero",
+     "name": "Vyper",
+     "reason": "Ability: Petrifying Bola \u2014 Disable a direct-hit target while blocking most damage"
+    },
+    {
+     "group": "ability",
+     "name": "Entangling Bola",
+     "reason": "Silver \u2014 Restrict enemy movement"
+    },
+    {
+     "group": "ability",
+     "name": "Petrifying Bola",
+     "reason": "Vyper \u2014 Disable a direct-hit target while blocking most damage"
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "ability": 2
+   }
+  },
+  {
+   "q": "barrage",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "McGinnis",
+     "reason": "Ability: Heavy Barrage \u2014 Target an area with a rocket volley"
+    },
+    {
+     "group": "hero",
+     "name": "Pocket",
+     "reason": "Ability: Barrage \u2014 Land projectiles to build damage amplification"
+    },
+    {
+     "group": "ability",
+     "name": "Heavy Barrage",
+     "reason": "McGinnis \u2014 Target an area with a rocket volley"
+    },
+    {
+     "group": "ability",
+     "name": "Barrage",
+     "reason": "Pocket \u2014 Land projectiles to build damage amplification"
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "ability": 2
+   }
+  },
+  {
+   "q": "shadow",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Calico",
+     "reason": "Ability: Return to Shadows \u2014 Become untargetable and damage nearby foes twice"
+    },
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Ability: Shadow Transformation \u2014 Refresh abilities and gain defensive power"
+    },
+    {
+     "group": "item",
+     "name": "Shadow Strike",
+     "reason": "Stamina-linked stealth and melee utility; verify trigger."
+    },
+    {
+     "group": "item",
+     "name": "Shadow Weave",
+     "reason": "Use concealment to set up an attack."
+    },
+    {
+     "group": "ability",
+     "name": "Return to Shadows",
+     "reason": "Calico \u2014 Become untargetable and damage nearby foes twice"
+    },
+    {
+     "group": "ability",
+     "name": "Shadow Transformation",
+     "reason": "Yamato \u2014 Refresh abilities and gain defensive power"
+    }
+   ],
+   "totals": {
+    "hero": 2,
+    "item": 2,
+    "ability": 2
+   }
+  },
+  {
+   "q": "flash",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "blink",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "black king bar",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "mana potion",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "reaper",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "pudge",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "qwzxv",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "asdf",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "x",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Apollo",
+     "reason": "Ability: Disengaging Sigil \u2014 Retreat behind a slowing explosion"
+    },
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Ability: Granny Long Legs \u2014 Extend bench legs for movement and kicks"
+    },
+    {
+     "group": "hero",
+     "name": "Bebop",
+     "reason": "Ability: Exploding Uppercut \u2014 Launch enemies or allies"
+    },
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Celestial Blessing",
+     "reason": "Legendary support effect; exact behavior unverified."
+    },
+    {
+     "group": "item",
+     "name": "Disarming Hex",
+     "reason": "Prevent a target from shooting temporarily."
+    },
+    {
+     "group": "item",
+     "name": "Duration Extender",
+     "reason": "Extend eligible ability effects."
+    },
+    {
+     "group": "item",
+     "name": "Escalating Exposure",
+     "reason": "Repeated Spirit pressure increases vulnerability."
+    },
+    {
+     "group": "item",
+     "name": "Express Shot",
+     "reason": "Increase short-burst weapon pressure; check firing trigger."
+    },
+    {
+     "group": "ability",
+     "name": "Disengaging Sigil",
+     "reason": "Apollo \u2014 Retreat behind a slowing explosion"
+    },
+    {
+     "group": "ability",
+     "name": "Granny Long Legs",
+     "reason": "Baba \u2014 Extend bench legs for movement and kicks"
+    },
+    {
+     "group": "ability",
+     "name": "Exploding Uppercut",
+     "reason": "Bebop \u2014 Launch enemies or allies"
+    },
+    {
+     "group": "ability",
+     "name": "Sticky Bomb",
+     "reason": "Bebop \u2014 Attach a delayed explosive that grows with hits"
+    },
+    {
+     "group": "ability",
+     "name": "Gloom Bombs",
+     "reason": "Calico \u2014 Scatter delayed explosives"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Map and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Souls and the economy",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Gun terms",
+     "reason": "Firing pattern, range, aiming, magazine size and rhythm describe how a gun handles. These are useful comparisons, not a rating of the hero\u2019s strength."
+    },
+    {
+     "group": "glossary",
+     "name": "Build mix",
+     "reason": "A suggested balance between stronger gun attacks, staying alive, and improving your special abilities."
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit",
+     "reason": "Purple items mainly improve your hero\u2019s special abilities, such as attacks, healing or effects that stop enemies. They can make these abilities stronger, last longer, or become ready to use sooner."
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit Power",
+     "reason": "A number that increases the strength of certain special abilities and other effects. The game specifies which effects benefit from it."
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit scaling",
+     "reason": "How much an ability changes when you increase the stat called Spirit Power."
+    }
+   ],
+   "totals": {
+    "hero": 44,
+    "item": 30,
+    "ability": 22,
+    "guide": 28,
+    "glossary": 85
+   }
+  }
+ ]
+}

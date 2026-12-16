@@ -1,0 +1,1153 @@
+[
+ {
+  "q": "Abrams",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "abrams"
+   }
+  ],
+  "acceptable": [],
+  "note": "hero name"
+ },
+ {
+  "q": "Lady Geist",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "lady-geist"
+   }
+  ],
+  "acceptable": [],
+  "note": "multi-word hero"
+ },
+ {
+  "q": "Mo & Krill",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "mo-krill"
+   }
+  ],
+  "acceptable": [],
+  "note": "hero with ampersand"
+ },
+ {
+  "q": "Warp Stone",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "warp-stone"
+   }
+  ],
+  "acceptable": [],
+  "note": "multi-word item"
+ },
+ {
+  "q": "Toxic Bullets",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "toxic-bullets"
+   }
+  ],
+  "acceptable": [],
+  "note": "multi-word item; other *Bullets items fine lower"
+ },
+ {
+  "q": "Unstoppable",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "item",
+    "id": "unstoppable"
+   }
+  ],
+  "acceptable": [],
+  "note": "single-word item"
+ },
+ {
+  "q": "Paradoxical Swap",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "paradox/paradoxical-swap"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "paradox"
+   }
+  ],
+  "note": "ability; owning hero ok"
+ },
+ {
+  "q": "Rejuvenating Aurora",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "dynamo/rejuvenating-aurora"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "dynamo"
+   }
+  ],
+  "note": "ability; owning hero ok"
+ },
+ {
+  "q": "Spirit Snare",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "grey-talon/spirit-snare"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "grey-talon"
+   }
+  ],
+  "note": "ability sharing 'Spirit' with many items"
+ },
+ {
+  "q": "Crimson Slash",
+  "category": "exact",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "yamato/crimson-slash"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "yamato"
+   }
+  ],
+  "note": "other *Slash abilities fine lower"
+ },
+ {
+  "q": "spiritsnare",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "grey-talon/spirit-snare"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "grey-talon"
+   }
+  ],
+  "note": "missing space"
+ },
+ {
+  "q": "abrms",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "abrams"
+   }
+  ],
+  "acceptable": [],
+  "note": "dropped vowel"
+ },
+ {
+  "q": "vindikta",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "vindicta"
+   }
+  ],
+  "acceptable": [],
+  "note": "phonetic c->k"
+ },
+ {
+  "q": "mcginis",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "mcginnis"
+   }
+  ],
+  "acceptable": [],
+  "note": "dropped double n"
+ },
+ {
+  "q": "infernos",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "infernus"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "abrams/infernal-resilience"
+   }
+  ],
+  "note": "u->o substitution + trailing s (double error)"
+ },
+ {
+  "q": "healbaine",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healbane"
+   }
+  ],
+  "acceptable": [],
+  "note": "phonetic insertion"
+ },
+ {
+  "q": "warpstone",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "item",
+    "id": "warp-stone"
+   }
+  ],
+  "acceptable": [],
+  "note": "missing space"
+ },
+ {
+  "q": "tesla bulets",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "item",
+    "id": "tesla-bullets"
+   }
+  ],
+  "acceptable": [],
+  "note": "dropped letter in second word"
+ },
+ {
+  "q": "lady giest",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "lady-geist"
+   }
+  ],
+  "acceptable": [],
+  "note": "transposition ei->ie"
+ },
+ {
+  "q": "gray talon",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "grey-talon"
+   }
+  ],
+  "acceptable": [],
+  "note": "US spelling variant"
+ },
+ {
+  "q": "ethreal shfit",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "item",
+    "id": "ethereal-shift"
+   }
+  ],
+  "acceptable": [],
+  "note": "double error: dropped letter + transposition"
+ },
+ {
+  "q": "kudzu conection",
+  "category": "misspelling",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "ivy/kudzu-connection"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "ivy"
+   }
+  ],
+  "note": "dropped double n"
+ },
+ {
+  "q": "wra",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "wraith"
+   }
+  ],
+  "acceptable": [],
+  "note": "only name starting 'wra'"
+ },
+ {
+  "q": "kel",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "kelvin"
+   }
+  ],
+  "acceptable": [],
+  "note": "prefix of Kelvin"
+ },
+ {
+  "q": "dyn",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "dynamo"
+   }
+  ],
+  "acceptable": [],
+  "note": "prefix of Dynamo"
+ },
+ {
+  "q": "echo",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "item",
+    "id": "echo-shard"
+   }
+  ],
+  "acceptable": [],
+  "note": "first word of Echo Shard"
+ },
+ {
+  "q": "tita",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "item",
+    "id": "titanic-magazine"
+   }
+  ],
+  "acceptable": [],
+  "note": "prefix of Titanic Magazine"
+ },
+ {
+  "q": "healb",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healbane"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "healing-booster"
+   }
+  ],
+  "note": "user typing Healbane; healing* items acceptable but Healbane must show"
+ },
+ {
+  "q": "ya",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "yamato"
+   }
+  ],
+  "acceptable": [],
+  "note": "2-char prefix; only Yamato starts with 'ya'"
+ },
+ {
+  "q": "sil",
+  "category": "partial",
+  "targets": [
+   {
+    "group": "hero",
+    "id": "silver"
+   },
+   {
+    "group": "item",
+    "id": "silencer"
+   },
+   {
+    "group": "item",
+    "id": "silence-wave"
+   }
+  ],
+  "acceptable": [],
+  "note": "three names start with 'sil'; any is a fair guess"
+ },
+ {
+  "q": "anti heal",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healbane"
+   },
+   {
+    "group": "item",
+    "id": "decay"
+   },
+   {
+    "group": "item",
+    "id": "toxic-bullets"
+   },
+   {
+    "group": "item",
+    "id": "spirit-burn"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "venator/consecrating-grenade"
+   }
+  ],
+  "note": "items tagged 'anti heal'; Venator nade 'cut healing'"
+ },
+ {
+  "q": "cdr",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "superior-cooldown"
+   },
+   {
+    "group": "item",
+    "id": "transcendent-cooldown"
+   },
+   {
+    "group": "item",
+    "id": "compress-cooldown"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "rapid-recharge"
+   },
+   {
+    "group": "item",
+    "id": "refresher"
+   },
+   {
+    "group": "item",
+    "id": "echo-shard"
+   },
+   {
+    "group": "item",
+    "id": "enchanter-s-emblem"
+   },
+   {
+    "group": "item",
+    "id": "witchmail"
+   },
+   {
+    "group": "item",
+    "id": "mystic-conduit"
+   }
+  ],
+  "note": "cooldown reduction; 'cdr' absent from data, must expand"
+ },
+ {
+  "q": "ammo",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "extended-magazine"
+   },
+   {
+    "group": "item",
+    "id": "titanic-magazine"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "infinite-rounds"
+   },
+   {
+    "group": "ability",
+    "id": "billy/blasted"
+   }
+  ],
+  "note": "tag 'ammo magazine'"
+ },
+ {
+  "q": "cleanse",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "dispel-magic"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "nullification-burst"
+   },
+   {
+    "group": "item",
+    "id": "debuff-reducer"
+   }
+  ],
+  "note": "tag 'cleanse'; Dispel Magic is the player answer"
+ },
+ {
+  "q": "spirit shred",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "spirit-shredder"
+   },
+   {
+    "group": "item",
+    "id": "mystic-vulnerability"
+   },
+   {
+    "group": "item",
+    "id": "escalating-exposure"
+   },
+   {
+    "group": "item",
+    "id": "spirit-rend"
+   },
+   {
+    "group": "item",
+    "id": "spirit-strike"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "bullet-resist-shredder"
+   },
+   {
+    "group": "ability",
+    "id": "shiv/slice-and-dice"
+   },
+   {
+    "group": "ability",
+    "id": "graves/essence-theft"
+   }
+  ],
+  "note": "tag 'spirit resistance shred'"
+ },
+ {
+  "q": "hs booster",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "headshot-booster"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "headhunter"
+   },
+   {
+    "group": "item",
+    "id": "crippling-headshot"
+   },
+   {
+    "group": "item",
+    "id": "weakening-headshot"
+   }
+  ],
+  "note": "hs = headshot"
+ },
+ {
+  "q": "bullet armor",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "item",
+    "id": "bullet-resilience"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "battle-vest"
+   },
+   {
+    "group": "item",
+    "id": "metal-skin"
+   },
+   {
+    "group": "item",
+    "id": "plated-armor"
+   },
+   {
+    "group": "item",
+    "id": "weapon-shielding"
+   },
+   {
+    "group": "item",
+    "id": "escalating-resilience"
+   },
+   {
+    "group": "item",
+    "id": "return-fire"
+   }
+  ],
+  "note": "bullet armor = bullet resistance"
+ },
+ {
+  "q": "invis",
+  "category": "synonym",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "haze/smoke-bomb"
+   },
+   {
+    "group": "item",
+    "id": "shadow-weave"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "cloak-of-opportunity"
+   },
+   {
+    "group": "item",
+    "id": "shadow-strike"
+   },
+   {
+    "group": "item",
+    "id": "stalker"
+   },
+   {
+    "group": "item",
+    "id": "veil-walker"
+   },
+   {
+    "group": "hero",
+    "id": "haze"
+   },
+   {
+    "group": "ability",
+    "id": "pocket/enchanter-s-satchel"
+   }
+  ],
+  "note": "invis = stealth/concealment; 'invis' absent from data"
+ },
+ {
+  "q": "stop their healing",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healbane"
+   },
+   {
+    "group": "item",
+    "id": "decay"
+   },
+   {
+    "group": "item",
+    "id": "toxic-bullets"
+   },
+   {
+    "group": "item",
+    "id": "spirit-burn"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "venator/consecrating-grenade"
+   }
+  ],
+  "note": "anti heal tags / 'reduce healing'"
+ },
+ {
+  "q": "escape",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "warp-stone"
+   },
+   {
+    "group": "item",
+    "id": "magic-carpet"
+   },
+   {
+    "group": "item",
+    "id": "majestic-leap"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "rescue-beam"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/project-mind"
+   },
+   {
+    "group": "ability",
+    "id": "mina/sanguine-retreat"
+   },
+   {
+    "group": "ability",
+    "id": "apollo/disengaging-sigil"
+   },
+   {
+    "group": "ability",
+    "id": "pocket/flying-cloak"
+   },
+   {
+    "group": "item",
+    "id": "ethereal-shift"
+   }
+  ],
+  "note": "tag 'escape'"
+ },
+ {
+  "q": "counter invisible",
+  "category": "intent-unsupported",
+  "targets": [],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "venator/hex-lined-snap-trap"
+   },
+   {
+    "group": "ability",
+    "id": "drifter/bloodscent"
+   }
+  ],
+  "note": "no item/text about detecting stealth; reveal/track abilities tolerable; stealth items (Smoke Bomb, Shadow Weave) are wrong-direction"
+ },
+ {
+  "q": "keep getting stunned",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "unstoppable"
+   },
+   {
+    "group": "item",
+    "id": "dispel-magic"
+   },
+   {
+    "group": "item",
+    "id": "debuff-reducer"
+   },
+   {
+    "group": "item",
+    "id": "indomitable"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "reactive-barrier"
+   },
+   {
+    "group": "item",
+    "id": "nullification-burst"
+   }
+  ],
+  "note": "protection from disabling/negative effects; stun-dealing abilities are wrong-direction"
+ },
+ {
+  "q": "too much spirit damage",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "spirit-resilience"
+   },
+   {
+    "group": "item",
+    "id": "spellbreaker"
+   },
+   {
+    "group": "item",
+    "id": "spirit-shielding"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "enchanter-s-emblem"
+   },
+   {
+    "group": "item",
+    "id": "spirit-sap"
+   }
+  ],
+  "note": "'Reduce incoming Spirit damage' etc.; Spirit power items are wrong-direction"
+ },
+ {
+  "q": "heal teammates",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "healing-nova"
+   },
+   {
+    "group": "item",
+    "id": "rescue-beam"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "restorative-locket"
+   },
+   {
+    "group": "item",
+    "id": "celestial-blessing"
+   },
+   {
+    "group": "item",
+    "id": "healing-tempo"
+   },
+   {
+    "group": "ability",
+    "id": "dynamo/rejuvenating-aurora"
+   },
+   {
+    "group": "ability",
+    "id": "kelvin/frozen-shelter"
+   },
+   {
+    "group": "ability",
+    "id": "mcginnis/medicinal-specter"
+   },
+   {
+    "group": "ability",
+    "id": "nurse-harrow/healing-needles"
+   },
+   {
+    "group": "ability",
+    "id": "paige/rallying-charge"
+   },
+   {
+    "group": "ability",
+    "id": "kelvin/frost-grenade"
+   },
+   {
+    "group": "hero",
+    "id": "dynamo"
+   },
+   {
+    "group": "hero",
+    "id": "nurse-harrow"
+   }
+  ],
+  "note": "'Restore health to nearby allies' / 'Heal ... an allied target'"
+ },
+ {
+  "q": "shoot faster",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "rapid-rounds"
+   },
+   {
+    "group": "item",
+    "id": "swift-striker"
+   },
+   {
+    "group": "item",
+    "id": "burst-fire"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "item",
+    "id": "active-reload"
+   },
+   {
+    "group": "item",
+    "id": "blood-tribute"
+   },
+   {
+    "group": "item",
+    "id": "frenzy"
+   },
+   {
+    "group": "item",
+    "id": "heroic-aura"
+   },
+   {
+    "group": "item",
+    "id": "kinetic-dash"
+   },
+   {
+    "group": "item",
+    "id": "fury-trance"
+   },
+   {
+    "group": "item",
+    "id": "vampiric-burst"
+   },
+   {
+    "group": "item",
+    "id": "healing-tempo"
+   },
+   {
+    "group": "item",
+    "id": "electric-slippers"
+   },
+   {
+    "group": "item",
+    "id": "spiritual-overflow"
+   },
+   {
+    "group": "item",
+    "id": "battle-vest"
+   },
+   {
+    "group": "ability",
+    "id": "wraith/full-auto"
+   },
+   {
+    "group": "ability",
+    "id": "silver/slam-fire"
+   }
+  ],
+  "note": "rate of fire / firing speed"
+ },
+ {
+  "q": "stop them shooting",
+  "category": "intent",
+  "targets": [
+   {
+    "group": "item",
+    "id": "disarming-hex"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "ability",
+    "id": "mo-krill/sand-blast"
+   },
+   {
+    "group": "item",
+    "id": "phantom-strike"
+   },
+   {
+    "group": "item",
+    "id": "rusted-barrel"
+   },
+   {
+    "group": "item",
+    "id": "suppressor"
+   },
+   {
+    "group": "item",
+    "id": "inhibitor"
+   }
+  ],
+  "note": "'Prevent a target from shooting'"
+ },
+ {
+  "q": "arctic",
+  "category": "ambiguous",
+  "targets": [
+   {
+    "group": "item",
+    "id": "arctic-blast"
+   },
+   {
+    "group": "ability",
+    "id": "kelvin/arctic-beam"
+   }
+  ],
+  "acceptable": [
+   {
+    "group": "hero",
+    "id": "kelvin"
+   }
+  ],
+  "note": "item + ability share word"
+ },
+ {
+  "q": "kinetic",
+  "category": "ambiguous",
+  "targets": [
+   {
+    "group": "item",
+    "id": "kinetic-dash"
+   },
+   {
+    "group": "ability",
+    "id": "dynamo/kinetic-pulse"
+   },
+   {
+    "group": "ability",
+    "id": "paradox/kinetic-carbine"
+   }
+  ],
+  "acceptable": [],
+  "note": "item + two abilities"
+ },
+ {
+  "q": "bola",
+  "category": "ambiguous",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "silver/entangling-bola"
+   },
+   {
+    "group": "ability",
+    "id": "vyper/petrifying-bola"
+   }
+  ],
+  "acceptable": [],
+  "note": "two abilities"
+ },
+ {
+  "q": "barrage",
+  "category": "ambiguous",
+  "targets": [
+   {
+    "group": "ability",
+    "id": "pocket/barrage"
+   },
+   {
+    "group": "ability",
+    "id": "mcginnis/heavy-barrage"
+   }
+  ],
+  "acceptable": [],
+  "note": "exact ability + another ability"
+ },
+ {
+  "q": "shadow",
+  "category": "ambiguous",
+  "targets": [
+   {
+    "group": "item",
+    "id": "shadow-weave"
+   },
+   {
+    "group": "item",
+    "id": "shadow-strike"
+   },
+   {
+    "group": "ability",
+    "id": "yamato/shadow-transformation"
+   },
+   {
+    "group": "ability",
+    "id": "calico/return-to-shadows"
+   }
+  ],
+  "acceptable": [],
+  "note": "two items + two abilities"
+ },
+ {
+  "q": "flash",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "LoL/Dota term, absent; Alchemical Flask (1 edit) would be a fuzzy false positive"
+ },
+ {
+  "q": "blink",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Dota term, absent; any mobility item shown is a false positive (no 'blink' text)"
+ },
+ {
+  "q": "black king bar",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Dota item; 'king' fuzzy-matching Kingside Knight/Rat King is a false positive"
+ },
+ {
+  "q": "mana potion",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "no mana in Deadlock; 'mana' only as substring of 'management' in notes"
+ },
+ {
+  "q": "reaper",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Overwatch hero; Rend/Rake/Rem fuzzy hits are false positives"
+ },
+ {
+  "q": "pudge",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "Dota hero; any result is false positive"
+ },
+ {
+  "q": "qwzxv",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "gibberish"
+ },
+ {
+  "q": "asdf",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "keyboard mash"
+ },
+ {
+  "q": "x",
+  "category": "negative",
+  "targets": [],
+  "acceptable": [],
+  "note": "single char; ranking Paradox/Vexing Bolt etc. by substring is noise"
+ }
+]

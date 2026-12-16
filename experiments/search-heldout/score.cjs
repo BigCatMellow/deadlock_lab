@@ -1,0 +1,66 @@
+// Score incumbent UI results and candidate top-row/fallback designs on the frozen held-out set.
+// Usage: node score.cjs <incumbent_checkout> <libs_dir_with_minisearch_and_fuse> > scores.json
+// Candidates were specified before the held-out results were inspected; see README.
+const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto"), assert = require("node:assert/strict");
+const [root, libs] = process.argv.slice(2);
+const MSMod = require(path.join(libs, "node_modules/minisearch/dist/cjs/index.cjs")); const MiniSearch = MSMod.default || MSMod;
+const FuseMod = require(path.join(libs, "node_modules/fuse.js")); const Fuse = FuseMod.default || FuseMod;
+const here = __dirname;
+const pinned = { heroes: "59350f1fa400a6db2f7999ee7b716fa05f372b1e", items: "e5801ea5e0dfd9f823e473765754a9f7d19bec20" };
+const read = (f, sha) => { const d = fs.readFileSync(path.join(root, "src/data", f)); const a = crypto.createHash("sha1").update("blob " + d.length + "\0").update(d).digest("hex"); assert.equal(a, sha, f); return JSON.parse(d) };
+const heroes = read("heroes.json", pinned.heroes), items = read("items.json", pinned.items);
+const queries = JSON.parse(fs.readFileSync(path.join(here, "queries.json")));
+const ui = JSON.parse(fs.readFileSync(path.join(here, "ui_incumbent.json")));
+assert.equal(ui.rows.length, queries.length);
+const norm = v => String(v ?? "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+// Same reduced record text as experiments/search-relevance/probe.cjs.
+const cats = { Orange: "Weapon", Green: "Vitality", Purple: "Spirit" };
+const records = [...heroes.map(h => ({ group: "hero", id: h.id, name: h.name, text: [h.name, h.weapon, h.weaponClass, h.role, h.loop, h.counter, h.tags.join(" "), h.abilities.map(a => a.name + " " + a.effect).join(" "), h.stages.flatMap(s => s.items).join(" "), h.burst ? "burst rifle" : ""].join(" ") })),
+  ...items.map(i => ({ group: "item", id: i.id, name: i.name, text: [i.name, i.tags, i.effect, i.color, cats[i.color]].join(" ") })),
+  ...heroes.flatMap(h => h.abilities.map(a => ({ group: "ability", id: h.id + "/" + a.id, name: a.name, text: a.name + " " + a.effect, hero: h.name })))];
+records.forEach((r, i) => r.key = i);
+// Map incumbent UI rows to ids.
+const byName = (g, n) => records.find(r => r.group === g && r.name === n);
+function uiRowId(row) {
+  if (row.group === "ability") { const hero = row.reason.split(" — ")[0]; const r = records.find(x => x.group === "ability" && x.name === row.name && x.hero === hero); return r && r.id }
+  if (row.group === "hero" || row.group === "item") { const r = byName(row.group, row.name); return r && r.id }
+  return null;
+}
+for (const r of ui.rows) for (const v of r.visible) { v.id = uiRowId(v); if ((v.group === "hero" || v.group === "item" || v.group === "ability")) assert.ok(v.id, "unmapped " + JSON.stringify(v)) }
+// One-edit check from probe.cjs.
+function oneEdit(a, b) { if (a === b) return true; if (Math.abs(a.length - b.length) > 1) return false; if (a.length === b.length) { const d = []; for (let k = 0; k < a.length; k++) if (a[k] !== b[k]) d.push(k); return d.length === 1 || (d.length === 2 && d[1] === d[0] + 1 && a[d[0]] === b[d[1]] && a[d[1]] === b[d[0]]) } if (a.length > b.length) [a, b] = [b, a]; let j = 0; while (j < a.length && a[j] === b[j]) j++; return a.slice(j) === b.slice(j + 1) }
+// Fixed a-priori library options (documented defaults/examples), not tuned on this set.
+const ms = new MiniSearch({ fields: ["name", "text"], storeFields: [], idField: "key" });
+ms.addAll(records);
+const msOpts = { prefix: true, fuzzy: 0.2, boost: { name: 2 } };
+const fuse = new Fuse(records, { keys: [{ name: "name", weight: 2 }, { name: "text", weight: 1 }], ignoreLocation: true });
+const top = (list, n) => list.slice(0, n).map(r => ({ group: r.group, id: r.id, name: r.name }));
+const strip = rows => rows.map(v => ({ group: v.group, id: v.id, name: v.name }));
+function bestMatch(q) { const n = norm(q); if (!n) return []; const ex = records.filter(r => norm(r.name) === n); if (ex.length) return top(ex, 1); if (n.length < 2) return []; const pre = records.filter(r => norm(r.name).startsWith(n)); return top(pre, 1) }
+const designs = {
+  incumbent: (q, inc) => inc,
+  C1_best_match: (q, inc) => [...bestMatch(q), ...inc],
+  C2_best_match_plus_typo: (q, inc) => { const b = bestMatch(q); if (inc.length || b.length) return [...b, ...inc]; const n = norm(q); return n.length < 5 ? [] : top(records.filter(r => oneEdit(n, norm(r.name))), 5) },
+  C3_minisearch_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = ms.search(q, msOpts).map(h => records[h.id]); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
+  C4_fuse_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = fuse.search(q).map(h => h.item); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
+};
+const KEY = t => t.group + ":" + t.id;
+const out = { incumbent_file_sha256: ui.incumbent_file_sha256, chrome: ui.chrome, libs: { minisearch: require(path.join(libs, "node_modules/minisearch/package.json")).version, fuse: require(path.join(libs, "node_modules/fuse.js/package.json")).version }, summary: {}, rows: [] };
+for (const [name, fn] of Object.entries(designs)) {
+  const S = {}; const add = (c, k, v) => { S[c] ??= { n: 0, found: 0, pos1: 0, keysSum: 0, falseRows: 0, acceptableOnly: 0 }; S[c][k] += v };
+  queries.forEach((qq, i) => {
+    const inc = strip(ui.rows[i].visible); const shown = fn(qq.q, inc).filter(v => ["hero", "item", "ability"].includes(v.group) || true);
+    const tgt = new Set(qq.targets.map(KEY)), acc = new Set(qq.acceptable.map(KEY));
+    const pos = shown.findIndex(v => tgt.has(KEY(v))) + 1;
+    const core = shown.filter(v => ["hero", "item", "ability"].includes(v.group));
+    const c = qq.category; add(c, "n", 1);
+    if (tgt.size) { add(c, "found", pos > 0 ? 1 : 0); add(c, "pos1", pos === 1 ? 1 : 0); add(c, "keysSum", pos > 0 ? pos : 0); if (!pos && shown.some(v => acc.has(KEY(v)))) add(c, "acceptableOnly", 1) }
+    else add(c, "falseRows", core.filter(v => !acc.has(KEY(v))).length ? 1 : 0);
+    out.rows.push({ design: name, q: qq.q, category: c, pos, shown: shown.slice(0, 8).map(v => v.group[0] + ":" + v.name) });
+  });
+  const T = { n: 0, found: 0, pos1: 0, keysSum: 0, scored: 0, negN: 0, negFalse: 0 };
+  for (const [c, s] of Object.entries(S)) { if (c === "negative" || c === "intent-unsupported") { T.negN += s.n; T.negFalse += s.falseRows } else { T.scored += s.n; T.found += s.found; T.pos1 += s.pos1; T.keysSum += s.keysSum } }
+  T.meanArrowPressesWhenFound = +(T.keysSum / Math.max(1, T.found)).toFixed(2);
+  out.summary[name] = { total: T, byCategory: S };
+}
+console.log(JSON.stringify(out, null, 1));

@@ -1,0 +1,64 @@
+{
+ "offline_file": {
+  "url": "file:///home/claude/bigcatmellow/deadlock/dist/Deadlock_Companion.html",
+  "samples": [
+   {
+    "ready_s": 0.916,
+    "first_search_s": 2.015,
+    "js_heap_used_mb": 95.5,
+    "dom_chars": 91374034,
+    "responses": 1
+   },
+   {
+    "ready_s": 0.868,
+    "first_search_s": 1.807,
+    "js_heap_used_mb": 95.5,
+    "dom_chars": 91369218,
+    "responses": 1
+   },
+   {
+    "ready_s": 0.866,
+    "first_search_s": 2.043,
+    "js_heap_used_mb": 95.5,
+    "dom_chars": 91254626,
+    "responses": 1
+   }
+  ],
+  "median_ready_s": 0.868,
+  "median_first_search_s": 2.015
+ },
+ "web_build_local_http": {
+  "url": "http://127.0.0.1:PORT/dist/web/index.html",
+  "samples": [
+   {
+    "ready_s": 0.277,
+    "first_search_s": 0.766,
+    "js_heap_used_mb": 7.2,
+    "dom_chars": 1593656,
+    "responses": 30
+   },
+   {
+    "ready_s": 0.291,
+    "first_search_s": 0.736,
+    "js_heap_used_mb": 7.2,
+    "dom_chars": 1593656,
+    "responses": 30
+   },
+   {
+    "ready_s": 0.28,
+    "first_search_s": 0.777,
+    "js_heap_used_mb": 7.2,
+    "dom_chars": 1593656,
+    "responses": 30
+   }
+  ],
+  "median_ready_s": 0.28,
+  "median_first_search_s": 0.766
+ },
+ "bytes": {
+  "offline_file": 86283321,
+  "web_build_total": 65063195,
+  "web_build_files": 1042
+ },
+ "chrome": "system google-chrome"
+}
