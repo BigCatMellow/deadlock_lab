@@ -27,4 +27,12 @@ Reject a treatment if correctness or accessibility worsens; investigate if time 
 
 ## Evidence and next action
 
-Eight deterministic search cases exercised by operator during authoring; browser execution and the checked-in Node runner still need independent reproduction. No real user timings, baseline benchmark or comparative winner. Next: run the exact committed Node runner and both browser modes, correct defects, then collect paired trials; use an independent reviewer for the result. See parent roadmap for continuation. The initial experiment is deliberately framework-free, not a production architecture choice.
+Operator verification 2026-12-15 (not independent review):
+
+- Retrieved and reconstructed exact Git blobs: HTML `bf7c80ed8aa692311de2e3ec84d2a241b342d662`, Node runner `3a2750098b7fa3e3e9883f5832cadb5e4210407a`. Both matched local git hash-object.
+- Node 22.16.0: `8/8 lookup tests passed`.
+- Chromium 144.0.7559.96, Playwright Python, offline browser context with exact HTML injected via set_content: passed touch browse/search, trial counts, no-match/reset, 390px mobile no horizontal overflow, desktop keyboard search; zero mobile page errors/HTTP requests. Run `python experiments/lookup/smoke.py` with Playwright and its browser installed (optional CHROMIUM_PATH). Executed smoke blob `7beec40815743dd350c9bb63d3a104cef9ce1d1b`.
+- Environment refused direct file navigation (ERR_BLOCKED_BY_ADMINISTRATOR); set_content proves interaction only, not file:// packaging. Git DNS unavailable; connector retrieval plus exact hash comparison recovered verification. No permission changes attempted.
+- Corrected a test expression escaping defect before successful execution; a first smoke assertion used an ambiguous status-role locator (output also has that role); now uses explicit result status ID. Test failures were not counted as passes. A connector read also rejected an unsupported argument; corrected to use ref.
+
+No actual participant trials, incumbent benchmark, cross-browser or direct-file verification, or independent review. A tiny fixture cannot demonstrate performance at production scale. Next: verify direct-file in an authorized ordinary browser, independently reproduce these checks, pin incumbent and measure equivalent tasks, then collect counterbalanced paired trials. Treat action counts and timing separately; never treat automated input events as human effort. The experiment is framework-free by design, not a framework selection.
