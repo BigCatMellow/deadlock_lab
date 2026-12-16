@@ -6,7 +6,12 @@ A clean-room experimental companion project for Deadlock. The objective is to di
 
 ## Start here
 
-The first foundation candidate will supply a local operating contract, discovery roadmap, evidence and a runnable experiment. See the [foundation branch](https://github.com/BigCatMellow/deadlock_lab/tree/lab-foundation) once available. GitHub PRs own review/CI status.
+- [Agent contract](AGENTS.md) — project authority and MAPSL method.
+- [Roadmap](ROADMAP.md) — parent DONE condition, scope and continuation.
+- [Discovery brief](research/initial-discovery.md) — current evidence and technology candidates.
+- [Experiment 01](experiments/lookup/README.md) — runnable browse/search probe, tests and evidence. Open [index.html](experiments/lookup/index.html) locally.
+
+GitHub PRs own review/CI status. No production application, deployment or architecture adoption yet.
 
 Use [MAPSL](https://github.com/BigCatMellow/MAPSL) method-only by default. Its [Emergence method](https://github.com/BigCatMellow/MAPSL/blob/main/playbook/EMERGENCE.md) is the adopted discovery route; the [capability-discovery proposal](https://github.com/BigCatMellow/MAPSL/pull/13) is a pending candidate, not active global policy.
 
