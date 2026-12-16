@@ -36,7 +36,7 @@ Reproduce locally with the pinned companion checked out separately, without chan
 node experiments/search-relevance/probe.cjs ../deadlock
 ```
 
-The runner rejects mismatched data Git blob hashes. Compare rows to results.json. Node reproduction of this new runner has not been executed in this session (Git DNS unavailable); the same evaluator functions were executed with connector-returned data. No browser timings, user timings, full incumbent UI test, independent review or performance claims.
+The runner rejects mismatched data Git blob hashes. Compare rows to results.json. Reproduced 2026-12-16: Node 22.23.5 against a fresh clone at the pinned revision, blob guards passed, and all 17 output rows are identical to results.json. Full-UI behaviour and an independent held-out set are in [experiment 03](../search-heldout/README.md); that experiment supersedes this probe's within-group rank metric. No browser timings, user timings, full incumbent UI test, independent review or performance claims.
 
 ## External capability scan
 
@@ -57,4 +57,4 @@ Retain existing universal search as baseline; **trial**, not adopt, conservative
 ## Friction and recovery
 
 - Initial discovery treated an existing capability as novel; pinned source inspection corrected it. Mechanical countermeasure for next experiments: list incumbent source/behavior and evidence before scoring novelty; if absent or unknown label accordingly. Do not import the old implementation.
-- Git DNS and direct file navigation remained blocked on retry 2026-12-15 (git ls-remote: could not resolve github.com; Chromium ERR_BLOCKED_BY_ADMINISTRATOR for exact first-experiment HTML blob bf7c80ed8aa692311de2e3ec84d2a241b342d662). No bypass attempted. Use ordinary authorized browser for file proof and separate checkout for full incumbent run. Continue source/algorithm work inside scope.
+- Git DNS and direct file navigation remained blocked on retry 2026-12-15 (git ls-remote: could not resolve github.com; Chromium ERR_BLOCKED_BY_ADMINISTRATOR for exact first-experiment HTML blob bf7c80ed8aa692311de2e3ec84d2a241b342d662). No bypass attempted. Resolved 2026-12-16 in a new environment: git clone and Chrome file:// navigation both worked.
