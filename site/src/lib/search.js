@@ -32,7 +32,7 @@ export function createSearch(k, opts = {}) {
     ...k.rows("SELECT 'ability' kind, a.id ref, a.name, h.name || ' — ' || a.effect detail FROM ability a JOIN hero h ON h.id = a.hero_id ORDER BY a.name"),
   ].map(r => ({ ...r, n: norm(r.name) }));
   const items = k.rows('SELECT id, name, tags, effect FROM item').map(i => ({ ...i, tags_: new Set(terms(i.tags)), effect_: new Set(terms(i.effect)) }));
-  const purposes = k.rows('SELECT id, label, pattern FROM purpose').map(p => ({ ...p, words: new Set(terms(p.label + ' ' + p.pattern.replace(/\\b|\(\?[:!]|[()|?*.\\]/g, ' '))), items: new Set(k.rows('SELECT item_id FROM item_purpose WHERE purpose_id = ?', [p.id]).map(r => r.item_id)) }));
+  const purposes = k.rows('SELECT id, label, pattern FROM purpose').map(p => ({ ...p, words: new Set(terms(p.label + ' ' + p.pattern.replace(/\(\?!(?:[^()]|\([^)]*\))*\)/g, ' ').replace(/\\b|\(\?[:!]|[()|?*.\\]/g, ' '))), items: new Set(k.rows('SELECT item_id FROM item_purpose WHERE purpose_id = ?', [p.id]).map(r => r.item_id)) }));
   const threats = k.rows('SELECT id, name, why FROM threat').map(t => ({ ...t, words: new Set(terms(t.name + ' ' + t.why)), items: new Set(k.rows('SELECT item_id FROM threat_answer WHERE threat_id = ?', [t.id]).map(r => r.item_id)) }));
   const byRef = new Map(names.map(r => [r.kind + ':' + r.ref, r]));
 
@@ -55,7 +55,9 @@ export function createSearch(k, opts = {}) {
     let r = run(' AND '); if (!r.length && o.orFallback && allowOr && toks.length > 1) r = run(' OR ');
     return r.map(x => byRef.get(x.kind + ':' + x.ref)).filter(Boolean);
   }
-  return function search(q) {
+  return function search(input) {
+    // Long pastes are cut to 100 characters (8 words at most), so typing stays fast.
+    const q = String(input ?? '').slice(0, 100).split(/\s+/).slice(0, 8).join(' ');
     const n = norm(q); if (!n) return { best: null, needs: [], matches: [], suggestions: [], rows: [] };
     const best = names.find(r => r.n === n) || (n.length >= 2 ? names.find(r => r.n.startsWith(n)) : null) || null;
     const exact = best && best.n === n;

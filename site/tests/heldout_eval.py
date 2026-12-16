@@ -22,7 +22,7 @@ try:
         ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith((base, "data:", "blob:")) else r.abort())
         pg = ctx.new_page(); pg.goto(base); pg.wait_for_selector("input[type=search]"); box = pg.locator("input[type=search]"); box.focus()
         for qs in sets:
-            T = {"found": 0, "top1": 0, "scored": 0, "negFP": 0, "neg": 0, "intent_found": 0, "intent_n": 0, "intent_wrong_only": 0}
+            T = {"found": 0, "top1": 0, "scored": 0, "negFP": 0, "neg": 0, "intent_found": 0, "intent_n": 0, "intent_wrong_only": 0, "exact_top1": 0, "exact_n": 0}
             for q in json.loads(Path(qs).read_text()):
                 box.fill(q["q"]); pg.wait_for_timeout(30)
                 shown = pg.evaluate("[...document.querySelectorAll('#search-results [role=option]')].map(a=>[a.querySelector('small b').textContent,a.querySelector('strong').textContent,a.querySelector('small').textContent.replace(/^\\S+ /,'')])")
@@ -32,6 +32,7 @@ try:
                     T["neg"] += 1; T["negFP"] += any(r and r not in ac for r in rows)
                 else:
                     T["scored"] += 1; pos = next((i for i, r in enumerate(rows, 1) if r in tg), 0); T["found"] += pos > 0; T["top1"] += pos == 1
+                    if q["category"] == "exact": T["exact_n"] += 1; T["exact_top1"] += pos == 1
                     if q["category"] == "intent":
                         T["intent_n"] += 1; T["intent_found"] += pos > 0
                         T["intent_wrong_only"] += bool(rows) and not any(r in tg or r in ac for r in rows)

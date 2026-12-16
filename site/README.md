@@ -4,7 +4,7 @@ A standalone companion built from the same game knowledge with tools that neithe
 
 | Layer | Tool | What it replaces in the companion |
 |---|---|---|
-| Knowledge | One **SQLite** file (381 KB) compiled by [data/build_db.py](data/build_db.py) from the companion's pinned data. Tables for heroes, abilities, items, builds, threats and purposes, plus a `claim` table giving each piece of guidance its kind and source | JSON arrays inlined into one HTML page |
+| Knowledge | One **SQLite** file (about 385 KB) compiled by [data/build_db.py](data/build_db.py) from the companion's pinned data. Tables for heroes, abilities, items, builds, threats and purposes, plus a `claim` table giving each piece of guidance its kind and source | JSON arrays inlined into one HTML page |
 | Querying | **SQLite's WebAssembly build** in the browser; **FTS5** full-text index with porter stemming, prefix indexes and BM25 ranking | Hand-written substring matching |
 | Interface | **Svelte 5** (runes) compiled by **Vite** | Hand-written DOM code |
 | Offline | **Installable web app** (service worker precache, about 1.6 MB) | An 86 MB single HTML file |
@@ -15,21 +15,24 @@ What it does:
 - **Hero and item pages**: each piece of text is labelled with its kind ("Guide opinion" or "Game effect · summary, not verified").
 - **Item pages** list which heroes' builds use the item, a reverse lookup the companion doesn't show.
 
-Not yet built: art, sounds, the draft helper, compare, playtest tracker, learn guide and glossary.
+Not yet built: art, sounds, the draft helper, compare, playtest tracker, learn guide and glossary. The size comparison below is therefore not like for like: most of the companion's 86 MB is art and sounds.
 
 ## Results so far
 
-Fresh, pre-registered set 4 ([details](../experiments/search-heldout/heldout-4/README.md)): the lab site found 14 of 40, against 10 for the testing fork. Both got 10/10 exact names first. The lab site showed 0 false positives against the fork's 1. Need queries: 4/30 (lab site) vs 0/30 (fork). The whole offline app is about 1.6 MB, against the companion's 86 MB offline file. It is ready in about 0.4–0.5 s locally.
+Fresh, pre-registered set 4 ([details](../experiments/search-heldout/heldout-4/README.md)): the lab site found 14 of 40, against 10 for the testing fork. Both got 10/10 exact names first. The lab site showed 0 false positives against the fork's 1. Need queries: 4/30 (lab site) vs 0/30 (fork); wrong-only answers 1 vs 2. The whole offline app is about 1.6 MB, against the companion's 86 MB offline file. It is ready in about 0.4–0.5 s locally.
 
 ## Build and check
 
 ```sh
 npm ci
 INCUMBENT=../../deadlock npm run data   # writes public/knowledge.sqlite from the pinned companion checkout
-npm test                                # search unit tests and threat-rule parity with the companion
+INCUMBENT=../../deadlock npm test       # search unit tests and threat-rule parity with the companion checkout
 npx vite build                          # dist/
 python tests/browser_smoke.py dist      # real browser: search, team card, pages, 390 px, offline reload
 python tests/heldout_eval.py dist public/knowledge.sqlite ../experiments/search-heldout/queries.json
+python scripts_preview.py dist preview   # copy for hosts that refuse .sqlite and service workers
 ```
+
+`npm audit` reports 4 moderate advisories, all in build-time tooling (workbox-build and minimatch, via vite-plugin-pwa), none in the shipped app.
 
 In-browser semantic search (Transformers.js) was considered and is blocked here, because huggingface.co is not on this session's allowed hosts.

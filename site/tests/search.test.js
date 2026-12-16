@@ -22,3 +22,7 @@ test('needs map to items, with polarity', () => {
   assert.ok(!search('heal my team').needs.some(r => r.name === 'Healbane'));
 });
 test('helpers', () => { assert.equal(stem('stunned'), 'stun'); assert.equal(stem('meleed'), 'melee'); assert.ok(oneEdit('wriath', 'wraith')) });
+test('edge cases: FTS syntax, long and non-Latin input', () => {
+  for (const q of ['"', '*', 'NEAR(a b)', 'a - b', 'x'.repeat(10000), 'ハンター', '   ']) assert.doesNotThrow(() => search(q));
+  assert.ok(search('word '.repeat(50)).rows.length >= 0);
+});

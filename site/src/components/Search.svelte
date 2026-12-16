@@ -19,20 +19,24 @@
   }
   addEventListener('keydown', e => { if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && document.activeElement?.tagName !== 'INPUT')) { e.preventDefault(); input.focus() } });
   $effect(() => { q; active = -1 });
+  $effect(() => { if (active >= 0) document.getElementById('sr-' + active)?.scrollIntoView({ block: 'nearest' }) });
+  const status = $derived(!q ? '' : flat.length ? `${flat.length} result${flat.length === 1 ? '' : 's'}` : 'Nothing found');
 </script>
 
 <div class="search" role="search">
   <input bind:this={input} bind:value={q} onfocus={() => (open = true)} onblur={() => setTimeout(() => (open = false), 150)} onkeydown={key}
     type="search" placeholder="Search heroes, items, abilities, or a need — Ctrl+K" aria-label="Search" autocomplete="off"
     role="combobox" aria-expanded={open && !!q} aria-controls="search-results" aria-activedescendant={active >= 0 ? 'sr-' + active : undefined}>
+  <p class="sr" aria-live="polite">{status}</p>
   {#if open && q}
     <div id="search-results" class="results" role="listbox">
       {#each groups as [label, rows]}
-        <div class="group" class:need={label.startsWith('For')}>
-          <h3>{label}</h3>
+        {@const gid = 'sg-' + label.split(' ')[0].toLowerCase()}
+        <div class="group" class:need={label.startsWith('For')} role="group" aria-labelledby={gid}>
+          <h3 id={gid}>{label}</h3>
           {#each rows as r}
             {@const i = flat.indexOf(r)}
-            <a id={'sr-' + i} role="option" aria-selected={i === active} class:active={i === active} href={href(r)} onmousedown={e => { e.preventDefault(); go(r) }}>
+            <a id={'sr-' + i} role="option" tabindex="-1" aria-selected={i === active} class:active={i === active} href={href(r)} onmousedown={e => { e.preventDefault(); go(r) }}>
               <strong>{r.name}</strong><small><b>{r.kind}</b> {r.detail}</small>
             </a>
           {/each}
@@ -53,4 +57,5 @@
   small { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   small b { text-transform: capitalize; font-weight: 600; color: var(--text); margin-right: 4px; }
   .none { margin: 8px; color: var(--muted); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
 </style>

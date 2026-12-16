@@ -8,6 +8,8 @@ Frozen system: `src/lib/search.js` at the commit that adds this file, with `DEFA
 | V1 (no OR) | 87 | 75 | 4 | 29 | 9 |
 | **V2 (no OR, coverage ≥ 0.5)** | 81 | 70 | 4 | 23 | 3 |
 
+Addendum after review: `tune_variants.mjs` also prints V3 (no OR, coverage ≥ 0.67): 66 found, 63 top1, 2 negative FP, 8 intent, 1 wrong-only. It prints V4 (OR, coverage ≥ 0.5): 99 found, 74 top1, 13 negative FP, 40 intent, 18 wrong-only. V4 found the most but had the most false positives.
+
 Set 4 is written by a fresh agent from the same filtered input as sets 2–3: 30 intent, 10 exact and 10 negative queries.
 
 Systems measured through each real UI:
