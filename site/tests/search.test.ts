@@ -22,4 +22,5 @@ test('needs map to items, with polarity', () => {
 test('helpers', () => { assert.equal(stem('stunned'), 'stun'); assert.equal(stem('meleed'), 'melee'); assert.ok(oneEdit('wriath', 'wraith')) });
 test('edge cases: FTS syntax, long and non-Latin input', () => {
   for (const s of ['"', '*', 'NEAR(a b)', 'a - b', 'x'.repeat(10000), 'ハンター', '   ']) assert.doesNotThrow(() => search(s));
+  assert.ok(Array.isArray(search('word '.repeat(50)).rows));
 });

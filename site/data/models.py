@@ -4,7 +4,7 @@ from typing import Annotated, Literal
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, field_validator
 
 Slug = Annotated[str, Field(pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$")]
-Text = Annotated[str, Field(min_length=2)]
+Text = Annotated[str, Field(min_length=2, pattern=r"\S")]
 
 class Ability(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -18,7 +18,7 @@ class Stage(BaseModel):
     items: list[Slug] = Field(min_length=1)
 
 class Hero(BaseModel):
-    model_config = ConfigDict(extra="allow")  # the companion keeps extra display fields the lab doesn't use
+    model_config = ConfigDict(extra="allow", strict=True)  # the companion keeps extra display fields the lab doesn't use
     id: Slug
     name: Text
     weapon: Text
@@ -31,7 +31,7 @@ class Hero(BaseModel):
     loop: Text
     counter: Text
     stages: Annotated[list[Stage], Field(min_length=1)]
-    url: HttpUrl
+    url: Annotated[str, Field(pattern=r"^https://")]
 
     @field_validator("stages")
     @classmethod
@@ -48,29 +48,34 @@ class Hero(BaseModel):
         return v
 
 class Item(BaseModel):
-    model_config = ConfigDict(extra="allow")
+    model_config = ConfigDict(extra="forbid", strict=True)
     id: Slug
     name: Text
     color: Literal["Orange", "Green", "Purple"]
     tier: Annotated[int, Field(ge=1, le=5)]
     tags: Text
     effect: Text
-    url: HttpUrl
+    url: Annotated[str, Field(pattern=r"^https://")]
     limited: bool = False
+    components: list[Slug] | None = None
+    stats: list[list[str]] | None = None
+    statsVerifiedOn: Annotated[str, Field(pattern=r"^\d{4}-\d{2}-\d{2}$")] | None = None
 
 def validate(heroes: list, items: list) -> None:
     errors = []
     for kind, model, rows in (("hero", Hero, heroes), ("item", Item, items)):
-        seen = set()
+        seen, names = set(), set()
         for n, row in enumerate(rows):
+            if not isinstance(row, dict): errors.append(f"{kind} #{n}: not an object"); continue
             try:
                 rec = model.model_validate(row)
                 if rec.id in seen: errors.append(f"{kind} {rec.id}: duplicate id")
-                seen.add(rec.id)
+                if rec.name in names: errors.append(f"{kind} {rec.id}: duplicate name '{rec.name}' (threat answers are looked up by name)")
+                seen.add(rec.id); names.add(rec.name)
             except Exception as e:
                 errors.append(f"{kind} #{n} ({row.get('id', '?')}): " + str(e).replace("\n", " | ")[:300])
-    item_ids = {i.get("id") for i in items}
-    for h in heroes:
+    item_ids = {i.get("id") for i in items if isinstance(i, dict)}
+    for h in (h for h in heroes if isinstance(h, dict)):
         for st in h.get("stages", []):
             for iid in st.get("items", []):
                 if iid not in item_ids: errors.append(f"hero {h.get('id')}: build stage '{st.get('label')}' names unknown item '{iid}'")
