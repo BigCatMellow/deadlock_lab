@@ -28,4 +28,4 @@ First-wave effort cap: one small fixture, two interaction modes, at most one add
 
 ## Current continuation
 
-See [first experiment](experiments/lookup/README.md) for the active bounded task and next action. GitHub PRs own candidate revision and review state; update this roadmap at meaningful trajectory boundaries only. Do not mark parent DONE from repository initialization.
+Phase 2 started: [pinned incumbent and relevance probe](experiments/search-relevance/README.md) found existing universal search with grouped results and keyboard navigation; the first [synthetic lookup experiment](experiments/lookup/README.md) is a control harness, not a new capability. The reduced 393-record probe recovered five author-selected misspellings but is not independent or end-to-end proof. Next eligible work: independent frozen query cases, full incumbent UI/direct-file checks in an authorized checkout/browser, and a same-behavior native versus compiled component prototype; keep architecture choice open. GitHub PRs own candidate revision and review state. Parent remains open.
