@@ -38,7 +38,7 @@
   {:else if route.kind === 'item'}<Item {q} id={route.id} />
   {:else}<Home {q} />{/if}
 </main>
-<footer>Unofficial fan project. Game data from the companion's pinned snapshot; Deadlock is © Valve. Lab build — not the production companion.</footer>
+<footer>Unofficial fan project. Game data from the companion's pinned snapshot; Deadlock is © Valve. Lab build — not the production companion. Font: Inter (<a href="./inter-OFL-LICENSE.txt">SIL Open Font License</a>).</footer>
 
 <style>
   header { position: sticky; top: 0; z-index: 5; display: flex; gap: 16px; align-items: center; padding: 10px 18px; background: #14110fee; border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }

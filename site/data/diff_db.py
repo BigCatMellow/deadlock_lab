@@ -6,7 +6,7 @@ from pathlib import Path
 for p in sys.argv[1:3]:
     if not Path(p).is_file(): print(f"no such database: {p}"); sys.exit(2)
 old, new = (sqlite3.connect(f"file:{Path(p).resolve()}?mode=ro", uri=True) for p in sys.argv[1:3])
-TABLES = {"hero": "id", "ability": "id", "item": "id", "threat": "id", "purpose": "id", "claim": "subject_kind, subject_id, field",
+TABLES = {"hero": "id", "ability": "id", "item": "id", "threat": "id", "purpose": "id", "claim": "subject_kind, subject_id, field, n",
           "build_stage": "hero_id, stage, pos", "hero_threat": "hero_id, threat_id", "threat_answer": "threat_id, pos", "item_purpose": "item_id, purpose_id"}
 changed = 0
 for t, key in TABLES.items():
@@ -14,7 +14,13 @@ for t, key in TABLES.items():
     def rows(db):
         cols = [c[1] for c in db.execute(f"PRAGMA table_info({t})")]
         skip = {"id"} if t == "claim" else set()  # claim ids are row numbers, not identity
-        return {tuple(dict(zip(cols, r))[c] for c in k): {c: v for c, v in zip(cols, r) if c not in skip} for r in db.execute(f"SELECT * FROM {t}")}
+        out, count = {}, {}
+        for r in db.execute(f"SELECT * FROM {t} ORDER BY rowid"):
+            d = dict(zip(cols, r))
+            if t == "claim":  # several claims can share subject and field (a threat's answers): number them in order
+                g = (d["subject_kind"], d["subject_id"], d["field"]); d["n"] = count[g] = count.get(g, 0) + 1
+            out[tuple(d[c] for c in k)] = {c: v for c, v in d.items() if c not in skip | {"n"}}
+        return out
     a, b = rows(old), rows(new)
     for kk in sorted(set(a) | set(b), key=str):
         if kk not in b: print(f"- {t} {kk}: removed"); changed += 1

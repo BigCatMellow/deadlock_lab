@@ -30,7 +30,7 @@ Per check, the number of bugs it caught (one bug can be caught by several):
 | Unit tests (old) | 2 | Threat-rule change, need-ranking order |
 | Build (old) | 0 | — |
 
-**Verdict as pre-registered: keep.** 67% (62% without the bugs aimed at visible constraints) is well above the 30% bar. Every new check caught at least one bug. None raised a false alarm on this machine: screenshots passed 10 of 10 clean runs ([visual_clean_runs.log](visual_clean_runs.log)) and 3 of 3 in review.
+**Verdict as pre-registered: keep.** 67% (62% without the bugs aimed at visible constraints) is well above the 30% bar. Every new check caught at least one bug. None raised a false alarm on this machine: screenshots passed 10 of 10 clean runs and 3 of 3 in review. The committed [visual_clean_runs.log](visual_clean_runs.log) was recorded after the review, with the bundled font; the 10 runs before PREREG were not logged.
 
 ## What got through, and what was done about it
 
@@ -38,7 +38,7 @@ Per check, the number of bugs it caught (one bug can be caught by several):
 |---|---|---|
 | m13: build items linked to `#/items/` (falls back to home) | No check followed links | Smoke test now opens every in-app link on a hero and an item page. **Caught on re-run** ([posthoc_missed.json](posthoc_missed.json)) |
 | m18: Haze's build lists one item twice | Valid shape | Data contract now forbids an item twice in one build. **Caught on re-run** |
-| m20: Toxic Bullets moved from Weapon to Spirit | A valid value, just wrong | No automatic check can know this. New [diff_db.py](../../site/data/diff_db.py) lists every changed fact between two data builds for a person to review: it reports `item toxic-bullets: category 'Weapon' → 'Spirit'` |
+| m20: Toxic Bullets moved from Weapon to Spirit | A valid value, just wrong | No automatic check can know this. New [diff_db.py](../../site/data/diff_db.py) lists every changed fact between two data builds for a person to review: it reports `~ item ('toxic-bullets',): category 'Weapon' → 'Spirit'` |
 | m04: enemy picker refuses a 6th hero | Logic with no test or screenshot covering it | Not fixed. A behaviour test of the picker would catch it; it should be written as part of testing the picker, not aimed at this bug |
 | m06: the `limited` flag inverted in the build | Nothing shows or tests that flag | The diff report would list 173 changed items on the next data update |
 
