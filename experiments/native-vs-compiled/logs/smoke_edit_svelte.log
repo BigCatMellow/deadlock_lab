@@ -1,0 +1,3 @@
+Chromium 158.0.8127.107 | edit checks
+PASS svelte   file:///home/claude/work_nvc/experiments/native-vs-compiled/svelte/dist/index.html sha256=31f996a505ba4320 bytes=47934
+RESULT ALL PASS

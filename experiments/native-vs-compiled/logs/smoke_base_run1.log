@@ -1,0 +1,7 @@
+Chromium 158.0.8127.107 | base checks
+PASS baseline file:///home/claude/work_nvc/experiments/native-vs-compiled/baseline/index.html sha256=fb5cf2f29e74fd20 bytes=6348
+PASS native   file:///home/claude/work_nvc/experiments/native-vs-compiled/native/index.html sha256=18efda4320b6a721 bytes=7642
+PASS svelte   file:///home/claude/work_nvc/experiments/native-vs-compiled/svelte/dist/index.html sha256=d744c8aacd7f2e3e bytes=45362
+PIXELS native   vs baseline: identical in all 6 states
+PIXELS svelte   vs baseline: DIFFER in desk:search-6
+RESULT FAILURES: svelte:pixels

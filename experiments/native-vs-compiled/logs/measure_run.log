@@ -1,0 +1,110 @@
+{
+ "note": "All numbers from commands executed by measure.py on one machine; single-operator AI run, not human measurements.",
+ "chrome": "Google Chrome for Testing 158.0.8127.107",
+ "node": "v22.23.5",
+ "npm": "10.9.9",
+ "pinned_devDependencies": {
+  "@sveltejs/vite-plugin-svelte": "7.3.3",
+  "svelte": "5.61.1",
+  "vite": "8.4.4",
+  "vite-plugin-singlefile": "2.3.4"
+ },
+ "install": {
+  "npm_ci_cold_cache_s": 2.1,
+  "npm_ci_warm_cache_s_runs": [
+   1.52,
+   1.33,
+   1.22
+  ],
+  "npm_ci_warm_cache_s_median": 1.33
+ },
+ "dependencies": {
+  "npm_ls_all_parseable_wc_l": 41,
+  "packages_excluding_root": 40,
+  "node_modules_bytes": 81097911,
+  "node_modules_files": 1319,
+  "direct_devDependencies": 4
+ },
+ "build": {
+  "cmd": "npx vite build (wall clock incl. npx/node startup)",
+  "wall_s_runs": [
+   0.799,
+   0.73,
+   0.733
+  ],
+  "wall_s_median": 0.733,
+  "vite_reported": "dist/index.html  47.93 kB \u2502 gzip: 19.18 kB\n\u2713 built in 166ms",
+  "dist_sha256_timed_runs": [
+   "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821",
+   "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821",
+   "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821"
+  ],
+  "dist_sha256_clean_install_builds": [
+   "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821",
+   "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821"
+  ],
+  "deterministic": true,
+  "committed_dist_matches_rebuild": true
+ },
+ "output": {
+  "baseline": {
+   "pre_edit": {
+    "raw_bytes": 6348,
+    "gzip9_bytes": 2549,
+    "sha256": "fb5cf2f29e74fd20d023312038a9d9d97baf080d7ac64b8472b2c4cb13b621e7"
+   },
+   "post_edit": {
+    "raw_bytes": 7041,
+    "gzip9_bytes": 2739,
+    "sha256": "0544f1ec539e17308dfb0f7fcd0731f0deea45b6358c23b510c4e161b82f9182"
+   }
+  },
+  "native": {
+   "pre_edit": {
+    "raw_bytes": 7642,
+    "gzip9_bytes": 3057,
+    "sha256": "18efda4320b6a721dbfd51ab8affc40be821bdd0a02e3c72e86e4e618bf5a60b"
+   },
+   "post_edit": {
+    "raw_bytes": 8321,
+    "gzip9_bytes": 3249,
+    "sha256": "5beccd596aaf03c907c6ba430882544744fbcd450d154b1c4e5db169ef799f29"
+   }
+  },
+  "svelte": {
+   "pre_edit": {
+    "raw_bytes": 45362,
+    "gzip9_bytes": 18161,
+    "sha256": "d744c8aacd7f2e3e8e36bdd6546553be3435d307a96f7df96ad836c33b962a24"
+   },
+   "post_edit": {
+    "raw_bytes": 47934,
+    "gzip9_bytes": 19030,
+    "sha256": "31f996a505ba43200873e4b3dd948541bbb83ed045619143665e11c9479fa821"
+   },
+   "post_edit_inlined_js": {
+    "raw_bytes": 46403,
+    "gzip9_bytes": 18260,
+    "sha256": "79aaaaa05b79b3a07e8fc92bad1ee0b33e838331dda537676c6170c7ed92b817"
+   }
+  },
+  "shell_crosscheck": "baseline/index.html raw=7041 gzip9=2739\nnative/index.html raw=8321 gzip9=3246\nsvelte/dist/index.html raw=47934 gzip9=18919"
+ },
+ "source_wc_lines_bytes": "27  7041 baseline/index.html\n   49  8321 native/index.html\n    9  1535 svelte/index.html\n   10   479 svelte/vite.config.js\n   50  2750 svelte/src/App.svelte\n    6   551 svelte/src/LookupResults.svelte\n   32  1077 svelte/src/TrialTimer.svelte\n    2  1478 svelte/src/lookup.js\n    4   121 svelte/src/main.js\n   15   293 svelte/package.json\n  204 23646 total",
+ "lookup_function_sha256_16": {
+  "baseline": "9c85f4420d8f67a5",
+  "native": "9c85f4420d8f67a5",
+  "svelte_src": "9c85f4420d8f67a5"
+ },
+ "failure_cases": {
+  "registry_unavailable_empty_cache": {
+   "cmd": "npm ci --offline --cache <empty dir>",
+   "exit": 1,
+   "error": " failed: cache mode is 'only-if-cached' but no cached response is available.\nnpm error A complete log of this run can be found in: /tmp/nvc_empty_npm_cache_2/_logs/2026-12-16T15_08_58_086Z-debug-0.log"
+  },
+  "registry_unavailable_warm_cache": {
+   "cmd": "npm ci --offline (cache populated by earlier installs)",
+   "exit": 0
+  }
+ }
+}

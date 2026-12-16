@@ -1,0 +1,3 @@
+Chromium 158.0.8127.107 | edit checks
+PASS native   file:///home/claude/work_nvc/experiments/native-vs-compiled/native/index.html sha256=5beccd596aaf03c9 bytes=8321
+RESULT ALL PASS

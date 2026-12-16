@@ -1,0 +1,15 @@
+{
+  "name": "lookup-svelte",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.61.1",
+    "vite": "8.4.4",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}
