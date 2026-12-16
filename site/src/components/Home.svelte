@@ -1,11 +1,12 @@
-<script>
+<script lang="ts">
   import TeamCard from './TeamCard.svelte';
-  let { k } = $props();
-  const heroes = k.rows('SELECT id, name, role FROM hero ORDER BY name');
-  const cats = ['Weapon', 'Vitality', 'Spirit'].map(c => [c, k.rows('SELECT id, name, tier FROM item WHERE category = ? ORDER BY tier, name', [c])]);
+  import type { Queries } from '../lib/queries.ts';
+  let { q }: { q: Queries } = $props();
+  const heroes = $derived(q.heroList());
+  const cats = $derived((['Weapon', 'Vitality', 'Spirit'] as const).map(c => [c, q.itemsByCategory(c)] as const));
 </script>
 
-<TeamCard {k} />
+<TeamCard {q} />
 
 <section>
   <h2>Heroes</h2>

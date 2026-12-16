@@ -1,7 +1,7 @@
-<script>
+<script lang="ts">
   // Says what kind of statement the text next to it is (lab epistemic classes), in plain words.
-  let { kind } = $props();
-  const label = { mechanic: 'Game effect · summary, not verified', editorial: 'Guide opinion', 'patch-value': 'Patch number', empirical: 'Measured', hypothesis: 'Untested idea', unknown: 'Unclear' };
+  let { kind }: { kind: string } = $props();
+  const label: Record<string, string> = { mechanic: 'Game effect · summary, not verified', editorial: 'Guide opinion', 'patch-value': 'Patch number', empirical: 'Measured', hypothesis: 'Untested idea', unknown: 'Unclear' };
 </script>
 <span class="kind {kind}" title="What kind of statement this is">{label[kind] || kind}</span>
 <style>

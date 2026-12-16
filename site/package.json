@@ -7,14 +7,23 @@
     "data": "python3 data/build_db.py ${INCUMBENT:-../../bigcatmellow/deadlock} public/knowledge.sqlite",
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.ts",
+    "check": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "types": "python3 data/gen_types.py public/knowledge.sqlite src/lib/schema.ts",
+    "visual": "playwright test",
+    "visual:update": "playwright test --update-snapshots"
   },
   "dependencies": {
     "@sqlite.org/sqlite-wasm": "3.55.0-build1"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.0",
     "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "22.19.1",
     "svelte": "5.61.1",
+    "svelte-check": "4.8.1",
+    "typescript": "6.0.3",
     "vite": "8.4.4",
     "vite-plugin-pwa": "2.0.0"
   }

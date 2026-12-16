@@ -1,17 +1,17 @@
-<script>
+<script lang="ts">
   // In-match glance: pick the enemy team once (before or early in the match); the answer is one line to read.
-  let { k } = $props();
+  import { untrack } from 'svelte';
+  import type { Queries } from '../lib/queries.ts';
+  let { q }: { q: Queries } = $props();
   const STORE = 'dl-lab-enemy-team';
-  const heroes = k.rows('SELECT id, name FROM hero ORDER BY name');
-  const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || [] } catch { return [] } };
-  let team = $state(load().filter(id => heroes.some(h => h.id === id)).slice(0, 6));
+  const heroes = $derived(q.heroList());
+  const load = (): unknown[] => { try { const v = JSON.parse(localStorage.getItem(STORE) ?? '[]'); return Array.isArray(v) ? v : [] } catch { return [] } };
+  let team = $state<string[]>(untrack(() => load().filter((id): id is string => typeof id === 'string' && heroes.some(h => h.id === id)).slice(0, 6)));
   let picking = $state(false);
   $effect(() => { try { localStorage.setItem(STORE, JSON.stringify(team)) } catch {} });
-  const threats = $derived(team.length ? k.rows(`SELECT t.id, t.name, t.why, count(*) n FROM hero_threat ht JOIN threat t ON t.id = ht.threat_id
-      WHERE ht.hero_id IN (${team.map(() => '?').join(',')}) GROUP BY t.id ORDER BY n DESC, t.ord`, team)
-    .map(t => ({ ...t, answer: k.one('SELECT i.id, i.name, i.effect, i.category FROM threat_answer a JOIN item i ON i.id = a.item_id WHERE a.threat_id = ? ORDER BY a.pos', [t.id]) })) : []);
-  const toggle = id => { team = team.includes(id) ? team.filter(x => x !== id) : team.length < 6 ? [...team, id] : team };
-  const name = id => heroes.find(h => h.id === id)?.name;
+  const threats = $derived(q.teamThreats(team).map(t => ({ ...t, answer: q.firstAnswer(t.id) })).filter(t => t.answer));
+  const toggle = (id: string) => { team = team.includes(id) ? team.filter(x => x !== id) : team.length < 6 ? [...team, id] : team };
+  const name = (id: string) => heroes.find(h => h.id === id)?.name;
 </script>
 
 <section class="card" aria-labelledby="team-h">
@@ -20,10 +20,10 @@
     <button class="pick" onclick={() => (picking = !picking)} aria-expanded={picking}>{picking ? 'Done' : team.length ? 'Change enemies' : 'Pick enemies'}</button>
   </div>
   {#if threats.length}
-    {@const top = threats[0]}
-    <p class="answer"><span class="buy">Buy</span> <a href={'#/item/' + top.answer.id}>{top.answer.name}</a></p>
+    {@const top = threats[0]!}
+    <p class="answer"><span class="buy">Buy</span> <a href={'#/item/' + top.answer!.id}>{top.answer!.name}</a></p>
     <p class="why">{top.name} from {top.n} of {team.length} enemies · {top.why}</p>
-    {#if threats.length > 1}<p class="also">Also: {#each threats.slice(1) as t, i}{i ? ' · ' : ''}<a href={'#/item/' + t.answer.id}>{t.answer.name}</a> ({t.name.toLowerCase()}){/each}</p>{/if}
+    {#if threats.length > 1}<p class="also">Also: {#each threats.slice(1) as t, i}{i ? ' · ' : ''}<a href={'#/item/' + t.answer!.id}>{t.answer!.name}</a> ({t.name.toLowerCase()}){/each}</p>{/if}
     <p class="label">Rule of thumb from the guide, not tested matchup advice.</p>
   {:else if !picking}
     <p class="empty">Pick the enemy heroes before the match. During the match, this card shows one item to buy.</p>

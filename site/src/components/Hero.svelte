@@ -1,11 +1,12 @@
-<script>
+<script lang="ts">
   import Kind from './Kind.svelte';
-  let { k, id } = $props();
-  const h = $derived(k.one('SELECT * FROM hero WHERE id = ?', [id]));
-  const abilities = $derived(k.rows('SELECT * FROM ability WHERE hero_id = ? ORDER BY slot', [id]));
-  const stages = $derived(Object.entries(Object.groupBy(k.rows('SELECT b.stage, b.label, i.id, i.name, i.category FROM build_stage b JOIN item i ON i.id = b.item_id WHERE b.hero_id = ? ORDER BY b.stage, b.pos', [id]), r => r.label)));
-  const claims = $derived(k.rows("SELECT field, text, kind FROM claim WHERE subject_kind = 'hero' AND subject_id = ?", [id]));
-  const threats = $derived(k.rows('SELECT t.name, t.why FROM hero_threat ht JOIN threat t ON t.id = ht.threat_id WHERE ht.hero_id = ? ORDER BY t.ord', [id]));
+  import type { Queries, StageItem } from '../lib/queries.ts';
+  let { q, id }: { q: Queries; id: string } = $props();
+  const h = $derived(q.hero(id));
+  const abilities = $derived(q.abilities(id));
+  const stages = $derived(Object.entries(Object.groupBy(q.build(id), (r: StageItem) => r.label)) as [string, StageItem[]][]);
+  const claims = $derived(q.heroClaims(id));
+  const threats = $derived(q.heroThreats(id));
 </script>
 
 {#if !h}<p>No hero “{id}”. <a href="#/">Home</a></p>{:else}
@@ -13,8 +14,9 @@
     <h1>{h.name}</h1>
     <p class="sub">{h.role} · {h.weapon_class} · {h.mag}-round magazine</p>
     <div class="mix" role="img" aria-label="Build mix: weapon {h.mix_weapon}%, vitality {h.mix_vitality}%, spirit {h.mix_spirit}%">
-      <span class="weapon" style="flex:{h.mix_weapon}">Weapon {h.mix_weapon}%</span><span class="vitality" style="flex:{h.mix_vitality}">Vitality {h.mix_vitality}%</span><span class="spirit" style="flex:{h.mix_spirit}">Spirit {h.mix_spirit}%</span>
+      <span class="weapon" style="flex:{h.mix_weapon}"></span><span class="vitality" style="flex:{h.mix_vitality}"></span><span class="spirit" style="flex:{h.mix_spirit}"></span>
     </div>
+    <p class="legend" aria-hidden="true"><b class="weapon">Weapon {h.mix_weapon}%</b> <b class="vitality">Vitality {h.mix_vitality}%</b> <b class="spirit">Spirit {h.mix_spirit}%</b></p>
 
     <h2>Abilities</h2>
     <ol class="abilities">{#each abilities as a}<li><strong>{a.name}</strong> — {a.effect}</li>{/each}</ol>
@@ -35,9 +37,10 @@
 <style>
   h1 { font-size: 2.2rem; margin: 0; } h2 { margin: 28px 0 8px; font-size: 1.2rem; display: flex; gap: 10px; align-items: center; }
   .sub { color: var(--muted); margin: 4px 0 14px; }
-  .mix { display: flex; border-radius: 8px; overflow: hidden; font-size: .85rem; font-weight: 700; color: #160f0a; max-width: 560px; }
-  .mix span { padding: 6px 8px; white-space: nowrap; overflow: hidden; min-width: 0; }
+  .mix { display: flex; gap: 2px; border-radius: 6px; overflow: hidden; height: 12px; max-width: 560px; }
   .mix .weapon { background: var(--weapon); } .mix .vitality { background: var(--vitality); } .mix .spirit { background: var(--spirit); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 0; font-size: .9rem; }
+  .legend .weapon { color: var(--weapon); } .legend .vitality { color: var(--vitality); } .legend .spirit { color: var(--spirit); }
   .abilities { padding-left: 1.3em; } .abilities li { margin: 4px 0; }
   .stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
   .stages h3 { font-size: .95rem; color: var(--muted); margin: 0 0 4px; }

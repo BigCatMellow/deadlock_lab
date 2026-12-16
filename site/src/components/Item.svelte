@@ -1,10 +1,11 @@
-<script>
+<script lang="ts">
   import Kind from './Kind.svelte';
-  let { k, id } = $props();
-  const i = $derived(k.one('SELECT * FROM item WHERE id = ?', [id]));
-  const purposes = $derived(k.rows('SELECT p.label FROM item_purpose ip JOIN purpose p ON p.id = ip.purpose_id WHERE ip.item_id = ?', [id]));
-  const answers = $derived(k.rows('SELECT t.name, t.why FROM threat_answer a JOIN threat t ON t.id = a.threat_id WHERE a.item_id = ? ORDER BY t.ord', [id]));
-  const builds = $derived(k.rows('SELECT DISTINCT h.id, h.name, b.label FROM build_stage b JOIN hero h ON h.id = b.hero_id WHERE b.item_id = ? ORDER BY b.stage, h.name', [id]));
+  import type { Queries } from '../lib/queries.ts';
+  let { q, id }: { q: Queries; id: string } = $props();
+  const i = $derived(q.item(id));
+  const purposes = $derived(q.itemPurposes(id));
+  const answers = $derived(q.itemAnswers(id));
+  const builds = $derived(q.itemBuilds(id));
 </script>
 
 {#if !i}<p>No item “{id}”. <a href="#/">Home</a></p>{:else}

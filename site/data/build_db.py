@@ -19,8 +19,11 @@ def blob(path):
     data = (root / path).read_bytes()
     import hashlib
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
-for p, sha in PINNED.items():
-    assert blob(p) == sha, f"{p} is not the pinned revision"
+import os
+# LAB_ALLOW_UNPINNED=1 lets an experiment feed altered data through the other checks (experiments/defect-catch only).
+if os.environ.get("LAB_ALLOW_UNPINNED") != "1":
+    for p, sha in PINNED.items():
+        assert blob(p) == sha, f"{p} is not the pinned revision"
 
 heroes = json.loads((root / "src/data/heroes.json").read_text())
 items = json.loads((root / "src/data/items.json").read_text())
@@ -29,28 +32,34 @@ threats = re.findall(r"\{ id: '(\w+)', name: '([^']+)', color: '[^']+', why: '([
 assert len(threats) == 5
 purposes = json.loads(subprocess.run(["node", "-e", "const u=require(process.argv[1]);console.log(JSON.stringify(u.shopPurposeOptions.filter(p=>p[0]).map(([id,l,r])=>[id,l,r.source])))", str(root / "src/features/usability.js")], capture_output=True, text=True, check=True).stdout)
 CATEGORY = {"Orange": "Weapon", "Green": "Vitality", "Purple": "Spirit"}
+sys.path.insert(0, str(Path(__file__).parent))
+from models import validate
+validate(heroes, items)
 
 out.unlink(missing_ok=True)
 db = sqlite3.connect(out)
 db.executescript("""
 PRAGMA page_size = 4096;
+PRAGMA foreign_keys = ON;
 CREATE TABLE source(path TEXT PRIMARY KEY, blob TEXT NOT NULL, revision TEXT NOT NULL);
-CREATE TABLE hero(id TEXT PRIMARY KEY, name TEXT NOT NULL, role TEXT, weapon TEXT, weapon_class TEXT, mag INTEGER,
-  mix_weapon INTEGER, mix_vitality INTEGER, mix_spirit INTEGER, tags TEXT, url TEXT);
-CREATE TABLE ability(id TEXT PRIMARY KEY, hero_id TEXT NOT NULL REFERENCES hero(id), slot INTEGER, name TEXT NOT NULL, effect TEXT);
-CREATE TABLE item(id TEXT PRIMARY KEY, name TEXT NOT NULL, category TEXT, tier INTEGER, tags TEXT, effect TEXT, url TEXT, limited INTEGER);
-CREATE TABLE build_stage(hero_id TEXT REFERENCES hero(id), stage INTEGER, label TEXT, pos INTEGER, item_id TEXT REFERENCES item(id));
-CREATE TABLE threat(id TEXT PRIMARY KEY, ord INTEGER, name TEXT, why TEXT);
-CREATE TABLE hero_threat(hero_id TEXT REFERENCES hero(id), threat_id TEXT REFERENCES threat(id));
-CREATE TABLE threat_answer(threat_id TEXT REFERENCES threat(id), pos INTEGER, item_id TEXT REFERENCES item(id));
-CREATE TABLE purpose(id TEXT PRIMARY KEY, label TEXT, pattern TEXT);
-CREATE TABLE item_purpose(item_id TEXT REFERENCES item(id), purpose_id TEXT REFERENCES purpose(id));
+CREATE TABLE hero(id TEXT PRIMARY KEY, name TEXT NOT NULL, role TEXT NOT NULL, weapon TEXT NOT NULL, weapon_class TEXT NOT NULL, mag INTEGER NOT NULL,
+  mix_weapon INTEGER NOT NULL, mix_vitality INTEGER NOT NULL, mix_spirit INTEGER NOT NULL, tags TEXT NOT NULL, url TEXT NOT NULL);
+CREATE TABLE ability(id TEXT PRIMARY KEY, hero_id TEXT NOT NULL REFERENCES hero(id), slot INTEGER NOT NULL, name TEXT NOT NULL, effect TEXT NOT NULL);
+CREATE TABLE item(id TEXT PRIMARY KEY, name TEXT NOT NULL, category TEXT NOT NULL CHECK (category IN ('Weapon','Vitality','Spirit')), tier INTEGER NOT NULL CHECK (tier BETWEEN 1 AND 5),
+  tags TEXT NOT NULL, effect TEXT NOT NULL, url TEXT NOT NULL, limited INTEGER NOT NULL);
+CREATE TABLE build_stage(hero_id TEXT NOT NULL REFERENCES hero(id), stage INTEGER NOT NULL, label TEXT NOT NULL, pos INTEGER NOT NULL, item_id TEXT NOT NULL REFERENCES item(id));
+CREATE TABLE threat(id TEXT PRIMARY KEY, ord INTEGER NOT NULL, name TEXT NOT NULL, why TEXT NOT NULL);
+CREATE TABLE hero_threat(hero_id TEXT NOT NULL REFERENCES hero(id), threat_id TEXT NOT NULL REFERENCES threat(id));
+CREATE TABLE threat_answer(threat_id TEXT NOT NULL REFERENCES threat(id), pos INTEGER NOT NULL, item_id TEXT NOT NULL REFERENCES item(id));
+CREATE TABLE purpose(id TEXT PRIMARY KEY, label TEXT NOT NULL, pattern TEXT NOT NULL);
+CREATE TABLE item_purpose(item_id TEXT NOT NULL REFERENCES item(id), purpose_id TEXT NOT NULL REFERENCES purpose(id));
 -- kind: mechanic | patch-value | empirical | editorial | hypothesis | unknown (lab rubric)
-CREATE TABLE claim(id INTEGER PRIMARY KEY, subject_kind TEXT, subject_id TEXT, field TEXT, text TEXT, kind TEXT, verified INTEGER DEFAULT 0, source TEXT REFERENCES source(path));
+CREATE TABLE claim(id INTEGER PRIMARY KEY, subject_kind TEXT NOT NULL, subject_id TEXT NOT NULL, field TEXT NOT NULL, text TEXT NOT NULL,
+  kind TEXT NOT NULL CHECK (kind IN ('mechanic','patch-value','empirical','editorial','hypothesis','unknown')), verified INTEGER NOT NULL DEFAULT 0, source TEXT NOT NULL REFERENCES source(path));
 CREATE VIRTUAL TABLE search USING fts5(kind UNINDEXED, ref UNINDEXED, name, body, tokenize='porter unicode61', prefix='2 3 4');
 """)
 for p, sha in PINNED.items():
-    db.execute("INSERT INTO source VALUES(?,?,?)", (p, sha, REV))
+    db.execute("INSERT INTO source VALUES(?,?,?)", (p, blob(p), REV))
 by_name = {i["name"]: i["id"] for i in items}
 for i in items:
     db.execute("INSERT INTO item VALUES(?,?,?,?,?,?,?,?)", (i["id"], i["name"], CATEGORY.get(i["color"], i["color"]), i["tier"], i["tags"], i["effect"], i["url"], int(bool(i.get("limited")))))
@@ -90,6 +99,7 @@ for pid, label, pattern in purposes:
     for i in items:
         if rx.search(i["tags"]):
             db.execute("INSERT INTO item_purpose VALUES(?,?)", (i["id"], pid))
+assert not db.execute("PRAGMA foreign_key_check").fetchall(), "foreign key violations"
 db.execute("INSERT INTO search(search) VALUES('optimize')")
 db.commit(); db.execute("VACUUM"); db.close()
 c = sqlite3.connect(out)

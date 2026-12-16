@@ -1,20 +1,22 @@
-<script>
-  let { search } = $props();
-  let q = $state(''), open = $state(false), active = $state(-1), input;
+<script lang="ts">
+  import type { NameRow } from '../lib/queries.ts';
+  import type { Result } from '../lib/search.ts';
+  let { search }: { search: (q: string) => Result } = $props();
+  let q = $state(''), open = $state(false), active = $state(-1), input: HTMLInputElement;
   const res = $derived(search(q));
-  const groups = $derived([
+  const groups = $derived(([
     ['Best match', res.exact ? [res.best] : []],
     ['For this need — suggestions', res.needs],
     ['Matches', [...(!res.exact && res.best ? [res.best] : []), ...res.matches].slice(0, 12)],
     ['Did you mean', res.suggestions],
-  ].filter(([, r]) => r.length));
+  ] as [string, NameRow[]][]).filter(([, r]) => r.length));
   const flat = $derived(groups.flatMap(([, r]) => r));
-  const href = r => r.kind === 'ability' ? '#/hero/' + r.ref.split('/')[0] : `#/${r.kind}/${r.ref}`;
-  function go(r) { location.hash = href(r); open = false; q = ''; active = -1; input.blur() }
-  function key(e) {
+  const href = (r: NameRow) => r.kind === 'ability' ? '#/hero/' + r.ref.split('/')[0] : `#/${r.kind}/${r.ref}`;
+  function go(r: NameRow) { location.hash = href(r); open = false; q = ''; active = -1; input.blur() }
+  function key(e: KeyboardEvent) {
     if (e.key === 'ArrowDown') { e.preventDefault(); active = Math.min(flat.length - 1, active + 1) }
     else if (e.key === 'ArrowUp') { e.preventDefault(); active = Math.max(-1, active - 1) }
-    else if (e.key === 'Enter' && flat.length) { e.preventDefault(); go(flat[Math.max(0, active)]) }
+    else if (e.key === 'Enter' && flat.length) { e.preventDefault(); go(flat[Math.max(0, active)]!) }
     else if (e.key === 'Escape') { if (q) q = ''; else { open = false; input.blur() } }
   }
   addEventListener('keydown', e => { if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && document.activeElement?.tagName !== 'INPUT')) { e.preventDefault(); input.focus() } });
@@ -31,7 +33,7 @@
   {#if open && q}
     <div id="search-results" class="results" role="listbox">
       {#each groups as [label, rows]}
-        {@const gid = 'sg-' + label.split(' ')[0].toLowerCase()}
+        {@const gid = 'sg-' + (label.split(' ')[0] ?? '').toLowerCase()}
         <div class="group" class:need={label.startsWith('For')} role="group" aria-labelledby={gid}>
           <h3 id={gid}>{label}</h3>
           {#each rows as r}
