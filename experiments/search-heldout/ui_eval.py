@@ -8,7 +8,7 @@ import json, sys, time, hashlib
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-root, qpath, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+root, qpath, out = (Path(a).resolve() for a in sys.argv[1:4])
 html = root / "dist" / "Deadlock_Companion.html"
 queries = json.loads(qpath.read_text())
 GROUP = {"Heroes": "hero", "Items": "item", "Abilities": "ability", "Guide": "guide", "Glossary": "glossary"}

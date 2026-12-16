@@ -2,7 +2,7 @@
 // Usage: node score.cjs <incumbent_checkout> <libs_dir_with_minisearch_and_fuse> [queries.json ui.json] > scores.json
 // Candidates were specified before the held-out results were inspected; see README.
 const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto"), assert = require("node:assert/strict");
-const [root, libs, qArg, uiArg] = process.argv.slice(2);
+const [rootArg, libsArg, qArg, uiArg] = process.argv.slice(2); const root = path.resolve(rootArg), libs = path.resolve(libsArg);
 const MSMod = require(path.join(libs, "node_modules/minisearch/dist/cjs/index.cjs")); const MiniSearch = MSMod.default || MSMod;
 const FuseMod = require(path.join(libs, "node_modules/fuse.js")); const Fuse = FuseMod.default || FuseMod;
 const here = __dirname;
@@ -45,7 +45,7 @@ function anyTerm(q) { const ts = norm(q).split(" ").filter(t => t && !STOP.has(t
 // C6 purpose ranking, pre-registered in PURPOSE.md before the intent set in heldout-2/ was written.
 const stem = w => w.length > 5 && w.endsWith("ing") ? w.slice(0, -3) : w.length > 4 && w.endsWith("ed") ? w.slice(0, -2) : w.length > 4 && w.endsWith("es") ? w.slice(0, -2) : w.length > 3 && w.endsWith("s") ? w.slice(0, -1) : w;
 const terms = t => norm(t).split(" ").filter(w => w && !STOP.has(w)).map(stem);
-const taSrc = fs.readFileSync(path.join(root, "src/features/threat-answer.js"), "utf8");
+const taBuf = fs.readFileSync(path.join(root, "src/features/threat-answer.js")); assert.equal(crypto.createHash("sha1").update("blob " + taBuf.length + "\0").update(taBuf).digest("hex"), "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2", "threat-answer.js blob"); const taSrc = taBuf.toString("utf8");
 const THREATS = [...taSrc.matchAll(/\{ id: '(\w+)', name: '([^']+)', color: '[^']+', why: '([^']+)', items: \[([^\]]+)\] \}/g)].map(m => ({ words: new Set(terms(m[2] + " " + m[3])), items: [...m[4].matchAll(/'([^']+)'/g)].map(x => x[1]) }));
 assert.equal(THREATS.length, 5);
 const itemRecs = records.filter(r => r.group === "item").map(r => { const it = items.find(i => i.id === r.id); return { r, tags: new Set(terms(it.tags)), effect: new Set(terms(it.effect)) } });

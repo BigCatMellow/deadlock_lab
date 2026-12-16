@@ -4,7 +4,7 @@ Usage: python variants_probe.py <incumbent_checkout> <runs> <out.json>
 Variants: full (as shipped); no_art (art-embedded JSON emptied, as in src/index.html); no_art_no_audio (also every
 inline data:audio URI emptied). Measures ready time, first search, JS heap and page errors as load_probe.py does.
 """
-import json, re, sys, time, statistics, tempfile, hashlib
+import json, re, sys, time, statistics, tempfile, hashlib, shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root, runs, out = Path(sys.argv[1]), int(sys.argv[2]), Path(sys.argv[3])
@@ -36,5 +36,6 @@ with sync_playwright() as p:
         res["variants"][name] = {"bytes": f.stat().st_size, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()[:16], "samples": samples,
                                  "median_ready_s": statistics.median(s["ready_s"] for s in samples),
                                  "median_heap_mb": statistics.median(s["js_heap_used_mb"] for s in samples)}
+shutil.rmtree(tmp, ignore_errors=True)
 out.write_text(json.dumps(res, indent=1))
 print(json.dumps({k: {kk: v[kk] for kk in ("bytes", "median_ready_s", "median_heap_mb")} | {"errors": sum(len(s["page_errors"]) for s in v["samples"])} for k, v in res["variants"].items()}, indent=1))

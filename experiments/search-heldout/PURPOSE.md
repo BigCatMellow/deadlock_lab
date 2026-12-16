@@ -16,3 +16,5 @@ Acceptance, set in advance, on the second set (heldout-2/):
 - It must not lower exact-name top-1.
 
 If any criterion fails, C6 is rejected and the purpose-index direction is downgraded.
+
+Addendum (after the test, from independent review): the set-1 smoke test had already dropped exact top1 from 10 to 8. The operator saw only totals, so the note above leaves this out. The criteria and code above were not changed.

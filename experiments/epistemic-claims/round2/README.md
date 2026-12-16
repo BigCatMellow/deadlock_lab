@@ -10,9 +10,9 @@ Result ([agreement.json](agreement.json)):
 | Rater A agreement with the key | 100% | ≥ 80% |
 | Rater B agreement with the key | 97.6% | ≥ 80% |
 
-The one disagreement was r06, "standing between a weakened opponent and the wave restricts their income when safe". The key and rater A said hypothesis; rater B said editorial.
+The one disagreement was r06, "standing between a weakened opponent and the wave restricts their income when it is safe to do so". The key and rater A said hypothesis; rater B said editorial.
 
-Decision: **supported, in narrow form.** Once statements are atomic, their kind can be labelled reliably across all five classes, and the round-1 confound of labelling by source block is removed by the shuffle.
+Decision: **not shown.** The raters matched the key, and the shuffle removes round 1's block-order confound. But each class used an operator-written sentence template, and independent review found that a five-rule keyword classifier scores 41/42 against the key, the same as rater B. Agreement can come from recognising templates, so this does not show that the kind of claim in raw guidance can be labelled reliably.
 
 What this does not show: that **splitting** guidance into atomic statements is reliable. The operator did that split and also wrote the wording ("is a good purchase when…"), and the wording cues the class. The judgement therefore moved from labelling to splitting and writing.
 

@@ -28,4 +28,4 @@ Limits: 34 claims; AI raters only; this measures whether a *kind* of claim can b
 
 ## Round 2
 
-The pre-registered rerun on 42 shuffled atomic claims gave kappa 0.97, with both raters at or above 97.6% agreement with the operator key ([round2](round2/README.md)). Labelling atomic claims is reliable. Splitting guidance into atomic claims is the untested step.
+The pre-registered rerun on 42 shuffled atomic claims gave kappa 0.97, with both AI raters at or above 97.6% agreement with the operator key ([round2](round2/README.md)). The operator wrote each class in its own sentence template, so the wording cues the class. Independent review found that a five-rule keyword classifier also scores 41/42. The result therefore cannot tell recognising the kind of claim from recognising the template, and labelling raw guidance remains unproven.
