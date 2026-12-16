@@ -8,7 +8,7 @@ Two limits come from US driver-distraction guidance, used here only as an analog
 
 Under the Keystroke-Level Model ([Kieras](https://www.cs.umd.edu/~golbeck/INST631/KSM.pdf); M 1.35 s, K 0.28 s), any typed lookup takes at least 2.47 s, so it exceeds 2 s by construction. Held-out lookups model at 3.0 s minimum and a 4.8–5.5 s median once the target name is read, all within 12 s ([experiment 03](../experiments/search-heldout/README.md)). The incumbent's zero-input threat card needs about 0.5 s to read its item name and about 2.8 s to read all of its text ([experiment 06](../experiments/knowledge-audit/README.md)). On one monitor, alt-tab hides the game for the whole of either task.
 
-This is an argument, not a measurement. It suggests in-match surfaces should need no input at the moment of use and put the answer in a few words. It does not show that either surface is acceptable mid-fight; that needs human timing. Proposed screening test for in-match features: no text entry at the moment of use, and modelled time to read the key answer ≤ 2 s. Features that fail are labelled "pre-match" or "post-match".
+This is an argument, not a measurement. It suggests in-match surfaces should need no input at the moment of use and put the answer in a few words. It does not show that either surface is acceptable mid-fight; that needs human timing. Proposed screening test for in-match features: no text entry at the moment of use, and modelled time to read the whole answer region ≤ 2 s, plus alt-tab where the game view is hidden. The answer region is fixed before measurement, not chosen afterwards. Features that fail are labelled "pre-match" or "post-match".
 
 ## Ranked candidates
 

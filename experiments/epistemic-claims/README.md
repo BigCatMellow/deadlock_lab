@@ -9,10 +9,10 @@ Result ([agreement.json](agreement.json)):
 | Subset | Claims | Agreement | Kappa |
 |---|---:|---:|---:|
 | All | 34 | 68% | 0.41 |
-| Atomic claims (rules, item effects, hero advice) | 23 | 100% | — |
-| Compound "X answers threat Y (effect)" | 11 | 0% | — |
+| Source blocks c01–05, c17–34 (post-hoc split) | 23 | 100% | — |
+| Source block c06–16 "X answers threat Y (effect)" (post-hoc split) | 11 | 0% | — |
 
-Every disagreement is one of the 11 compound claims. Each of those joins an editorial pairing (this item answers this threat) to a mechanic (what the item does). Rater A labelled them editorial and rater B labelled them mechanic, and both raters flagged the ambiguity themselves.
+Every disagreement is one of the 11 compound claims. Each of those joins an editorial pairing (this item answers this threat) to a mechanic (what the item does). Rater A labelled them editorial and rater B labelled them mechanic. The split matches source blocks exactly, so block-level labelling cannot be ruled out.
 
 Decision: **hypothesis, not supported finding.** Compound strings got inconsistent labels. Classifying atomic typed edges (item → effect as mechanic, threat → answered-by → item as editorial) might fix that, but no edge was rated.
 
