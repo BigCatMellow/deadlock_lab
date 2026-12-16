@@ -39,10 +39,15 @@ Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b360
 | Recommendation with cost, downside, uncertainty, next step | Drafted, revised after review | [Discovery](research/capability-discovery-2026-12-16.md#recommendation-provisional-pending-independent-review) |
 | Independent challenge before adoption | In progress | First review: CHANGES REQUIRED, over-claims fixed. Re-review of the fixed head pending |
 
-Provisional direction: retain the incumbent; no framework earned adoption. Candidate directions, both unproven and weakened by round 2: claim typing (not yet tested on raw guidance) and ranking by purpose (pre-registered version rejected; signal is an upper bound). Each has a named next test. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
+Provisional direction: retain the incumbent; no framework earned adoption. Candidate directions: ranking by purpose (C7 accepted on a fresh set; modest gain, upper bound, not transferred) and honest editorial labelling (raw guidance is about 95% editorial). Empirical outcome data is pre-registered and waits on network permission. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
 
-Owner decisions pending (not blockers for lab work): (a) authorize or decline a read-only trial of public aggregate match data (external integration, licence not stated); (b) whether to transfer the search fix to the incumbent; (c) whether to offer a lighter offline copy without audio or art.
+Owner decisions (delegated 2026-12-16 to the operator's lean): (a) match-data trial approved, blocked by the network allowlist; (b) search fix transferred as a draft PR, awaiting merge; (c) lighter offline copy declined for now.
 
-Round 2 results (2026-12-16): AI raters agreed on operator-worded atomic claims (kappa 0.97, pre-registered), but a keyword rule scores 41/42 too, so reliable labelling is not shown. Pre-registered purpose ranking was rejected on a fresh set (intent 1→13/30, but exact top1 10→9). Offline-file cost is art (39.8 M chars; almost all of the load-time gap) and audio (43.6 M); each frees about 43–44 MB of heap. The rest is about 2.9 M, including about 1.5 M of images outside the art block.
+Round 3 results (2026-12-16, all pre-registered):
+- The search fix was transferred as draft [deadlock#142](https://github.com/BigCatMellow/deadlock/pull/142); the real build matches the lab's prediction.
+- C7 purpose ranking was accepted on fresh set 3 (intent 0→10/30, +1 false positive, exact names kept). It is not transferred yet.
+- Independent split-and-label of raw guidance agreed fully, but 50 of 53 claims are editorial, so the test has low power.
+- The lighter offline copy was declined.
+- The match-data trial is pre-registered and blocked by the network allowlist.
 
-Next eligible lab work: a pre-registered purpose-ranking fix tested on a third fresh set; people splitting and labelling the same raw guidance independently. Human timing and human raters remain outside what this lab can run alone. GitHub PRs own candidate revision and review state. Parent remains open until independent challenge.
+Next eligible work: run experiment 08 once `api.deadlock-api.com` and `assets.deadlock-api.com` are allowed; a human check of labelled purpose rows. Human timing and human raters remain outside what this lab can run alone. GitHub PRs own candidate revision and review state. Parent remains open until independent challenge.

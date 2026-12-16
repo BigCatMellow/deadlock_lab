@@ -196,6 +196,44 @@
     }
    }
   },
+  "C7_prereg_purpose_fixed": {
+   "total": {
+    "n": 0,
+    "found": 23,
+    "pos1": 19,
+    "keysSum": 28,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 1,
+    "meanArrowPressesWhenFound": 1.22
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 13,
+     "pos1": 9,
+     "keysSum": 18,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 1,
+     "acceptableOnly": 0
+    }
+   }
+  },
   "C3_minisearch_top_plus_fallback": {
    "total": {
     "n": 0,
@@ -2688,6 +2726,519 @@
   },
   {
    "design": "C6_prereg_C2_plus_purpose",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "they keep healing",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "anti heal",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets",
+    "h:Haze",
+    "h:Kelvin",
+    "h:Lady Geist",
+    "i:Spirit Burn",
+    "g:Combat"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "i keep dying to guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "how do i stop getting stunned all the time",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Dispel Magic",
+    "i:Unstoppable",
+    "i:Knockdown"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "spirit dmg melting me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Arctic Blast",
+    "i:Cold Front",
+    "i:Mystic Reverb"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "keep getting meleed",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "slowed constantly",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Cold Front",
+    "i:Enduring Speed",
+    "i:Slowing Bullets"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "make them stop shooting",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "silence their abilites",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Silence Wave",
+    "i:Cursed Relic",
+    "i:Silencer"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "keep getting one shot",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "they just run away every time",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Decay",
+    "i:Extra Stamina",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "remove enemy buffs",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Capacitor",
+    "g:Combat"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "kill tanks",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "guy keeps flying above me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "more ammo",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Infinite Rounds",
+    "i:Titanic Magazine"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "get out of fights faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "lifesteel",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "cooldwon reduction",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Arctic Blast",
+    "i:Cold Front",
+    "i:Inhibitor"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "more hp",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Combat",
+    "g:Rotations and objective trading"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "move faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "my spells end too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "i hit lots of headshots what should i buy",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Crippling Headshot",
+    "i:Headhunter",
+    "i:Headshot Booster"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "melee build",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge",
+    "g:Combat",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "heal my team",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "i:Healing Booster",
+    "i:Healing Tempo",
+    "i:Rescue Beam",
+    "h:Ivy",
+    "h:Paige",
+    "g:Understanding the game",
+    "g:Laning and wave management",
+    "g:Rotations and movement"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "farm creeps faster",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Cultist Sacrifice",
+    "i:Monster Rounds",
+    "i:Eternal Gift"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "bigger ability radius",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Greater Expansion",
+    "i:Mystic Expansion",
+    "i:Arcane Surge"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "more charges",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extra Charge",
+    "i:Omnicharge Signet",
+    "i:Rapid Recharge"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "heal up between fights",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets",
+    "g:Heroes and team roles"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Extra Stamina",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Extended Magazine",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Titanic Magazine",
+    "i:Infinite Rounds",
+    "h:Haze",
+    "h:Infernus",
+    "h:McGinnis",
+    "h:Venator",
+    "h:Vyper"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "healbane",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Healbane",
+    "h:Infernus",
+    "i:Healbane",
+    "g:Items and abilities",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Warp Stone",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Warp Stone",
+    "h:Baba",
+    "h:Deadman Danny",
+    "h:Grey Talon",
+    "h:Holliday",
+    "h:Paradox",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Spirit Lifesteal",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Spirit Lifesteal",
+    "i:Arctic Blast",
+    "i:Cold Front",
+    "i:Infuser",
+    "h:Apollo",
+    "h:Calico",
+    "h:Celeste",
+    "h:Graves"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Abrams",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Abrams",
+    "h:Abrams",
+    "g:Rotations and movement",
+    "g:Combat",
+    "g:Playing from behind",
+    "g:Feeding and resource distribution",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Grey Talon",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Grey Talon",
+    "h:Grey Talon"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "blink dagger",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "mana regen",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "pokeball",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "see through walls",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "asdfgh jkl",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "revive teammate",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "buyback",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "i:Armor Piercer",
+    "i:Berserker",
+    "i:Close Quarters",
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "underwater breathing",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
    "q": "fishing rod",
    "category": "negative",
    "pos": 0,

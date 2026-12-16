@@ -1,0 +1,532 @@
+{
+ "incumbent_file_sha256": "be41dfe9a2c8167a5a1081f5801d0f25b0f98e2c21310d606fddb1ddea4450c9",
+ "chrome": "158.0.8127.107",
+ "page_errors": [],
+ "rows": [
+  {
+   "q": "enemy keeps healing through my dmg",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "keep getting cc locked",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "their gun carry melts me",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "spirit burst one shots me",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Holliday",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mirage",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Solomon",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 7
+   }
+  },
+  {
+   "q": "run out of ammo too fast",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "heal my teamates",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "how do i save a teammate about to die",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "my abilities are always on cooldwn",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "clear jungle camps faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "get around the map quicker",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "they keep slowing me down",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "heal off my gun damage",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Ivy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mina",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 2
+   }
+  },
+  {
+   "q": "more dmg on headshts",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "i want to snipe from far away",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "stop their caster from using abilities",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "make the enemy unable to shoot",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "enemy tank is way too tanky",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "need an escape when i get ganked",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "dont die from lethal damage",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "catch people running away",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "enemy keeps flying around in the air",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "melee build punch harder",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "enemy keeps meleeing me",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "shoot faster",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Weapon",
+     "reason": "Orange items mainly help you deal damage by shooting enemies. They can make bullets hit harder, let you shoot faster, or reduce the time you spend reloading."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "hit lots of enemies at once in teamfights",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "make my ability area bigger",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "my spells end too quickly",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "buff my team's guns",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "hp regen to stay in lane",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "sneak up on people invisible",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "Leech",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Drifter",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Nurse Harrow",
+     "reason": "Ability: Leech Therapy \u2014 Apply damaging leeches that shorten buffs"
+    },
+    {
+     "group": "hero",
+     "name": "Rat King",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Leech",
+     "reason": "Recover health through both weapon and Spirit damage."
+    },
+    {
+     "group": "ability",
+     "name": "Leech Therapy",
+     "reason": "Nurse Harrow \u2014 Apply damaging leeches that shorten buffs"
+    }
+   ],
+   "totals": {
+    "hero": 8,
+    "item": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Stalker",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Drifter",
+     "reason": "Ability: Stalker's Mark \u2014 Mark a target and teleport behind them"
+    },
+    {
+     "group": "item",
+     "name": "Stalker",
+     "reason": "Reward ambush-style attacks; check trigger."
+    },
+    {
+     "group": "ability",
+     "name": "Stalker's Mark",
+     "reason": "Drifter \u2014 Mark a target and teleport behind them"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Rend",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Drifter",
+     "reason": "Ability: Rend \u2014 Slash nearby enemies"
+    },
+    {
+     "group": "item",
+     "name": "Spirit Rend",
+     "reason": "Precision pressure that weakens Spirit defenses."
+    },
+    {
+     "group": "ability",
+     "name": "Rend",
+     "reason": "Drifter \u2014 Slash nearby enemies"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "Wraith",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Wraith",
+     "reason": "SMG"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Map and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Souls and the economy",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit",
+     "reason": "Purple items mainly improve your hero\u2019s special abilities, such as attacks, healing or effects that stop enemies. They can make these abilities stronger, last longer, or become ready to use sooner."
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 26,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "Lady Geist",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Pistol / revolver"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Mo & Krill",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Shotgun / spread"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "Echo Shard",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Bebop",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Echo Shard",
+     "reason": "Reset a selected ability under its rules."
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "item": 1
+   }
+  },
+  {
+   "q": "Unstoppable",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Abrams",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Billy",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Shiv",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "item",
+     "name": "Unstoppable",
+     "reason": "Temporary protection from many disabling effects."
+    }
+   ],
+   "totals": {
+    "hero": 5,
+    "item": 1
+   }
+  },
+  {
+   "q": "Singularity",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Dynamo",
+     "reason": "Ability: Singularity \u2014 Pull and stun enemies in a black hole"
+    },
+    {
+     "group": "ability",
+     "name": "Singularity",
+     "reason": "Dynamo \u2014 Pull and stun enemies in a black hole"
+    },
+    {
+     "group": "guide",
+     "name": "Team-fight responsibilities",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1,
+    "guide": 1
+   }
+  },
+  {
+   "q": "Flame Dash",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Infernus",
+     "reason": "Ability: Flame Dash \u2014 Leave a burning trail while dashing"
+    },
+    {
+     "group": "ability",
+     "name": "Flame Dash",
+     "reason": "Infernus \u2014 Leave a burning trail while dashing"
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "ability": 1
+   }
+  },
+  {
+   "q": "mana potion",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "black cleaver",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "asdfgh qwerty",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "mute voice chat",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "reduce fall damage",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Falloff",
+     "reason": "Damage can decrease at longer distances."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "night vision goggles",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "buy hero skins",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "fishing rod",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "fps drops lag fix",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "bloodthirster",
+   "visible": [],
+   "totals": {}
+  }
+ ]
+}

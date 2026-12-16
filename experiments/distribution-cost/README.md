@@ -34,3 +34,7 @@ Character shares of the shipped file: art block 39.8 M, inline audio 43.6 M, eve
 Finding: **art and audio share the cost about equally.** Audio is slightly more characters (43.6 M vs 39.8 M), and removing either frees about 43–44 MB of heap. Art accounts for almost all of the ready-time difference: about 0.60 s, against 0.01 s for audio. No audio-only variant was run. The remaining 2.9 M includes about 1.5 M of images outside the art block, so text, data and logic are about 1.4 M.
 
 Possible transfer (owner decision, not done here): offer a lighter offline copy without voice and sound data, or with art as an option. The cost is losing sounds and art offline. The benefit next to a running game is still unmeasured.
+
+## Decision (2026-12-16)
+
+**Declined for now:** a lighter offline copy without art or audio. The owner delegated the call to the operator's lean. Load time is not a problem (under 1 s), and the memory benefit next to a running game is unmeasured. Revisit only if a real-hardware measurement with the game running shows memory pressure.

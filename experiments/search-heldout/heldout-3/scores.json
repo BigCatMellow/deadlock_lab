@@ -1,0 +1,4349 @@
+{
+ "incumbent_file_sha256": "be41dfe9a2c8167a5a1081f5801d0f25b0f98e2c21310d606fddb1ddea4450c9",
+ "chrome": "158.0.8127.107",
+ "libs": {
+  "minisearch": "7.2.0",
+  "fuse": "7.5.0"
+ },
+ "summary": {
+  "incumbent": {
+   "total": {
+    "n": 0,
+    "found": 10,
+    "pos1": 3,
+    "keysSum": 26,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 0,
+    "meanArrowPressesWhenFound": 2.6
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 3,
+     "keysSum": 26,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C1_best_match": {
+   "total": {
+    "n": 0,
+    "found": 10,
+    "pos1": 10,
+    "keysSum": 10,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 0,
+    "meanArrowPressesWhenFound": 1
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C2_best_match_plus_typo": {
+   "total": {
+    "n": 0,
+    "found": 10,
+    "pos1": 10,
+    "keysSum": 10,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 0,
+    "meanArrowPressesWhenFound": 1
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C5_posthoc_C2_plus_anyterm": {
+   "total": {
+    "n": 0,
+    "found": 12,
+    "pos1": 11,
+    "keysSum": 13,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 6,
+    "meanArrowPressesWhenFound": 1.08
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 2,
+     "pos1": 1,
+     "keysSum": 3,
+     "falseRows": 0,
+     "acceptableOnly": 1
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 6,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C6_prereg_C2_plus_purpose": {
+   "total": {
+    "n": 0,
+    "found": 21,
+    "pos1": 17,
+    "keysSum": 26,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 1,
+    "meanArrowPressesWhenFound": 1.24
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 11,
+     "pos1": 7,
+     "keysSum": 16,
+     "falseRows": 0,
+     "acceptableOnly": 1
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 1,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C7_prereg_purpose_fixed": {
+   "total": {
+    "n": 0,
+    "found": 20,
+    "pos1": 16,
+    "keysSum": 25,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 1,
+    "meanArrowPressesWhenFound": 1.25
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 10,
+     "pos1": 6,
+     "keysSum": 15,
+     "falseRows": 0,
+     "acceptableOnly": 3
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 1,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C3_minisearch_top_plus_fallback": {
+   "total": {
+    "n": 0,
+    "found": 19,
+    "pos1": 13,
+    "keysSum": 37,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 7,
+    "meanArrowPressesWhenFound": 1.95
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 9,
+     "pos1": 4,
+     "keysSum": 21,
+     "falseRows": 0,
+     "acceptableOnly": 2
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 9,
+     "keysSum": 16,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 7,
+     "acceptableOnly": 0
+    }
+   }
+  },
+  "C4_fuse_top_plus_fallback": {
+   "total": {
+    "n": 0,
+    "found": 15,
+    "pos1": 11,
+    "keysSum": 27,
+    "scored": 40,
+    "negN": 10,
+    "negFalse": 10,
+    "meanArrowPressesWhenFound": 1.8
+   },
+   "byCategory": {
+    "intent": {
+     "n": 30,
+     "found": 5,
+     "pos1": 1,
+     "keysSum": 17,
+     "falseRows": 0,
+     "acceptableOnly": 3
+    },
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 10,
+     "keysSum": 10,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 10,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 10,
+     "acceptableOnly": 0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "design": "incumbent",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 6,
+   "shown": [
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 2,
+   "shown": [
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 3,
+   "shown": [
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 2,
+   "shown": [
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 6,
+   "shown": [
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 2,
+   "shown": [
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 2,
+   "shown": [
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "incumbent",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "incumbent",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C1_best_match",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C1_best_match",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C2_best_match_plus_typo",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Paige",
+    "h:Warden",
+    "h:Apollo",
+    "h:Dynamo",
+    "h:Haze"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Victor",
+    "h:Apollo",
+    "h:Mirage",
+    "h:Nurse Harrow",
+    "h:Silver"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Abrams",
+    "h:Apollo",
+    "h:Billy",
+    "h:Calico",
+    "h:Drifter"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Infinite Rounds",
+    "i:Runed Gauntlets",
+    "i:Titanic Magazine"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Abrams",
+    "h:Baba",
+    "h:Billy",
+    "h:Calico",
+    "h:Drifter"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Dynamo",
+    "h:Ivy",
+    "h:Paige",
+    "h:Sinclair",
+    "h:Viscous"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Calico",
+    "h:Graves",
+    "h:Grey Talon",
+    "h:Seven",
+    "h:Shiv"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "h:Shiv",
+    "i:Monster Rounds",
+    "a:Bloodletting"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Mirage",
+    "a:Traveler"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Apollo",
+    "h:Bebop",
+    "h:Drifter",
+    "h:Kelvin",
+    "h:Vyper"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Grey Talon",
+    "h:Vindicta",
+    "h:Violet",
+    "h:Vyper",
+    "i:Cultist Sacrifice"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Shiv",
+    "h:Abrams",
+    "h:Billy",
+    "h:Calico",
+    "h:Graves"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Mirage",
+    "h:Paradox",
+    "h:Sinclair",
+    "h:Wraith",
+    "i:Rusted Barrel"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Apollo",
+    "h:Silver",
+    "h:The Doorman",
+    "h:Warden",
+    "h:Abrams"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Apollo",
+    "h:Ivy",
+    "h:Nurse Harrow",
+    "h:Pocket",
+    "h:Rem"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Paige",
+    "h:Pocket",
+    "h:Sinclair",
+    "h:Victor",
+    "h:Vyper"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Sinclair",
+    "h:Yamato",
+    "a:Flying Slash",
+    "h:Apollo",
+    "h:Celeste"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Abrams",
+    "h:Billy",
+    "h:Celeste",
+    "h:Haze",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Apollo",
+    "h:Haze",
+    "h:Mirage",
+    "h:Paige",
+    "h:Paradox"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Bebop",
+    "h:Billy",
+    "h:Calico",
+    "h:Celeste",
+    "h:Drifter"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Bebop",
+    "h:Graves",
+    "h:Infernus",
+    "h:Lady Geist",
+    "h:McGinnis"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Baba",
+    "h:Billy",
+    "h:Drifter",
+    "h:Haze",
+    "h:Infernus"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Haze",
+    "h:Ivy",
+    "h:Mo & Krill",
+    "h:Nurse Harrow",
+    "h:Paige"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Calico",
+    "h:Rat King",
+    "h:Rem",
+    "h:Victor",
+    "h:Viscous"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Dynamo",
+    "a:Singularity"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Drifter",
+    "a:Eternal Night",
+    "h:Solomon",
+    "a:Kingside Knight"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Calico",
+    "h:Drifter",
+    "h:Kelvin",
+    "h:Lash",
+    "h:Shiv"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Rat King",
+    "a:Rat Swarm"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Haze",
+    "a:Fixation"
+   ]
+  },
+  {
+   "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Metal Skin",
+    "i:Bullet Resilience"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Spellbreaker",
+    "i:Spirit Resilience",
+    "i:Focus Lens",
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Infinite Rounds",
+    "i:Titanic Magazine"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Cold Front",
+    "i:Enduring Speed",
+    "i:Slowing Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Decay",
+    "i:Metal Skin",
+    "i:Toxic Bullets",
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Extra Stamina",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Rusted Barrel"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Magic Carpet",
+    "i:Majestic Leap",
+    "i:Rescue Beam"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Bullet Resilience",
+    "i:Metal Skin",
+    "i:Spellbreaker"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Extra Stamina",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Knockdown"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Mystic Shot",
+    "i:Ricochet",
+    "i:Tesla Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Greater Expansion",
+    "i:Mystic Expansion",
+    "i:Mystic Reverb"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "i:Metal Skin",
+    "i:Bullet Resilience",
+    "i:Heroic Aura"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "i:Bullet Resilience",
+    "i:Spirit Resilience",
+    "i:Decay",
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Metal Skin",
+    "i:Bullet Resilience"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Cold Front",
+    "i:Arctic Blast",
+    "i:Focus Lens",
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Infinite Rounds",
+    "i:Titanic Magazine"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "i:Healing Booster",
+    "i:Healing Tempo",
+    "i:Rescue Beam"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Cold Front",
+    "i:Enduring Speed",
+    "i:Slowing Bullets"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Headhunter",
+    "i:Armor Piercer",
+    "i:Berserker",
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Rusted Barrel"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Magic Carpet",
+    "i:Majestic Leap",
+    "i:Rescue Beam"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Armor Piercer",
+    "i:Berserker",
+    "i:Close Quarters"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Extra Stamina",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Knockdown"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Crushing Fists",
+    "i:Lifestrike",
+    "i:Melee Charge"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "i:Mystic Shot",
+    "i:Tesla Bullets",
+    "i:Mystic Burst"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Mystic Reverb",
+    "i:Alchemical Fire",
+    "i:Arctic Blast"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Heroic Aura"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "i:Armor Piercer",
+    "i:Berserker",
+    "i:Bullet Resilience",
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C7_prereg_purpose_fixed",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Paige",
+    "h:Wraith",
+    "h:Infernus",
+    "h:Mirage",
+    "h:Dynamo"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Restorative Locket",
+    "h:Victor",
+    "h:Sinclair",
+    "h:Dynamo",
+    "h:Rem"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Metal Skin",
+    "a:Plot Armor",
+    "i:Melee Charge",
+    "i:Crushing Fists",
+    "h:Paige"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Mystic Shot",
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Jar of Dead",
+    "h:Graves",
+    "h:Venator",
+    "i:Infinite Rounds",
+    "a:Rain of Arrows"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Healbane",
+    "h:Kelvin",
+    "i:Mystic Regeneration",
+    "h:Lady Geist",
+    "h:Ivy"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Lash",
+    "h:Dynamo",
+    "h:Ivy",
+    "h:Rem",
+    "h:Paige"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Calico",
+    "h:Lash",
+    "h:Pocket",
+    "h:Ivy",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 2,
+   "shown": [
+    "a:Bloodletting",
+    "i:Monster Rounds",
+    "h:Shiv",
+    "i:Cultist Sacrifice"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:The Doorman",
+    "a:Feed The Birds",
+    "a:The Cube",
+    "a:Close The Deal",
+    "h:Viscous"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Close The Deal",
+    "i:Slowing Bullets",
+    "i:Slowing Hex",
+    "h:Sinclair",
+    "h:The Doorman"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Victor",
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Headshot Booster",
+    "h:Lady Geist",
+    "h:Mirage",
+    "h:Vyper",
+    "h:Ivy"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Lash",
+    "h:Violet",
+    "a:Living Ink",
+    "h:Infernus",
+    "h:Celeste"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Veil Walker",
+    "h:Yamato",
+    "i:Diviner's Kevlar",
+    "a:Djinn's Mark",
+    "a:Plot Armor"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:The Doorman",
+    "h:Silver",
+    "h:Wraith",
+    "h:Sinclair",
+    "a:Hotel Guest"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 4,
+   "shown": [
+    "h:Silver",
+    "h:Warden",
+    "h:Victor",
+    "i:Tankbuster",
+    "h:Abrams"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Ivy",
+    "h:Solomon",
+    "a:Feed The Birds",
+    "h:Infernus",
+    "h:Warden"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 5,
+   "shown": [
+    "a:Lethal Venom",
+    "a:Ground Strike",
+    "h:Lash",
+    "a:Shocking Reanimation",
+    "i:Cheat Death"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Flying Slash",
+    "a:Feed The Birds",
+    "h:The Doorman",
+    "h:Lash",
+    "h:Pocket"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "a:Puddle Punch",
+    "i:Melee Lifesteal",
+    "i:Melee Charge",
+    "i:Lifestrike",
+    "i:Rebuttal"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Sinclair",
+    "i:Metal Skin",
+    "h:Wraith",
+    "h:Warden",
+    "a:Medicinal Specter"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Express Shot",
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Aura of Suffering",
+    "i:Ethereal Shift",
+    "a:Jar of Dead",
+    "h:Bebop",
+    "h:Infernus"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Mystic Expansion",
+    "i:Mystic Reverb",
+    "a:Rake",
+    "h:McGinnis",
+    "h:Graves"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Sinclair",
+    "h:Kelvin",
+    "h:Viscous",
+    "h:Pocket",
+    "h:The Doorman"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "h:Paige",
+    "h:Nurse Harrow",
+    "a:Baba's Brew",
+    "h:Ivy",
+    "h:Paradox"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Extra Regen",
+    "h:Pocket",
+    "h:Viscous",
+    "i:Healing Rite",
+    "h:Infernus"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "h:The Doorman",
+    "a:Exploding Uppercut",
+    "i:Shadow Weave",
+    "a:Rule, Ratannia!",
+    "a:Stone Form"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 7,
+   "shown": [
+    "a:Leech Therapy",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Mina",
+    "a:Infernal Resilience",
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Singularity",
+    "i:Point Blank",
+    "h:Dynamo",
+    "a:Gutshot",
+    "h:Venator"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "i:Cheat Death",
+    "a:Napalm",
+    "a:Ava",
+    "h:Infernus",
+    "a:Shining Wonder"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Full Auto",
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Eternal Night",
+    "h:Drifter",
+    "a:Kingside Knight",
+    "a:Light Eater",
+    "a:Radiant Daggers"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Calico",
+    "i:Metal Skin",
+    "i:Heroic Aura",
+    "a:Crimson Slash",
+    "a:Leaping Slash"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Fixation",
+    "a:Air Drop",
+    "a:Tag Along",
+    "a:Strix Salvo",
+    "h:McGinnis"
+   ]
+  },
+  {
+   "design": "C3_minisearch_top_plus_fallback",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "enemy keeps healing through my dmg",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Life Drain",
+    "a:Healing Needles",
+    "i:Siphon Bullets",
+    "i:Restorative Shot",
+    "i:Spirit Lifesteal"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "keep getting cc locked",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Restorative Locket",
+    "a:Medicinal Specter",
+    "i:Lifestrike",
+    "a:Heavy Barrage",
+    "i:Melee Lifesteal"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "their gun carry melts me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Luggage Cart",
+    "i:Runed Gauntlets",
+    "a:Paradoxical Swap",
+    "a:Wretched Vapors",
+    "a:Death Slam"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "spirit burst one shots me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Spirit Burn",
+    "h:Deadman Danny",
+    "h:Holliday",
+    "h:Mirage",
+    "h:Paradox",
+    "h:Solomon"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "run out of ammo too fast",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Sleep Dagger",
+    "a:Splatter",
+    "a:Shoulder Charge",
+    "a:Seismic Impact",
+    "a:Traveler"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "heal my teamates",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Healing Needles",
+    "i:Healing Tempo",
+    "i:Healing Booster",
+    "a:Heavy Barrage",
+    "i:Cheat Death"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "how do i save a teammate about to die",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Ice Path",
+    "a:Stalker's Mark",
+    "i:Ethereal Shift",
+    "i:Split Shot",
+    "i:Hollow Point"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "my abilities are always on cooldwn",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "a:Shadow Transformation",
+    "a:Spirit Snare",
+    "i:Transcendent Cooldown",
+    "i:Enchanter's Emblem",
+    "a:Rake"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "clear jungle camps faster",
+   "category": "intent",
+   "pos": 5,
+   "shown": [
+    "a:Power Slash",
+    "a:Grapple Arm",
+    "a:Static Charge",
+    "a:Strix Salvo",
+    "i:Monster Rounds"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "get around the map quicker",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Burrow",
+    "a:Goo Ball",
+    "a:Threadsap",
+    "a:Kinetic Pulse",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "they keep slowing me down",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Screwjab Dagger",
+    "a:Disengaging Sigil",
+    "a:Arctic Beam",
+    "a:Scrap Grenade",
+    "a:Alchemical Flask"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "heal off my gun damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Lethal Venom",
+    "h:Ivy",
+    "h:Mina"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "more dmg on headshts",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Weakening Headshot",
+    "a:Crimson Slash",
+    "i:Crippling Headshot",
+    "a:Crackshot",
+    "a:Smoke Bomb"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "i want to snipe from far away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Strix Salvo",
+    "a:Tag Along",
+    "a:Borrowed Decree",
+    "a:Air Drop",
+    "a:Kudzu Connection"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "stop their caster from using abilities",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Veil Walker",
+    "i:Spellslinger",
+    "i:Radiant Regeneration",
+    "i:Stamina Mastery",
+    "i:Refresher"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "make the enemy unable to shoot",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Audience Participation",
+    "a:Stake",
+    "a:Still Life",
+    "a:Telekinesis",
+    "a:Sleep Dagger"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "enemy tank is way too tanky",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Sand Blast",
+    "a:Stone Form",
+    "a:Seismic Impact",
+    "a:Hotel Guest",
+    "a:Telekinesis"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "need an escape when i get ganked",
+   "category": "intent",
+   "pos": 3,
+   "shown": [
+    "a:Medicinal Specter",
+    "a:Healing Needles",
+    "i:Warp Stone",
+    "a:Abstract Landscape",
+    "i:Rescue Beam"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "dont die from lethal damage",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Affliction",
+    "a:Shocking Reanimation",
+    "a:Ground Strike",
+    "a:Setup Bishop",
+    "a:Lethal Venom"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "catch people running away",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Flawless Advance",
+    "a:Flame Dash",
+    "a:Serrated Knives",
+    "a:Grapple",
+    "a:Bookwyrm"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "enemy keeps flying around in the air",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Burrow",
+    "a:Goo Ball",
+    "i:Diviner's Kevlar",
+    "i:Healing Rite",
+    "a:Napalm"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "melee build punch harder",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Melee Charge",
+    "a:Puddle Punch",
+    "a:Bounce Pad",
+    "a:Rising Ram",
+    "a:Blasted"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "enemy keeps meleeing me",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Entangling Bola",
+    "a:Sleep Dagger",
+    "a:Scrap Grenade",
+    "a:Rabbit Hex",
+    "a:Crow Familiar"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Sharpshooter",
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "hit lots of enemies at once in teamfights",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Flog",
+    "a:Rabbit Hex",
+    "a:Exploding Uppercut",
+    "a:Consecrating Grenade",
+    "a:Killing Blow"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "make my ability area bigger",
+   "category": "intent",
+   "pos": 5,
+   "shown": [
+    "a:Medicinal Specter",
+    "i:Quicksilver Reload",
+    "a:Djinn's Mark",
+    "a:Royal Pestments",
+    "i:Greater Expansion"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "my spells end too quickly",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Bashdown",
+    "a:Jettison Fuel",
+    "a:Rook Battery",
+    "a:Singularity",
+    "i:Enduring Speed"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "buff my team's guns",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Shrink Ray",
+    "i:Debuff Reducer",
+    "i:Shadow Weave",
+    "h:Haze",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "hp regen to stay in lane",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Stake",
+    "a:Jumpstart",
+    "a:Audience Participation",
+    "a:Flying Slash",
+    "a:Still Life"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "sneak up on people invisible",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "a:Blasted",
+    "i:Mystic Reverb",
+    "h:Billy",
+    "h:Baba"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Leech",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Leech",
+    "h:Billy",
+    "h:Drifter",
+    "h:Lady Geist",
+    "h:Nurse Harrow",
+    "h:Rat King",
+    "i:Leech",
+    "a:Leech Therapy"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Stalker",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Stalker",
+    "h:Drifter",
+    "i:Stalker",
+    "a:Stalker's Mark"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Rend",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "i:Spirit Rend",
+    "a:Rend"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Wraith",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Echo Shard",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Singularity",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Singularity",
+    "h:Dynamo",
+    "a:Singularity",
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "Flame Dash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Flame Dash",
+    "h:Infernus",
+    "a:Flame Dash"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Fixation",
+    "a:Affliction",
+    "a:Naptime",
+    "a:Shadow Transformation",
+    "a:Shocking Reanimation"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "black cleaver",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "i:Battle Vest",
+    "i:Mystic Reverb",
+    "i:Quicksilver Reload",
+    "a:Bloodscent",
+    "a:Alchemical Flask"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "asdfgh qwerty",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Rend",
+    "h:Drifter",
+    "h:Graves"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "mute voice chat",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Static Charge",
+    "i:Frostbite Charm",
+    "i:Melee Charge",
+    "a:Ice Path",
+    "a:Soul Exchange"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "reduce fall damage",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Screwjab Dagger",
+    "g:Falloff"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "night vision goggles",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Lightning Ball",
+    "i:Lightning Scroll",
+    "a:Eternal Night",
+    "a:Jettison Fuel",
+    "a:Combo"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "buy hero skins",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Bloodscent",
+    "a:Crimson Slash",
+    "a:Rend",
+    "a:Leaping Slash",
+    "a:Rabbit Hex"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "fishing rod",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Rising Ram",
+    "a:Shining Wonder",
+    "i:Spellslinger",
+    "a:Petrifying Bola",
+    "a:Binding Word"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "fps drops lag fix",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Strix Salvo",
+    "a:Rain of Arrows",
+    "a:Pillow Toss",
+    "a:Air Drop",
+    "a:Ira Domini"
+   ]
+  },
+  {
+   "design": "C4_fuse_top_plus_fallback",
+   "q": "bloodthirster",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "a:Bloodscent",
+    "i:Blood Tribute",
+    "a:Bloodletting",
+    "i:Healing Booster",
+    "i:Headshot Booster"
+   ]
+  }
+ ]
+}
