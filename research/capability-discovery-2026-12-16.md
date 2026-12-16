@@ -28,7 +28,7 @@ Not pursued: voice input (competes with team voice chat; untested), native deskt
 
 ## Recommendation (provisional, pending independent review)
 
-Retain the incumbent as the product. No framework or new interface earned adoption. The most promising, still unproven direction is the knowledge underneath. (1) Typing claims by kind: AI raters agreed on operator-worded templates (kappa 0.97), but a keyword rule does as well, so the test with raw guidance is still to come. (2) Ranking by purpose shows signal (intent 1→13/30), but the pre-registered version failed one criterion and has known defects. (3) Empirical outcome data waits on owner authority. None is yet strong enough to build into the incumbent. All of these can feed the incumbent's existing zero-input threat card and any later surface. Transfer the measured search fix as a small, separate change if the owner wants it.
+Retain the incumbent as the product. No framework or new interface earned adoption. The most promising, still unproven direction is the knowledge underneath. (1) Typing claims by kind: AI raters agreed on operator-worded templates (kappa 0.97), but a keyword rule does as well, so the test with raw guidance is still to come. (2) Ranking by purpose shows signal (intent 1→13/30, an upper bound because the query author read the effect text it scores), but the pre-registered version failed one criterion and has known defects. (3) Empirical outcome data waits on owner authority. None is yet strong enough to build into the incumbent. All of these can feed the incumbent's existing zero-input threat card and any later surface. Transfer the measured search fix as a small, separate change if the owner wants it.
 
 ## Friction and lessons (this arc)
 

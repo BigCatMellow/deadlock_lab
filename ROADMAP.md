@@ -39,7 +39,7 @@ Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b360
 | Recommendation with cost, downside, uncertainty, next step | Drafted, revised after review | [Discovery](research/capability-discovery-2026-12-16.md#recommendation-provisional-pending-independent-review) |
 | Independent challenge before adoption | In progress | First review: CHANGES REQUIRED, over-claims fixed. Re-review of the fixed head pending |
 
-Provisional direction: retain the incumbent; no framework earned adoption. The most promising, unproven direction is the knowledge beneath it (epistemic typing, ranking by purpose). Both are weakened by round 2 and each has a named next test. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
+Provisional direction: retain the incumbent; no framework earned adoption. Candidate directions, both unproven and weakened by round 2: claim typing (not yet tested on raw guidance) and ranking by purpose (pre-registered version rejected; signal is an upper bound). Each has a named next test. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
 
 Owner decisions pending (not blockers for lab work): (a) authorize or decline a read-only trial of public aggregate match data (external integration, licence not stated); (b) whether to transfer the search fix to the incumbent; (c) whether to offer a lighter offline copy without audio or art.
 
