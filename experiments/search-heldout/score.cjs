@@ -1,16 +1,16 @@
 // Score incumbent UI results and candidate top-row/fallback designs on the frozen held-out set.
-// Usage: node score.cjs <incumbent_checkout> <libs_dir_with_minisearch_and_fuse> > scores.json
+// Usage: node score.cjs <incumbent_checkout> <libs_dir_with_minisearch_and_fuse> [queries.json ui.json] > scores.json
 // Candidates were specified before the held-out results were inspected; see README.
 const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto"), assert = require("node:assert/strict");
-const [root, libs] = process.argv.slice(2);
+const [root, libs, qArg, uiArg] = process.argv.slice(2);
 const MSMod = require(path.join(libs, "node_modules/minisearch/dist/cjs/index.cjs")); const MiniSearch = MSMod.default || MSMod;
 const FuseMod = require(path.join(libs, "node_modules/fuse.js")); const Fuse = FuseMod.default || FuseMod;
 const here = __dirname;
 const pinned = { heroes: "59350f1fa400a6db2f7999ee7b716fa05f372b1e", items: "e5801ea5e0dfd9f823e473765754a9f7d19bec20" };
 const read = (f, sha) => { const d = fs.readFileSync(path.join(root, "src/data", f)); const a = crypto.createHash("sha1").update("blob " + d.length + "\0").update(d).digest("hex"); assert.equal(a, sha, f); return JSON.parse(d) };
 const heroes = read("heroes.json", pinned.heroes), items = read("items.json", pinned.items);
-const queries = JSON.parse(fs.readFileSync(path.join(here, "queries.json")));
-const ui = JSON.parse(fs.readFileSync(path.join(here, "ui_incumbent.json")));
+const queries = JSON.parse(fs.readFileSync(qArg ? path.resolve(qArg) : path.join(here, "queries.json")));
+const ui = JSON.parse(fs.readFileSync(uiArg ? path.resolve(uiArg) : path.join(here, "ui_incumbent.json")));
 assert.equal(ui.rows.length, queries.length);
 const norm = v => String(v ?? "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
 // Same reduced record text as experiments/search-relevance/probe.cjs.
@@ -34,6 +34,7 @@ const ms = new MiniSearch({ fields: ["name", "text"], storeFields: [], idField: 
 ms.addAll(records);
 const msOpts = { prefix: true, fuzzy: 0.2, boost: { name: 2 } };
 const fuse = new Fuse(records, { keys: [{ name: "name", weight: 2 }, { name: "text", weight: 1 }], ignoreLocation: true });
+const KEY = t => t.group + ":" + t.id;
 const top = (list, n) => list.slice(0, n).map(r => ({ group: r.group, id: r.id, name: r.name }));
 const strip = rows => rows.map(v => ({ group: v.group, id: v.id, name: v.name }));
 function bestMatch(q) { const n = norm(q); if (!n) return []; const ex = records.filter(r => norm(r.name) === n); if (ex.length) return top(ex, 1); if (n.length < 2) return []; const pre = records.filter(r => norm(r.name).startsWith(n)); return top(pre, 1) }
@@ -41,15 +42,27 @@ function bestMatch(q) { const n = norm(q); if (!n) return []; const ex = records
 // then any-term match on record text, ranked by matched-term count. Only when C2 shows nothing.
 const STOP = new Set(JSON.parse(fs.readFileSync(path.join(here, "stopwords.json"))).words);
 function anyTerm(q) { const ts = norm(q).split(" ").filter(t => t && !STOP.has(t)); if (!ts.length) return []; return records.map(r => ({ r, n: ts.filter(t => norm(r.text).includes(t)).length })).filter(x => x.n > 0).sort((a, b) => b.n - a.n || a.r.key - b.r.key).map(x => x.r) }
+// C6 purpose ranking, pre-registered in PURPOSE.md before the intent set in heldout-2/ was written.
+const stem = w => w.length > 5 && w.endsWith("ing") ? w.slice(0, -3) : w.length > 4 && w.endsWith("ed") ? w.slice(0, -2) : w.length > 4 && w.endsWith("es") ? w.slice(0, -2) : w.length > 3 && w.endsWith("s") ? w.slice(0, -1) : w;
+const terms = t => norm(t).split(" ").filter(w => w && !STOP.has(w)).map(stem);
+const taSrc = fs.readFileSync(path.join(root, "src/features/threat-answer.js"), "utf8");
+const THREATS = [...taSrc.matchAll(/\{ id: '(\w+)', name: '([^']+)', color: '[^']+', why: '([^']+)', items: \[([^\]]+)\] \}/g)].map(m => ({ words: new Set(terms(m[2] + " " + m[3])), items: [...m[4].matchAll(/'([^']+)'/g)].map(x => x[1]) }));
+assert.equal(THREATS.length, 5);
+const itemRecs = records.filter(r => r.group === "item").map(r => { const it = items.find(i => i.id === r.id); return { r, tags: new Set(terms(it.tags)), effect: new Set(terms(it.effect)) } });
+function purpose(q) {
+  const qt = [...new Set(terms(q))]; if (!qt.length) return [];
+  const scored = itemRecs.map(x => { let s = 0; for (const t of qt) { if (x.tags.has(t)) s += 2; if (x.effect.has(t)) s += 1 } for (const th of THREATS) if (th.items.includes(x.r.name)) s += 3 * qt.filter(t => th.words.has(t)).length; return { r: x.r, s } });
+  return scored.filter(x => x.s >= 2).sort((a, b) => b.s - a.s || a.r.key - b.r.key).slice(0, 3).map(x => x.r);
+}
 const designs = {
   incumbent: (q, inc) => inc,
   C1_best_match: (q, inc) => [...bestMatch(q), ...inc],
   C2_best_match_plus_typo: (q, inc) => { const b = bestMatch(q); if (inc.length || b.length) return [...b, ...inc]; const n = norm(q); return n.length < 5 ? [] : top(records.filter(r => oneEdit(n, norm(r.name))), 5) },
   C5_posthoc_C2_plus_anyterm: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); return c2.length ? c2 : top(anyTerm(q), 5) },
+  C6_prereg_C2_plus_purpose: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); const pr = top(purpose(q), 3); const seen = new Set(pr.map(KEY)); return [...pr, ...c2.filter(v => !seen.has(KEY(v)))] },
   C3_minisearch_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = ms.search(q, msOpts).map(h => records[h.id]); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
   C4_fuse_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = fuse.search(q).map(h => h.item); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
 };
-const KEY = t => t.group + ":" + t.id;
 const out = { incumbent_file_sha256: ui.incumbent_file_sha256, chrome: ui.chrome, libs: { minisearch: require(path.join(libs, "node_modules/minisearch/package.json")).version, fuse: require(path.join(libs, "node_modules/fuse.js/package.json")).version }, summary: {}, rows: [] };
 for (const [name, fn] of Object.entries(designs)) {
   const S = {}; const add = (c, k, v) => { S[c] ??= { n: 0, found: 0, pos1: 0, keysSum: 0, falseRows: 0, acceptableOnly: 0 }; S[c][k] += v };
