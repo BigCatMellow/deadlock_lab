@@ -54,12 +54,34 @@ function purpose(q) {
   const scored = itemRecs.map(x => { let s = 0; for (const t of qt) { if (x.tags.has(t)) s += 2; if (x.effect.has(t)) s += 1 } for (const th of THREATS) if (th.items.includes(x.r.name)) s += 3 * qt.filter(t => th.words.has(t)).length; return { r: x.r, s } });
   return scored.filter(x => x.s >= 2).sort((a, b) => b.s - a.s || a.r.key - b.r.key).slice(0, 3).map(x => x.r);
 }
+// C7 (pre-registered in PURPOSE-C7.md before heldout-3 was written): C6 with four generic fixes.
+const uxPath = path.join(root, "src/features/usability.js"); const uxBuf = fs.readFileSync(uxPath);
+assert.equal(crypto.createHash("sha1").update("blob " + uxBuf.length + "\0").update(uxBuf).digest("hex"), "a635455030d6a93c46e3d2c4a673f420974782d7", "usability.js blob");
+const { shopPurposeOptions } = require(uxPath);
+const stem7 = w => { let x = w; if (x.length > 4 && x.endsWith("eed")) return x.slice(0, -1); if (x.length > 5 && x.endsWith("ing")) x = x.slice(0, -3); else if (x.length > 4 && x.endsWith("ed")) x = x.slice(0, -2); else if (x.length > 4 && x.endsWith("es")) x = x.slice(0, -2); else if (x.length > 3 && x.endsWith("s")) x = x.slice(0, -1); if (x !== w && x.length > 3 && x.at(-1) === x.at(-2) && !"aeiou".includes(x.at(-1))) x = x.slice(0, -1); return x };
+const terms7 = t => norm(t).split(" ").filter(w => w && !STOP.has(w)).map(stem7);
+const SELF = new Set(["my", "me", "i", "myself", "team", "teammate", "teammates", "ally", "allies", "self", "own"]), ENEMY = new Set(["they", "their", "them", "enemy", "enemies", "against", "stop", "counter"]);
+const PURPOSES = shopPurposeOptions.filter(([id]) => id).map(([id, label, re]) => ({ words: new Set(terms7(label + " " + re.source.replace(/\\b|\(\?[:!]|[()|?*.\\]/g, " "))), re }));
+const items7 = itemRecs.map(x => { const it = items.find(i => i.id === x.r.id); return { r: x.r, raw: it, tags: new Set(terms7(it.tags)), effect: new Set(terms7(it.effect)) } });
+const THREATS7 = THREATS.map(t => ({ ...t, words: new Set([...t.words].flatMap(w => [w, stem7(w)])) }));
+function purpose7(q) {
+  const raw = norm(q).split(" "), qt = [...new Set(terms7(q))]; if (!qt.length) return [];
+  const selfOnly = raw.some(w => SELF.has(w)) && !raw.some(w => ENEMY.has(w));
+  return items7.map(x => {
+    if (selfOnly && /\banti heal\b/i.test(x.raw.tags)) return { r: x.r, s: 0 };
+    let s = 0; for (const t of qt) { if (x.tags.has(t)) s += 2; if (x.effect.has(t)) s += 1 }
+    for (const p of PURPOSES) if (p.re.test(x.raw.tags)) s += 2 * qt.filter(t => p.words.has(t)).length;
+    if (!selfOnly) for (const th of THREATS7) if (th.items.includes(x.r.name)) s += 3 * qt.filter(t => th.words.has(t)).length;
+    return { r: x.r, s } }).filter(x => x.s >= 2).sort((a, b) => b.s - a.s || a.r.key - b.r.key).slice(0, 3).map(x => x.r);
+}
+const exactName = q => { const n = norm(q); return n ? records.find(r => norm(r.name) === n) : null };
 const designs = {
   incumbent: (q, inc) => inc,
   C1_best_match: (q, inc) => [...bestMatch(q), ...inc],
   C2_best_match_plus_typo: (q, inc) => { const b = bestMatch(q); if (inc.length || b.length) return [...b, ...inc]; const n = norm(q); return n.length < 5 ? [] : top(records.filter(r => oneEdit(n, norm(r.name))), 5) },
   C5_posthoc_C2_plus_anyterm: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); return c2.length ? c2 : top(anyTerm(q), 5) },
   C6_prereg_C2_plus_purpose: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); const pr = top(purpose(q), 3); const seen = new Set(pr.map(KEY)); return [...pr, ...c2.filter(v => !seen.has(KEY(v)))] },
+  C7_prereg_purpose_fixed: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); const ex = exactName(q); const pr = top(purpose7(q), 3).filter(v => !ex || KEY(v) !== KEY(ex)); const seen = new Set(pr.map(KEY)); const rest = c2.filter(v => !seen.has(KEY(v))); return ex ? [rest[0], ...pr, ...rest.slice(1)] : [...pr, ...rest] },
   C3_minisearch_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = ms.search(q, msOpts).map(h => records[h.id]); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
   C4_fuse_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = fuse.search(q).map(h => h.item); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
 };
