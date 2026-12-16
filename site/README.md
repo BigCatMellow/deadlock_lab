@@ -17,6 +17,10 @@ What it does:
 
 Not yet built: art, sounds, the draft helper, compare, playtest tracker, learn guide and glossary.
 
+## Results so far
+
+Fresh, pre-registered set 4 ([details](../experiments/search-heldout/heldout-4/README.md)): the lab site found 14 of 40, against 10 for the testing fork. Both got 10/10 exact names first. The lab site showed 0 false positives against the fork's 1. Need queries: 4/30 (lab site) vs 0/30 (fork). The whole offline app is about 1.6 MB, against the companion's 86 MB offline file. It is ready in about 0.4–0.5 s locally.
+
 ## Build and check
 
 ```sh

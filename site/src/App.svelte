@@ -13,8 +13,11 @@
 
   (async () => {
     try {
-      const res = await fetch('./knowledge.sqlite'); if (!res.ok) throw new Error('knowledge.sqlite: HTTP ' + res.status);
-      k = await openKnowledge(await res.arrayBuffer()); search = createSearch(k);
+      // Hosts that won't serve .sqlite get the same bytes as base64 text (knowledge.sqlite.b64.txt).
+      let res = await fetch('./knowledge.sqlite'), bytes;
+      if (res.ok && !(res.headers.get('content-type') || '').includes('text/html')) bytes = await res.arrayBuffer();
+      else { res = await fetch('./knowledge.sqlite.b64.txt'); if (!res.ok) throw new Error('knowledge base: HTTP ' + res.status); bytes = Uint8Array.from(atob((await res.text()).trim()), c => c.charCodeAt(0)) }
+      k = await openKnowledge(bytes); search = createSearch(k);
     } catch (e) { error = String(e?.message || e) }
   })();
 </script>

@@ -1,0 +1,578 @@
+{
+ "incumbent_file_sha256": "9b0ea4af0c4bd22369ec9efbf97435627540f2295be8fc954f40002ece1b919d",
+ "chrome": "158.0.8127.107",
+ "page_errors": [],
+ "rows": [
+  {
+   "q": "enemy keeps healing thru my dmg",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "i keep getting stunned and silenced",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "haze melts me with bullets every fight",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "spirit burst one shots me",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Holliday",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mirage",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Solomon",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 7
+   }
+  },
+  {
+   "q": "how to run faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "more bullets before reloading",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "heal my teamates",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "my abilities are always on cooldown",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Items and abilities",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Combat",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and objective trading",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 3
+   }
+  },
+  {
+   "q": "stop that guy from shooting",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "lifesteal for gun build",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Haze",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mina",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Pocket",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Rat King",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 4
+   }
+  },
+  {
+   "q": "they always run away when low",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "survive a lethal hit",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "put a shield on my carry",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "clear creeps faster",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "shut down enemy casters",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "i aim for the head a lot what helps",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "tanks are way too beefy",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "find enemies hiding near me",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "teleport out when im getting ganked",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "buff my whole team's guns",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "bigger aoe on my spells",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "melee build items",
+   "visible": [
+    {
+     "group": "guide",
+     "name": "Combat and counterbuying",
+     "reason": "Matching guide chapter"
+    }
+   ],
+   "totals": {
+    "guide": 1
+   }
+  },
+  {
+   "q": "they all clump up in teamfights",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "always low hp between fights",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "make my spells hit harder",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "shoot faster",
+   "visible": [
+    {
+     "group": "glossary",
+     "name": "Weapon",
+     "reason": "Orange items mainly help you deal damage by shooting enemies. They can make bullets hit harder, let you shoot faster, or reduce the time you spend reloading."
+    }
+   ],
+   "totals": {
+    "glossary": 1
+   }
+  },
+  {
+   "q": "snipe ppl from far away",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "enemy keeps jumping around in the air",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "want to fly around",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "how do i go invis",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "Healing Rite",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Healing Rite",
+     "reason": "Recover health when able to avoid interruption."
+    }
+   ],
+   "totals": {
+    "item": 1
+   }
+  },
+  {
+   "q": "spirit strike",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Spirit Strike",
+     "reason": "Melee-triggered Spirit pressure."
+    },
+    {
+     "group": "hero",
+     "name": "Celeste",
+     "reason": "Ability: Radiant Daggers \u2014 Delayed light strike that builds Spirit damage"
+    },
+    {
+     "group": "hero",
+     "name": "Apollo",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Lash",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Mina",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "ability",
+     "name": "Radiant Daggers",
+     "reason": "Celeste \u2014 Delayed light strike that builds Spirit damage"
+    }
+   ],
+   "totals": {
+    "item": 1,
+    "hero": 5,
+    "ability": 1
+   }
+  },
+  {
+   "q": "mystic shot",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Mystic Shot",
+     "reason": "Add periodic Spirit damage to shots."
+    },
+    {
+     "group": "hero",
+     "name": "Apollo",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Calico",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Celeste",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "item": 1,
+    "hero": 28
+   }
+  },
+  {
+   "q": "Grapple",
+   "visible": [
+    {
+     "group": "ability",
+     "name": "Grapple",
+     "reason": "Lash \u2014 Swing toward a target and regain air movement"
+    },
+    {
+     "group": "ability",
+     "name": "Grapple Arm",
+     "reason": "Bebop \u2014 Pull a target toward you"
+    },
+    {
+     "group": "ability",
+     "name": "Flying Slash",
+     "reason": "Yamato \u2014 Grapple toward an enemy"
+    },
+    {
+     "group": "hero",
+     "name": "Bebop",
+     "reason": "Ability: Grapple Arm \u2014 Pull a target toward you"
+    },
+    {
+     "group": "hero",
+     "name": "Lash",
+     "reason": "Ability: Grapple \u2014 Swing toward a target and regain air movement"
+    },
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Ability: Flying Slash \u2014 Grapple toward an enemy"
+    }
+   ],
+   "totals": {
+    "ability": 3,
+    "hero": 3
+   }
+  },
+  {
+   "q": "flying slash",
+   "visible": [
+    {
+     "group": "ability",
+     "name": "Flying Slash",
+     "reason": "Yamato \u2014 Grapple toward an enemy"
+    },
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Ability: Flying Slash \u2014 Grapple toward an enemy"
+    }
+   ],
+   "totals": {
+    "ability": 1,
+    "hero": 1
+   }
+  },
+  {
+   "q": "wraith",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Wraith",
+     "reason": "SMG"
+    },
+    {
+     "group": "guide",
+     "name": "Understanding the game",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Map and objectives",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Souls and the economy",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Laning and wave management",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "guide",
+     "name": "Rotations and movement",
+     "reason": "Matching guide chapter"
+    },
+    {
+     "group": "glossary",
+     "name": "Spirit",
+     "reason": "Purple items mainly improve your hero\u2019s special abilities, such as attacks, healing or effects that stop enemies. They can make these abilities stronger, last longer, or become ready to use sooner."
+    }
+   ],
+   "totals": {
+    "hero": 1,
+    "guide": 26,
+    "glossary": 1
+   }
+  },
+  {
+   "q": "lady geist",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Lady Geist",
+     "reason": "Pistol / revolver"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "mo and krill",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Mo & Krill",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "warp stone",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Warp Stone",
+     "reason": "Short teleport and defensive repositioning."
+    },
+    {
+     "group": "hero",
+     "name": "Baba",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Deadman Danny",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Grey Talon",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Holliday",
+     "reason": "Matches hero notes or suggested items"
+    },
+    {
+     "group": "hero",
+     "name": "Paradox",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "item": 1,
+    "hero": 6
+   }
+  },
+  {
+   "q": "kinetic dash",
+   "visible": [
+    {
+     "group": "item",
+     "name": "Kinetic Dash",
+     "reason": "Reward dash movement with weapon benefits."
+    }
+   ],
+   "totals": {
+    "item": 1
+   }
+  },
+  {
+   "q": "infinity edge",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "frostmourne",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "shadow blade",
+   "visible": [
+    {
+     "group": "hero",
+     "name": "Yamato",
+     "reason": "Matches hero notes or suggested items"
+    }
+   ],
+   "totals": {
+    "hero": 1
+   }
+  },
+  {
+   "q": "soul reaver",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "zxqv blorp",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "mana potion",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "change crosshair color",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "revive a dead teammate",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "place vision wards on the map",
+   "visible": [],
+   "totals": {}
+  },
+  {
+   "q": "dragon slayer sword",
+   "visible": [],
+   "totals": {}
+  }
+ ]
+}
