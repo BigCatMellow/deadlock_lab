@@ -1,0 +1,71 @@
+{
+ "n": 34,
+ "missing": [],
+ "observed_agreement": 0.676,
+ "kappa": 0.414,
+ "rater_a": {
+  "editorial": 23,
+  "mechanic": 11
+ },
+ "rater_b": {
+  "editorial": 12,
+  "mechanic": 22
+ },
+ "disagreements": [
+  [
+   "c06",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c07",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c08",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c09",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c10",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c11",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c12",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c13",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c14",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c15",
+   "editorial",
+   "mechanic"
+  ],
+  [
+   "c16",
+   "editorial",
+   "mechanic"
+  ]
+ ]
+}

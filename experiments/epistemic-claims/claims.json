@@ -1,0 +1,209 @@
+{
+ "revision": "ae48aa488d6f88175b0580865e0a3bd2bbc330e5",
+ "claims": [
+  {
+   "text": "A hero brings the Healing threat when tagged Healing.",
+   "source": "src/features/threat-answer.js",
+   "id": "c01",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "A hero brings the Gunfire threat when their build mix is at least 35% weapon, or they are tagged Gunplay with at least 25% weapon.",
+   "source": "src/features/threat-answer.js",
+   "id": "c02",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "A hero brings the Spirit threat when their build mix is at least 45% spirit.",
+   "source": "src/features/threat-answer.js",
+   "id": "c03",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "A hero brings the Stuns threat when tagged Control.",
+   "source": "src/features/threat-answer.js",
+   "id": "c04",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "A hero brings the Divers threat when tagged Assassin.",
+   "source": "src/features/threat-answer.js",
+   "id": "c05",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Healbane answers an enemy team's Healing threat (cuts their healing).",
+   "source": "src/features/threat-answer.js",
+   "id": "c06",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Toxic Bullets answers an enemy team's Healing threat (cuts their healing).",
+   "source": "src/features/threat-answer.js",
+   "id": "c07",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Decay answers an enemy team's Healing threat (cuts their healing).",
+   "source": "src/features/threat-answer.js",
+   "id": "c08",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Bullet Resilience answers an enemy team's Gunfire threat (take less gun damage).",
+   "source": "src/features/threat-answer.js",
+   "id": "c09",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Metal Skin answers an enemy team's Gunfire threat (take less gun damage).",
+   "source": "src/features/threat-answer.js",
+   "id": "c10",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Spirit Resilience answers an enemy team's Spirit threat (take less spirit damage).",
+   "source": "src/features/threat-answer.js",
+   "id": "c11",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Spellbreaker answers an enemy team's Spirit threat (take less spirit damage).",
+   "source": "src/features/threat-answer.js",
+   "id": "c12",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Dispel Magic answers an enemy team's Stuns threat (shake off stuns and disables).",
+   "source": "src/features/threat-answer.js",
+   "id": "c13",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Unstoppable answers an enemy team's Stuns threat (shake off stuns and disables).",
+   "source": "src/features/threat-answer.js",
+   "id": "c14",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Warp Stone answers an enemy team's Divers threat (get away when they jump you).",
+   "source": "src/features/threat-answer.js",
+   "id": "c15",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Extra Stamina answers an enemy team's Divers threat (get away when they jump you).",
+   "source": "src/features/threat-answer.js",
+   "id": "c16",
+   "blob": "db1c75bd5c24c993c7206cbcf4c67d837fb39ab2"
+  },
+  {
+   "text": "Healbane: Apply healing reduction with Spirit damage.",
+   "source": "src/data/items.json",
+   "id": "c17",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Toxic Bullets: Build a bleeding and healing-reduction effect through shots.",
+   "source": "src/data/items.json",
+   "id": "c18",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Decay: Apply damage over time and reduce healing.",
+   "source": "src/data/items.json",
+   "id": "c19",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Bullet Resilience: Reduce incoming bullet damage.",
+   "source": "src/data/items.json",
+   "id": "c20",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Metal Skin: Temporarily protect against gun damage.",
+   "source": "src/data/items.json",
+   "id": "c21",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Spirit Resilience: Reduce incoming Spirit damage.",
+   "source": "src/data/items.json",
+   "id": "c22",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Spellbreaker: Mitigate large Spirit damage events.",
+   "source": "src/data/items.json",
+   "id": "c23",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Dispel Magic: Remove eligible negative effects.",
+   "source": "src/data/items.json",
+   "id": "c24",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Unstoppable: Temporary protection from many disabling effects.",
+   "source": "src/data/items.json",
+   "id": "c25",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Warp Stone: Short teleport and defensive repositioning.",
+   "source": "src/data/items.json",
+   "id": "c26",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Extra Stamina: Increase stamina capacity.",
+   "source": "src/data/items.json",
+   "id": "c27",
+   "blob": "e5801ea5e0dfd9f823e473765754a9f7d19bec20"
+  },
+  {
+   "text": "Against or as Abrams: Parries and kiting: take mobility or resistance; avoid predictable heavy melee.",
+   "source": "src/data/heroes.json",
+   "id": "c28",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Deadman Danny: Against ranged focus, take Bullet Resilience or Warp Stone.",
+   "source": "src/data/heroes.json",
+   "id": "c29",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Infernus: If healing is the problem, consider Healbane or Toxic Bullets.",
+   "source": "src/data/heroes.json",
+   "id": "c30",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Mirage: If opponents deny line of sight, choose mobility or utility rather than more damage.",
+   "source": "src/data/heroes.json",
+   "id": "c31",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Rem: If the ally you're supporting is focused, prioritize protection and a safe escape.",
+   "source": "src/data/heroes.json",
+   "id": "c32",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Venator: If forced out by control, add stamina, Dispel Magic or a resistance item.",
+   "source": "src/data/heroes.json",
+   "id": "c33",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  },
+  {
+   "text": "Against or as Wraith: If burst or disables stop your loop, take Reactive Barrier, Dispel Magic or resistance.",
+   "source": "src/data/heroes.json",
+   "id": "c34",
+   "blob": "59350f1fa400a6db2f7999ee7b716fa05f372b1e"
+  }
+ ]
+}
