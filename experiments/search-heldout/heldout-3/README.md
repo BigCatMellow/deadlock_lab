@@ -22,6 +22,8 @@ Set: [queries.json](queries.json) (sha256 `be60955f…c557`), 50 queries: 30 int
 
 ## Reading
 
+- **Wrong answers to real needs:** the pre-registered false-positive count covered only nonsense queries. On real intent queries, C7 showed only wrong items (no target and nothing acceptable) for 4 of 30. Examples: "enemy keeps meleeing me" → Crushing Fists, Lifestrike, Melee Charge; "spirit burst one shots me" → Cold Front, Arctic Blast. So 10 helpful against 4 confidently wrong. The verdict stands as pre-registered, but the gain comes with real misdirection.
+
 - The gain is modest: two thirds of the intent queries still fail. Examples are "keep getting cc locked", "my abilities are always on cooldwn", "hp regen to stay in lane" and "get around the map quicker". Slang, abbreviations and typos inside needs are the main misses.
 - C7 did not find more intents than C6 on this set (10 vs 11). Its fixes protect exact names, which C6 broke on set 2, and polarity. "heal my teamates" now returns healing items instead of anti-heal, though at position 3.
 - 10/30 is an upper bound: the author read the effect text that C7 scores.

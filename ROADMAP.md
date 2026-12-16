@@ -41,12 +41,12 @@ Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b360
 
 Provisional direction: retain the incumbent; no framework earned adoption. Candidate directions: ranking by purpose (C7 accepted on a fresh set; modest gain, upper bound, not transferred) and honest editorial labelling (raw guidance is about 95% editorial). Empirical outcome data is pre-registered and waits on network permission. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
 
-Owner decisions (delegated 2026-12-16 to the operator's lean): (a) match-data trial approved, blocked by the network allowlist; (b) search fix transferred as a draft PR, awaiting merge; (c) lighter offline copy declined for now.
+Owner decisions (delegated 2026-12-16 to the operator's lean): (a) match-data trial approved by the owner's in-chat delegation, blocked by the network allowlist; (b) search fix transferred as a draft PR, awaiting merge; (c) lighter offline copy declined for now.
 
-Round 3 results (2026-12-16, all pre-registered):
-- The search fix was transferred as draft [deadlock#142](https://github.com/BigCatMellow/deadlock/pull/142); the real build matches the lab's prediction.
-- C7 purpose ranking was accepted on fresh set 3 (intent 0→10/30, +1 false positive, exact names kept). It is not transferred yet.
-- Independent split-and-label of raw guidance agreed fully, but 50 of 53 claims are editorial, so the test has low power.
+Round 3 results (2026-12-16; experiments pre-registered, owner decisions delegated in chat):
+- The search fix was transferred as draft [deadlock#142](https://github.com/BigCatMellow/deadlock/pull/142). Review found exact glossary terms overridden (13/153); fixed to 0/153, and the real build matches the lab's prediction.
+- C7 purpose ranking passed its pre-registered criteria on fresh set 3 (intent 0→10/30, +1 nonsense false positive, exact names kept), but gave wrong-only answers to 4 of 30 real needs. Not transferred.
+- Two AI raters gave raw guidance the same set of labels per string (their splits differed: 53 vs 51 claims), but 50 of 53 claims are editorial, so the test has low power.
 - The lighter offline copy was declined.
 - The match-data trial is pre-registered and blocked by the network allowlist.
 
