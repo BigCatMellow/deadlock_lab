@@ -17,4 +17,4 @@ Interpretation:
 - **Supported, consequence unknown:** the offline file holds about 13× more JS heap than the web build, because it embeds art. Whether that matters next to a running game was not measured (no game process, no gaming PC, no phone).
 - Next discriminating test (in a scratch copy, not the incumbent): an art-free offline variant to separate data and logic cost from art cost, measured on the owner's real hardware.
 
-Not measured: total process memory, phones, slow disks, cold OS cache, hosted CDN behavior.
+Heap counts the art embedded in the offline file as strings, but not the web build's decoded images, so the 13× ratio overstates the true memory difference. Not measured: total process memory, phones, slow disks, cold OS cache, hosted CDN behavior.

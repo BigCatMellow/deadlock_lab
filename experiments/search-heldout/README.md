@@ -26,23 +26,33 @@ Reproduce: `python ui_eval.py ../deadlock queries.json ui_incumbent.json`, then 
 | C2 best match + typo | 39 | 36 | 1.26 | 2 | 10/10 | 11/12 | 1/7 |
 | C3 MiniSearch | 39 | 35 | 1.23 | 6 | 10/10 | 10/12 | 1/7 |
 | C4 Fuse.js | 42 | 38 | 1.29 | 10 | 10/10 | 12/12 | 2/7 |
+| C5 post-hoc: C2 + any-term fallback | 39 | 36 | 1.26 | 5 | 10/10 | 11/12 | 1/7 |
+
+C5 was added after independent review as a control for intent queries. It drops scikit-learn stop words ([stopwords.json](stopwords.json)) and matches any remaining term. It was specified after the results were seen, so it is exploratory.
 
 Observations:
 
 - **The incumbent's main ranking cost is group order, not misspelling.** Heroes are listed before items and abilities, so an exact item name such as "Healbane" or "Extra Stamina" can sit after up to five hero rows that mention it in builds. Only 3 of 10 exact names were the first row.
 - C1 fixes that with no dependency and no new false positives. C2 also recovers 11 of 12 misspellings. Its one new false positive is "flash" → "Lash", which shows as a suggestion. The fixed one-edit rule misses the double error "ethreal shfit".
-- The libraries add recall but also false positives at documented settings. Fuse returned something for every negative. Thresholds could be tuned, but that would need a new held-out set.
-- **Intent is unsolved by every design (≤2/7).** "keep getting stunned" or "stop their healing" fail because the record text does not describe purposes. This is a knowledge-representation gap, not a ranking gap.
+- The libraries add recall but also false positives. Their fallback runs on every empty result, and MiniSearch's `fuzzy 0.2` was a chosen value, not a default. The false positives therefore belong to this wrapper and these settings, not to the libraries in general. Fuse returned something for every negative. Tuning would need a new held-out set.
+- **Intent is unsolved by every design (≤2/7).** Item tags do describe some purposes ("anti heal", "mobility escape"). Matching every query word fails on words like "their" and "getting". Matching any word (C5) adds no intent hits and 3 more false positives, because hero text mentions many items and effects. What is missing is ranking by purpose, not just more matching. The diagnosis is still a hypothesis.
 - The incumbent's single-character query "x" lists dozens of records (pre-existing).
 
 ## Attention cost ([klm.py](klm.py), [klm.json](klm.json))
 
-A Keystroke-Level Model estimate (M 1.35 s, K 0.28 s; excludes alt-tab, reading and errors) gives a fastest found lookup of 3.0 s and a median of 4.4–5.0 s for every design. No query is under 2 s. Better ranking saves about one keystroke (~0.3 s). The driver-distraction guidance used as an analogy limits single glances to 2 s and a whole task to 12 s. Typed search therefore belongs to learning and between-fight use, not to glances during a fight, whichever ranking is used.
+This is a model-based argument, not a measurement. The Keystroke-Level Model uses M 1.35 s and K 0.28 s and excludes alt-tab and errors. With those values, even Ctrl+K, one character and Enter take 2.47 s, so **no typed lookup can fit a 2 s glance by construction**. Found lookups model at 3.0 s minimum and a 4.4–5.0 s median. Adding the time to read only the target name (238 wpm, [Brysbaert 2019](https://reader.ku.edu/sites/reader/files/2024-01/How%20many%20words%20do%20we%20read%20per%20minute%20(1).pdf)) gives a 4.8–5.5 s median. Every lookup is within the 12 s whole-task limit of the driving guidance used as an analogy. Better ranking saves about one keystroke (~0.3 s).
+
+So the difference between typed lookup and a zero-input card lies in input and alt-tab, not in passing a 2 s test. A zero-input card also needs reading time ([experiment 06](../knowledge-audit/README.md)). Whether either is acceptable mid-fight is a human-timing question this lab has not measured.
 
 ## Decision
 
 - **Trial transfer candidate (owner authority needed):** C2, a best-match row plus the strict typo fallback. It is dependency-free and about 20 lines. Evidence: top1 9→36/50 on held-out queries, with one extra labelled suggestion as a false positive. Before transfer: a second held-out set, a real-UI implementation behind the existing tests, and a check of the guide/glossary groups.
 - **Reject for now:** Fuse.js and MiniSearch at default settings (false positives); re-test only if the corpus or intent needs grow.
-- **Redirect:** intent queries need purpose data (see the [capability discovery](../../research/capability-discovery-2026-12-16.md)).
+- **Redirect:** intent queries likely need ranking by purpose (hypothesis; see the [capability discovery](../../research/capability-discovery-2026-12-16.md)).
 
-Limits: one author, 60 queries, small categories; no human timings; KLM is a model estimate for expert users, not a measurement.
+Limits:
+- One author and 60 queries, with small categories. The author saw the indexed tag text, which may inflate found rates.
+- The query author, operator and raters are all models from one vendor.
+- Queries, designs and results were committed together, so pre-specification cannot be verified from history alone.
+- Guide and glossary rows are never targets. For example, "too much spirit damage" shows a relevant "Combat and counterbuying" chapter but is scored as a miss. Excluding guide and glossary rows from negative false positives changes no current count.
+- No human timings.

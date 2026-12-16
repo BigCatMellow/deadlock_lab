@@ -22,7 +22,7 @@ Question: with behavior, fixture and CSS constant, what does Svelte 5 + Vite cos
 
 Svelte: build median 0.733 s (3 runs); dist sha256 identical over 5 builds, 2 from fresh `npm ci`; 40 packages (`npm ls` 41 lines with root); node_modules 81,097,911 bytes; `npm ci` 2.1 s cold cache, 1.33 s warm median.
 
-*Baseline went first and includes two test corrections. All edit times are single-operator AI wall clock, not human effort.
+*Not comparable: baseline went first and includes two test corrections, while native and svelte used edit scripts prepared in advance. All edit times are single-operator AI wall clock, not human effort.
 
 ## Failure cases (executed)
 
@@ -35,4 +35,4 @@ No human or UX timing was collected. Pixels match across variants, so interface 
 
 ## Operator reconciliation (2026-12-16)
 
-A bounded worker ran this experiment in an isolated directory. The operator then re-ran `python smoke_all.py --edit` (all pass, pixels identical) and rebuilt with `npx vite build`; the dist sha256 `31f996a5…a821` matched the committed file. `node_modules` is not committed: run `npm ci` in `svelte/`. Logs keep the original absolute paths from that run.
+A bounded worker ran this experiment in an isolated directory. The operator then re-ran `python smoke_all.py --edit` (all pass, pixels identical) and rebuilt with `npx vite build`; the dist sha256 `31f996a5…a821` matched the committed file. `node_modules` is not committed: run `npm ci` in `svelte/`. Logs keep the original absolute paths from that run. `measure.json` reports the browser as "Chrome for Testing". The same build (158.0.8127.107) ran at /usr/bin/google-chrome.

@@ -17,6 +17,8 @@ Finding: provenance is recorded per record (a URL), not per claim. Verified mech
 
 ## In-match glance ([glance_probe.py](glance_probe.py) → [glance.json](glance.json))
 
-The incumbent's "what should I buy against this team" answer took 8 clicks to set a six-hero enemy team (once, before or early in the match). After that the answer is a 17-word card at y = 608 px in an 860 px window, so it is visible without scrolling. This is the right shape for in-match use: the input happens before the match and the answer is one glance with no input. A typed lookup never reaches that shape (see [experiment 03](../search-heldout/README.md#attention-cost-klmpy-klmjson)).
+The incumbent's "what should I buy against this team" answer took 8 clicks to set a six-hero enemy team (once, before or early in the match). After that the answer is a card at y = 608 px in an 860 px window, so it is visible without scrolling. Its 17 tokens include hero initials and a "Bought" button, and about 11 are words to read.
+
+At 238 wpm, reading all 11 words takes about 2.8 s. Reading the item name alone takes about 0.5 s. So the card avoids input at the moment of use, but it passes a 2 s glance only if the player reads the item name and skips the rest. That is a design hypothesis for a test with people (make the answer readable in one fixation), not an established fact. Typed lookup adds input on top of reading ([experiment 03](../search-heldout/README.md#attention-cost-klmpy-klmjson)).
 
 Limits: one viewport, one team, word counts only; no reading-time or eye-tracking data.

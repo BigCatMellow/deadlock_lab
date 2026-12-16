@@ -37,10 +37,15 @@ const fuse = new Fuse(records, { keys: [{ name: "name", weight: 2 }, { name: "te
 const top = (list, n) => list.slice(0, n).map(r => ({ group: r.group, id: r.id, name: r.name }));
 const strip = rows => rows.map(v => ({ group: v.group, id: v.id, name: v.name }));
 function bestMatch(q) { const n = norm(q); if (!n) return []; const ex = records.filter(r => norm(r.name) === n); if (ex.length) return top(ex, 1); if (n.length < 2) return []; const pre = records.filter(r => norm(r.name).startsWith(n)); return top(pre, 1) }
+// Post-hoc control suggested by independent review (not pre-specified): drop standard stop words,
+// then any-term match on record text, ranked by matched-term count. Only when C2 shows nothing.
+const STOP = new Set(JSON.parse(fs.readFileSync(path.join(here, "stopwords.json"))).words);
+function anyTerm(q) { const ts = norm(q).split(" ").filter(t => t && !STOP.has(t)); if (!ts.length) return []; return records.map(r => ({ r, n: ts.filter(t => norm(r.text).includes(t)).length })).filter(x => x.n > 0).sort((a, b) => b.n - a.n || a.r.key - b.r.key).map(x => x.r) }
 const designs = {
   incumbent: (q, inc) => inc,
   C1_best_match: (q, inc) => [...bestMatch(q), ...inc],
   C2_best_match_plus_typo: (q, inc) => { const b = bestMatch(q); if (inc.length || b.length) return [...b, ...inc]; const n = norm(q); return n.length < 5 ? [] : top(records.filter(r => oneEdit(n, norm(r.name))), 5) },
+  C5_posthoc_C2_plus_anyterm: (q, inc) => { const c2 = designs.C2_best_match_plus_typo(q, inc); return c2.length ? c2 : top(anyTerm(q), 5) },
   C3_minisearch_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = ms.search(q, msOpts).map(h => records[h.id]); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
   C4_fuse_top_plus_fallback: (q, inc) => { if (!norm(q)) return []; const res = fuse.search(q).map(h => h.item); return inc.length ? [...top(res, 1), ...inc] : top(res, 5) },
 };

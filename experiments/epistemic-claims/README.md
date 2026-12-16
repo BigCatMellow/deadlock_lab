@@ -14,6 +14,14 @@ Result ([agreement.json](agreement.json)):
 
 Every disagreement is one of the 11 compound claims. Each of those joins an editorial pairing (this item answers this threat) to a mechanic (what the item does). Rater A labelled them editorial and rater B labelled them mechanic, and both raters flagged the ambiguity themselves.
 
-Decision: a labelled-string layer is **rejected**, because it cannot be classified reliably. An **atomic typed-edge layer is supported**: item → effect (mechanic, patch-sensitive) and threat → answered-by → item (editorial). Labels then attach to edges. Nothing in this sample was empirical or a patch value, so all of the incumbent's buying advice in the sample is editorial.
+Decision: **hypothesis, not supported finding.** Compound strings got inconsistent labels. Classifying atomic typed edges (item → effect as mechanic, threat → answered-by → item as editorial) might fix that, but no edge was rated.
+
+Independent review raised four confounds:
+- The atomic and compound subsets match the source blocks exactly.
+- Rater A gave one reason per block, which suggests labelling by block.
+- `extract.py` built the compound strings itself by joining fields the incumbent already stores as threat→item edges.
+- Hero advice (c28–c34) mixes in mechanics but was counted as atomic.
+
+Only 2 of the 6 classes were used. Next test: shuffle the order, fix the subsets in advance, rate edges directly, include patch-value and hypothesis items, and use human raters.
 
 Limits: 34 claims; AI raters only; this measures whether a *kind* of claim can be classified, not whether it is true. The next test should use human raters and a larger sample that includes the learning content.
