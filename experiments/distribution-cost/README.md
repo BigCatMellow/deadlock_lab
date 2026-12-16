@@ -15,6 +15,22 @@ Interpretation:
 
 - **Not supported:** the idea that the 86 MB file is slow to open on desktop. It is ready in under 1 s here.
 - **Supported, consequence unknown:** the offline file holds about 13× more JS heap than the web build, because it embeds art. Whether that matters next to a running game was not measured (no game process, no gaming PC, no phone).
-- Next discriminating test (in a scratch copy, not the incumbent): an art-free offline variant to separate data and logic cost from art cost, measured on the owner's real hardware.
+- The cost decomposition is below. It still needs measuring on the owner's real hardware.
 
 Heap counts the art embedded in the offline file as strings, but not the web build's decoded images, so the 13× ratio may overstate the true memory difference. Not measured: total process memory, phones, slow disks, cold OS cache, hosted CDN behavior.
+
+## Decomposition ([variants_probe.py](variants_probe.py) → [variants.json](variants.json))
+
+Variants were built in a temp directory from the shipped file. The incumbent is untouched and the variants are not committed. `no_art` empties the embedded art JSON, as `src/index.html` does. `no_art_no_audio` also empties every inline audio data URI, so it is a measurement probe, not a shippable build: sounds would be silent. Each variant ran 3 times with 0 page errors.
+
+| Variant | Bytes | Median ready | Median JS heap |
+|---|---:|---:|---:|
+| Full (shipped) | 86,283,321 | 0.87 s | 95.5 MB |
+| No art | 46,487,231 | 0.27 s | 51.6 MB |
+| No art, no audio | 2,903,939 | 0.26 s | 8.5 MB |
+
+Character shares of the shipped file: art block 39.8 M, inline audio 43.6 M, everything else about 2.9 M.
+
+Finding: **audio is the largest single share of the offline file**, more than the art. Text, data and logic fit in about 3 MB. Removing the art alone cuts ready time by about 0.6 s and heap by 44 MB.
+
+Possible transfer (owner decision, not done here): offer a lighter offline copy without voice and sound data, or with art as an option. The cost is losing sounds and art offline. The benefit next to a running game is still unmeasured.

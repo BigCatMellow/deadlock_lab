@@ -41,6 +41,8 @@ Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b360
 
 Provisional direction: retain the incumbent; no framework earned adoption. The most promising, unproven direction is the knowledge beneath it (epistemic typing, ranking by purpose), each with a named next test. Offer the measured search fix (best-match row plus strict typo fallback) as an optional small transfer.
 
-Owner decisions pending (not blockers for lab work): (a) authorize or decline a read-only trial of public aggregate match data (external integration, licence not stated); (b) whether to transfer the search fix to the incumbent.
+Owner decisions pending (not blockers for lab work): (a) authorize or decline a read-only trial of public aggregate match data (external integration, licence not stated); (b) whether to transfer the search fix to the incumbent; (c) whether to offer a lighter offline copy without audio or art.
 
-Next eligible lab work: a human-rater claim classification; a fresh, independently written intent query set for the purpose index; an art-free offline variant measured on real hardware. GitHub PRs own candidate revision and review state. Parent remains open until independent challenge.
+Round 2 results (2026-12-16): atomic claim labelling is reliable (kappa 0.97, pre-registered). Pre-registered purpose ranking was rejected on a fresh set (intent 1→13/30, but exact top1 10→9). Offline-file cost is mostly audio (43.6 M chars) and art (39.8 M); logic and data are about 3 MB.
+
+Next eligible lab work: a pre-registered purpose-ranking fix tested on a third fresh set; an independent split of raw guidance into atomic claims. Human timing and human raters remain outside what this lab can run alone. GitHub PRs own candidate revision and review state. Parent remains open until independent challenge.

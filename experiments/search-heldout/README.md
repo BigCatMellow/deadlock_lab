@@ -28,7 +28,7 @@ Reproduce: `python ui_eval.py ../deadlock queries.json ui_incumbent.json`, then 
 | C4 Fuse.js | 42 | 38 | 1.29 | 10 | 10/10 | 12/12 | 2/7 |
 | C5 post-hoc: C2 + any-term fallback | 39 | 36 | 1.26 | 5 | 10/10 | 11/12 | 1/7 |
 
-C5 was added after independent review as a control for intent queries. It drops scikit-learn stop words ([stopwords.json](stopwords.json)) and matches any remaining term. It was specified after the results were seen, so it is exploratory. It is also a weak test: it runs only when C2 shows nothing, matches all record text rather than tags only, and lists heroes first on ties.
+`scores.json` also contains C6 (purpose ranking). It was run on this set only as a code smoke test before pre-registration, so it is not evidence here; see the [second held-out set](heldout-2/README.md). C5 was added after independent review as a control for intent queries. It drops scikit-learn stop words ([stopwords.json](stopwords.json)) and matches any remaining term. It was specified after the results were seen, so it is exploratory. It is also a weak test: it runs only when C2 shows nothing, matches all record text rather than tags only, and lists heroes first on ties.
 
 Observations:
 

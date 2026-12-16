@@ -1,0 +1,43 @@
+id,class,confidence,reason
+r01,patch-value,3,states specific game number +8% weapon damage
+r02,editorial,3,advice on when to buy an item
+r03,mechanic,3,describes what the item does (mitigates spirit damage)
+r04,mechanic,3,describes what the item does (stamina capacity)
+r05,patch-value,3,states specific game number +20% melee resistance
+r06,editorial,2,strategic advice on when to stand between opponent and wave
+r07,mechanic,3,describes ability effect (gun damage protection)
+r08,editorial,3,advice on when to buy an item
+r09,editorial,3,advice on when to buy an item
+r10,editorial,3,advice on when to buy an item
+r11,empirical,3,reports count of rows and kills from study data
+r12,mechanic,3,describes what the ability builds (bleed and healing reduction)
+r13,editorial,3,advice on when to buy an item
+r14,hypothesis,2,general causal claim about reinforcement routes with no evidence attached
+r15,editorial,3,advice on when to buy an item
+r16,mechanic,3,describes what the ability applies (healing reduction)
+r17,hypothesis,2,general claim about assists versus isolated picks with no data attached
+r18,mechanic,3,describes ability effect (protection from disables)
+r19,patch-value,3,states specific game number +8% weapon damage
+r20,patch-value,3,states specific game number +210 health
+r21,mechanic,3,describes what the item does (teleport and repositioning)
+r22,editorial,3,advice on when to buy an item
+r23,empirical,3,reports measured result across three series
+r24,patch-value,3,states specific game number +20% weapon damage within 15 m
+r25,hypothesis,2,general strategic claim about clearing waves with no evidence
+r26,mechanic,3,describes what the ability does (removes negative effects)
+r27,patch-value,3,states specific game number +30% max ammo
+r28,editorial,3,advice on when to buy an item
+r29,patch-value,3,states specific game number +10 spirit power
+r30,hypothesis,2,general strategic claim about souls and kills stated as testable without evidence
+r31,mechanic,3,describes ability effect (reduces bullet damage)
+r32,editorial,2,authors' category label (Divers threat tag)
+r33,editorial,3,advice on when to buy an item
+r34,mechanic,3,describes ability effect (reduces spirit damage)
+r35,editorial,3,advice on when to buy an item
+r36,editorial,2,authors' category label (Healing threat tag)
+r37,editorial,2,authors' app-made threshold label (45% spirit build mix) not a game number
+r38,empirical,3,reports recorded kills and assists from match data
+r39,empirical,3,reports measured credit count from match data
+r40,mechanic,3,describes what the ability does (damage over time and healing reduction)
+r41,patch-value,3,states specific game number +45% bullet velocity
+r42,editorial,3,advice on when to buy an item

@@ -25,3 +25,7 @@ Independent review raised four confounds:
 Only 2 of the 6 classes were used. Next test: shuffle the order, fix the subsets in advance, rate edges directly, include patch-value and hypothesis items, and use human raters.
 
 Limits: 34 claims; AI raters only; this measures whether a *kind* of claim can be classified, not whether it is true. The next test should use human raters and a larger sample that includes the learning content.
+
+## Round 2
+
+The pre-registered rerun on 42 shuffled atomic claims gave kappa 0.97, with both raters at or above 97.6% agreement with the operator key ([round2](round2/README.md)). Labelling atomic claims is reliable. Splitting guidance into atomic claims is the untested step.

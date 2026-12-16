@@ -1,0 +1,47 @@
+{
+ "n": 42,
+ "missing": [],
+ "observed_agreement": 0.976,
+ "kappa": 0.968,
+ "rater_a": {
+  "patch-value": 8,
+  "editorial": 14,
+  "mechanic": 11,
+  "hypothesis": 5,
+  "empirical": 4
+ },
+ "rater_b": {
+  "patch-value": 8,
+  "editorial": 15,
+  "mechanic": 11,
+  "empirical": 4,
+  "hypothesis": 4
+ },
+ "disagreements": [
+  [
+   "r06",
+   "hypothesis",
+   "editorial"
+  ]
+ ],
+ "vs_key": {
+  "a": {
+   "key_agreement": 1.0,
+   "misses": []
+  },
+  "b": {
+   "key_agreement": 0.976,
+   "misses": [
+    [
+     "r06",
+     "hypothesis",
+     "editorial"
+    ]
+   ]
+  }
+ },
+ "acceptance": {
+  "kappa_ge_0.60": true,
+  "each_rater_ge_0.80_vs_key": true
+ }
+}

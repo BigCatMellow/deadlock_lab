@@ -31,6 +31,14 @@
   "median_with_name_read_s": 4.96,
   "under_12s_with_name_read": 39
  },
+ "C6_prereg_C2_plus_purpose": {
+  "n": 42,
+  "median_s": 4.85,
+  "min_s": 3.03,
+  "under_2s": 0,
+  "median_with_name_read_s": 5.1,
+  "under_12s_with_name_read": 42
+ },
  "C3_minisearch_top_plus_fallback": {
   "n": 39,
   "median_s": 4.71,

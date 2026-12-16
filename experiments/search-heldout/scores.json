@@ -318,6 +318,84 @@
     }
    }
   },
+  "C6_prereg_C2_plus_purpose": {
+   "total": {
+    "n": 0,
+    "found": 42,
+    "pos1": 37,
+    "keysSum": 54,
+    "scored": 50,
+    "negN": 10,
+    "negFalse": 2,
+    "meanArrowPressesWhenFound": 1.29
+   },
+   "byCategory": {
+    "exact": {
+     "n": 10,
+     "found": 10,
+     "pos1": 8,
+     "keysSum": 16,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "misspelling": {
+     "n": 12,
+     "found": 11,
+     "pos1": 11,
+     "keysSum": 11,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "partial": {
+     "n": 8,
+     "found": 8,
+     "pos1": 8,
+     "keysSum": 8,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "synonym": {
+     "n": 8,
+     "found": 5,
+     "pos1": 3,
+     "keysSum": 9,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "intent": {
+     "n": 7,
+     "found": 3,
+     "pos1": 3,
+     "keysSum": 3,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "intent-unsupported": {
+     "n": 1,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "ambiguous": {
+     "n": 5,
+     "found": 5,
+     "pos1": 4,
+     "keysSum": 7,
+     "falseRows": 0,
+     "acceptableOnly": 0
+    },
+    "negative": {
+     "n": 9,
+     "found": 0,
+     "pos1": 0,
+     "keysSum": 0,
+     "falseRows": 2,
+     "acceptableOnly": 0
+    }
+   }
+  },
   "C3_minisearch_top_plus_fallback": {
    "total": {
     "n": 0,
@@ -3024,6 +3102,673 @@
   },
   {
    "design": "C5_posthoc_C2_plus_anyterm",
+   "q": "x",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Abrams",
+    "h:Apollo",
+    "h:Baba",
+    "h:Bebop",
+    "h:Billy",
+    "i:Celestial Blessing",
+    "i:Disarming Hex",
+    "i:Duration Extender"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Abrams",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Abrams",
+    "h:Abrams",
+    "g:Rotations and movement",
+    "g:Combat",
+    "g:Playing from behind",
+    "g:Feeding and resource distribution",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Lady Geist",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist",
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Mo & Krill",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "h:Mo & Krill",
+    "h:Mo & Krill"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Warp Stone",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Warp Stone",
+    "h:Baba",
+    "h:Deadman Danny",
+    "h:Grey Talon",
+    "h:Holliday",
+    "h:Paradox",
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Toxic Bullets",
+   "category": "exact",
+   "pos": 4,
+   "shown": [
+    "i:Bullet Resilience",
+    "i:Bullet Resist Shredder",
+    "i:Armor Piercer",
+    "i:Toxic Bullets",
+    "h:Infernus",
+    "i:Toxic Bullets",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Unstoppable",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "i:Unstoppable",
+    "h:Abrams",
+    "h:Billy",
+    "h:Haze",
+    "h:Mo & Krill",
+    "h:Shiv",
+    "i:Unstoppable"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Paradoxical Swap",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Paradoxical Swap",
+    "h:Paradox",
+    "a:Paradoxical Swap"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Rejuvenating Aurora",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Rejuvenating Aurora",
+    "h:Dynamo",
+    "a:Rejuvenating Aurora"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Spirit Snare",
+   "category": "exact",
+   "pos": 4,
+   "shown": [
+    "i:Spellbreaker",
+    "i:Spirit Resilience",
+    "i:Arctic Blast",
+    "a:Spirit Snare",
+    "h:Grey Talon",
+    "a:Spirit Snare"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "Crimson Slash",
+   "category": "exact",
+   "pos": 1,
+   "shown": [
+    "a:Crimson Slash",
+    "h:Yamato",
+    "a:Crimson Slash"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "spiritsnare",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "a:Spirit Snare"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "abrms",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:Abrams"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "vindikta",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:Vindicta"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "mcginis",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:McGinnis"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "infernos",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:Infernus"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "healbaine",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "i:Healbane"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "warpstone",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "i:Warp Stone"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "tesla bulets",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "i:Tesla Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "lady giest",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:Lady Geist"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "gray talon",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "h:Grey Talon"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "ethreal shfit",
+   "category": "misspelling",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "kudzu conection",
+   "category": "misspelling",
+   "pos": 1,
+   "shown": [
+    "a:Kudzu Connection"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "wra",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "h:Wraith",
+    "h:Wraith",
+    "g:Understanding the game",
+    "g:Map and objectives",
+    "g:Souls and the economy",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Spirit"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "kel",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "h:Kelvin",
+    "h:Kelvin",
+    "g:Map and objectives",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Heroes and team roles",
+    "g:Match phases and objectives"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "dyn",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "h:Dynamo",
+    "h:Dynamo",
+    "g:Understanding the game",
+    "g:Laning and wave management",
+    "g:Rotations and movement",
+    "g:Heroes and team roles",
+    "g:Match phases and objectives"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "echo",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "i:Echo Shard",
+    "h:Bebop",
+    "i:Echo Shard",
+    "g:Souls and the economy"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "tita",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "i:Titanic Magazine",
+    "i:Titanic Magazine"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "healb",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "i:Healbane",
+    "h:Infernus",
+    "i:Healbane",
+    "g:Items and abilities",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "ya",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "h:Yamato",
+    "h:McGinnis",
+    "h:Rat King",
+    "h:Yamato",
+    "a:Royal Pestments",
+    "g:Match phases and objectives",
+    "g:M1, carries and farm priority",
+    "g:Feeding and resource distribution"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "sil",
+   "category": "partial",
+   "pos": 1,
+   "shown": [
+    "h:Silver",
+    "h:Abrams",
+    "h:Baba",
+    "h:Calico",
+    "h:Deadman Danny",
+    "h:Grey Talon",
+    "i:Bullet Resilience",
+    "i:Cursed Relic"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "anti heal",
+   "category": "synonym",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets",
+    "h:Haze",
+    "h:Kelvin",
+    "h:Lady Geist",
+    "i:Spirit Burn",
+    "g:Combat"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "cdr",
+   "category": "synonym",
+   "pos": 0,
+   "shown": [
+    "g:Team-fight responsibilities"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "ammo",
+   "category": "synonym",
+   "pos": 1,
+   "shown": [
+    "i:Extended Magazine",
+    "i:Infinite Rounds",
+    "i:Titanic Magazine",
+    "g:Rotations and movement"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "cleanse",
+   "category": "synonym",
+   "pos": 1,
+   "shown": [
+    "i:Dispel Magic",
+    "i:Nullification Burst",
+    "g:Combat",
+    "g:Combat and counterbuying",
+    "g:Cleanse"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "spirit shred",
+   "category": "synonym",
+   "pos": 4,
+   "shown": [
+    "i:Spellbreaker",
+    "i:Spirit Resilience",
+    "i:Bullet Resist Shredder",
+    "i:Spirit Shredder",
+    "h:Infernus",
+    "h:Seven",
+    "i:Escalating Exposure",
+    "i:Mystic Vulnerability"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "hs booster",
+   "category": "synonym",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "bullet armor",
+   "category": "synonym",
+   "pos": 2,
+   "shown": [
+    "i:Armor Piercer",
+    "i:Bullet Resilience",
+    "i:Bullet Resist Shredder",
+    "h:Venator",
+    "h:Vindicta",
+    "i:Plated Armor"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "invis",
+   "category": "synonym",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "stop their healing",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "escape",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Magic Carpet",
+    "i:Majestic Leap",
+    "i:Rescue Beam",
+    "h:Apollo",
+    "h:Pocket",
+    "h:Rem",
+    "h:Solomon",
+    "h:Warden"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "counter invisible",
+   "category": "intent-unsupported",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "keep getting stunned",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "too much spirit damage",
+   "category": "intent",
+   "pos": 1,
+   "shown": [
+    "i:Spellbreaker",
+    "i:Spirit Resilience",
+    "i:Cold Front",
+    "g:Items and abilities",
+    "g:Combat and counterbuying"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "heal teammates",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "i:Decay",
+    "i:Healbane",
+    "i:Toxic Bullets",
+    "h:Ivy",
+    "g:M1, carries and farm priority",
+    "g:Rotations and objective trading",
+    "g:Team-fight responsibilities",
+    "g:Support"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "shoot faster",
+   "category": "intent",
+   "pos": 0,
+   "shown": [
+    "g:Weapon"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "stop them shooting",
+   "category": "intent",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "arctic",
+   "category": "ambiguous",
+   "pos": 1,
+   "shown": [
+    "i:Arctic Blast",
+    "h:Kelvin",
+    "i:Arctic Blast",
+    "a:Arctic Beam",
+    "g:Heroes and team roles"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "kinetic",
+   "category": "ambiguous",
+   "pos": 1,
+   "shown": [
+    "i:Kinetic Dash",
+    "h:Dynamo",
+    "h:Paradox",
+    "i:Kinetic Dash",
+    "a:Kinetic Pulse",
+    "a:Kinetic Carbine"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "bola",
+   "category": "ambiguous",
+   "pos": 3,
+   "shown": [
+    "h:Silver",
+    "h:Vyper",
+    "a:Entangling Bola",
+    "a:Petrifying Bola"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "barrage",
+   "category": "ambiguous",
+   "pos": 1,
+   "shown": [
+    "a:Barrage",
+    "h:McGinnis",
+    "h:Pocket",
+    "a:Heavy Barrage",
+    "a:Barrage"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "shadow",
+   "category": "ambiguous",
+   "pos": 1,
+   "shown": [
+    "i:Shadow Strike",
+    "h:Calico",
+    "h:Yamato",
+    "i:Shadow Strike",
+    "i:Shadow Weave",
+    "a:Return to Shadows",
+    "a:Shadow Transformation"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "flash",
+   "category": "negative",
+   "pos": 0,
+   "shown": [
+    "h:Lash"
+   ]
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "blink",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "black king bar",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "mana potion",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "reaper",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "pudge",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "qwzxv",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
+   "q": "asdf",
+   "category": "negative",
+   "pos": 0,
+   "shown": []
+  },
+  {
+   "design": "C6_prereg_C2_plus_purpose",
    "q": "x",
    "category": "negative",
    "pos": 0,
