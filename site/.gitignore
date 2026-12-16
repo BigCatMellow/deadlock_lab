@@ -1,0 +1,6 @@
+node_modules/
+dist/
+public/knowledge.sqlite
+__pycache__/
+test-results/
+playwright-report/

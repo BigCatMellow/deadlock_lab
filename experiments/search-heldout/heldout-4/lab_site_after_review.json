@@ -1,0 +1,14 @@
+{
+ "/home/claude/deadlock_lab/experiments/search-heldout/heldout-4/queries.json": {
+  "found": 14,
+  "top1": 13,
+  "scored": 40,
+  "negFP": 0,
+  "neg": 10,
+  "intent_found": 4,
+  "intent_n": 30,
+  "intent_wrong_only": 1,
+  "exact_top1": 10,
+  "exact_n": 10
+ }
+}

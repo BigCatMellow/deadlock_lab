@@ -26,6 +26,10 @@ DONE for the initial discovery arc requires:
 
 First-wave effort cap: one small fixture, two interaction modes, at most one additional framework implementation initially, no paid resources, no external services, no copied artwork. Time-box external reading to the sources necessary for the next decision. Later phases are conditional; expand detail only after evidence.
 
+## Direction change (owner, 2026-12-16)
+
+The lab now stands on its own and builds its own version of the site with new and unfamiliar tools. Research continues alongside. It does not change `deadlock` or `deadlock_testing` (the testing fork the owner expects to replace `deadlock`). The site lives in [site/](site/README.md), on branch `site-v0`. Its first tools are SQLite in the browser (WebAssembly + FTS5), Svelte 5 + Vite, and an installable offline app. Its search is judged against the testing fork on fresh held-out sets.
+
 ## Current continuation
 
 Updated 2026-12-16 at incumbent `ae48aa4` (app and data unchanged at main `8b36027`).

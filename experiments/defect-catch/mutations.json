@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m01",
+    "category": "logic",
+    "file": "data/build_db.py",
+    "old": "(\"spirit\", s_ >= 45)",
+    "new": "(\"spirit\", s_ > 45)",
+    "description": "Heroes with exactly 45% spirit (e.g. Ivy) no longer get the Spirit threat, so the team card stops recommending spirit defense against them."
+  },
+  {
+    "id": "m02",
+    "category": "logic",
+    "file": "src/lib/queries.ts",
+    "old": "GROUP BY t.id ORDER BY n DESC, t.ord",
+    "new": "GROUP BY t.id ORDER BY n, t.ord",
+    "description": "The 'Against this team' card headlines the threat shared by the fewest enemies instead of the most common one."
+  },
+  {
+    "id": "m03",
+    "category": "logic",
+    "file": "src/lib/search.ts",
+    "old": ".sort((a, b) => b.s - a.s || a.order - b.order)",
+    "new": ".sort((a, b) => a.s - b.s || a.order - b.order)",
+    "description": "'For this need' search suggestions list the weakest-scoring items first, so the best item for a need is often cut from the top three."
+  },
+  {
+    "id": "m04",
+    "category": "logic",
+    "file": "src/components/TeamCard.svelte",
+    "old": "team.length < 6 ? [...team, id] : team",
+    "new": "team.length < 5 ? [...team, id] : team",
+    "description": "The enemy picker silently refuses the sixth hero even though the button stays enabled, so a full enemy team can never be entered."
+  },
+  {
+    "id": "m05",
+    "category": "logic",
+    "file": "src/components/Hero.svelte",
+    "old": "c.field === 'loop' ? 'Plan' : 'When it goes wrong'",
+    "new": "c.field === 'counter' ? 'Plan' : 'When it goes wrong'",
+    "description": "On hero pages the game plan is labelled 'When it goes wrong' and the counter advice is labelled 'Plan'."
+  },
+  {
+    "id": "m06",
+    "category": "logic",
+    "file": "data/build_db.py",
+    "old": "int(bool(i.get(\"limited\")))",
+    "new": "int(not i.get(\"limited\"))",
+    "description": "Every ordinary item is marked 'limited' on its page and the genuinely limited items are not."
+  },
+  {
+    "id": "m07",
+    "category": "naming",
+    "file": "src/components/Hero.svelte",
+    "old": "{h.role} · {h.weapon_class} ·",
+    "new": "{h.role} · {h.weaponClass} ·",
+    "description": "The hero subtitle shows 'undefined' instead of the weapon class because the camelCase JSON key was used for the snake_case database column."
+  },
+  {
+    "id": "m08",
+    "category": "naming",
+    "file": "src/lib/queries.ts",
+    "old": "SELECT b.stage, b.label, i.id, i.name, i.category FROM build_stage b",
+    "new": "SELECT b.stage, b.label, i.id, i.name, i.color FROM build_stage b",
+    "description": "Opening any hero page throws an SQL error (no column i.color), so hero pages fail to render."
+  },
+  {
+    "id": "m09",
+    "category": "naming",
+    "file": "src/components/Item.svelte",
+    "old": "<small>{b.label}</small>",
+    "new": "<small>{b.stage}</small>",
+    "description": "On item pages the build-stage name next to each hero is blank because the query does not return a 'stage' field."
+  },
+  {
+    "id": "m10",
+    "category": "naming",
+    "file": "src/App.svelte",
+    "old": "<Hero {q} id={route.id} />",
+    "new": "<Hero {q} heroId={route.id} />",
+    "description": "Every hero page breaks (the Hero component never receives its id) because the prop was renamed at the call site only."
+  },
+  {
+    "id": "m11",
+    "category": "naming",
+    "file": "src/lib/search.ts",
+    "old": "new Set<string>(stop.words)",
+    "new": "new Set<string>(stop.stopwords)",
+    "description": "Stopwords are no longer filtered, so natural-language searches must match filler words like 'for' or 'their' and lose their need suggestions and full-text matches."
+  },
+  {
+    "id": "m12",
+    "category": "ui",
+    "file": "src/components/Hero.svelte",
+    "old": "<span class=\"spirit\" style=\"flex:{h.mix_spirit}\"></span>",
+    "new": "<span class=\"vitality\" style=\"flex:{h.mix_spirit}\"></span>",
+    "description": "The spirit segment of the hero build-mix bar is drawn in the vitality colour, so the bar misrepresents the hero's build."
+  },
+  {
+    "id": "m13",
+    "category": "ui",
+    "file": "src/components/Hero.svelte",
+    "old": "<a href={'#/item/' + i.id}>{i.name}</a>",
+    "new": "<a href={'#/items/' + i.id}>{i.name}</a>",
+    "description": "Clicking an item in a hero's build goes to the home page instead of the item page."
+  },
+  {
+    "id": "m14",
+    "category": "ui",
+    "file": "src/components/Search.svelte",
+    "old": "<div id=\"search-results\" class=\"results\" role=\"listbox\">",
+    "new": "<div id=\"search-results\" class=\"results sr\" role=\"listbox\">",
+    "description": "The search results dropdown is visually hidden (clipped to 1px), so typing a query appears to do nothing."
+  },
+  {
+    "id": "m15",
+    "category": "data",
+    "file": "incumbent:src/data/items.json",
+    "old": "\"id\": \"extra-health\",",
+    "new": "\"id\": \"extra-heatlh\",",
+    "description": "Extra Health's id is typo'd, so the 15 hero builds that reference 'extra-health' break the database build with foreign-key violations."
+  },
+  {
+    "id": "m16",
+    "category": "data",
+    "file": "incumbent:src/data/items.json",
+    "old": "\"name\": \"Celestial Blessing\",\n    \"color\": \"Green\",\n    \"tier\": 5,",
+    "new": "\"name\": \"Celestial Blessing\",\n    \"color\": \"Green\",\n    \"tier\": 6,",
+    "description": "Celestial Blessing gets tier 6, which is outside the 1-5 tier range, so the knowledge database cannot be built."
+  },
+  {
+    "id": "m17",
+    "category": "data",
+    "file": "incumbent:src/data/items.json",
+    "old": "    \"url\": \"https://deadlock.wiki/Metal_Skin\",\n",
+    "new": "",
+    "description": "Metal Skin loses its url field, so the database build fails and its Wiki link cannot be shown."
+  },
+  {
+    "id": "m18",
+    "category": "data",
+    "file": "incumbent:src/data/heroes.json",
+    "old": "\"swift-striker\",\n          \"bullet-lifesteal\",\n          \"burst-fire\"",
+    "new": "\"swift-striker\",\n          \"bullet-lifesteal\",\n          \"swift-striker\"",
+    "description": "Haze's core build lists Swift Striker twice and drops Burst Fire."
+  },
+  {
+    "id": "m19",
+    "category": "data",
+    "file": "incumbent:src/data/items.json",
+    "old": "\"tags\": \"anti heal spirit\",",
+    "new": "\"tags\": \"anti-heal spirit\",",
+    "description": "Healbane no longer matches the 'Anti-heal' purpose and is no longer excluded from self-healing searches, so need searches recommend it wrongly."
+  },
+  {
+    "id": "m20",
+    "category": "data",
+    "file": "incumbent:src/data/items.json",
+    "old": "\"name\": \"Toxic Bullets\",\n    \"color\": \"Orange\",",
+    "new": "\"name\": \"Toxic Bullets\",\n    \"color\": \"Purple\",",
+    "description": "Toxic Bullets is listed as a Spirit item instead of a Weapon item on the home page, item page and hero builds."
+  }
+]
