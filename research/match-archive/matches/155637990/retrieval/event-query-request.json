@@ -1,0 +1,22 @@
+{
+  "match_id": 155637990,
+  "format": "ndjson",
+  "queries": [
+    "select * from herokilledevent",
+    "select * from damageevent",
+    "select * from currencychangedevent",
+    "select * from bullethitevent",
+    "select * from abilityinterruptedevent",
+    "select * from abilitynotifyevent",
+    "select * from abilitieschangedevent",
+    "select * from staminaconsumedevent",
+    "select * from objectivemaskevent",
+    "select * from bosskilledevent",
+    "select * from bossdamagedevent",
+    "select * from midbossspawnedevent",
+    "select * from rejuvstatusevent",
+    "select * from modifierappliedevent",
+    "select * from mappingevent",
+    "select * from teamrewardsevent"
+  ]
+}

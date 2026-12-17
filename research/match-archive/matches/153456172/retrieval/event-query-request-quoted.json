@@ -1,0 +1,22 @@
+{
+  "match_id": 153456172,
+  "format": "ndjson",
+  "queries": [
+    "SELECT * FROM \"HeroKilledEvent\"",
+    "SELECT * FROM \"DamageEvent\"",
+    "SELECT * FROM \"CurrencyChangedEvent\"",
+    "SELECT * FROM \"BulletHitEvent\"",
+    "SELECT * FROM \"AbilityInterruptedEvent\"",
+    "SELECT * FROM \"AbilityNotifyEvent\"",
+    "SELECT * FROM \"AbilitiesChangedEvent\"",
+    "SELECT * FROM \"StaminaConsumedEvent\"",
+    "SELECT * FROM \"ObjectiveMaskEvent\"",
+    "SELECT * FROM \"BossKilledEvent\"",
+    "SELECT * FROM \"BossDamagedEvent\"",
+    "SELECT * FROM \"MidBossSpawnedEvent\"",
+    "SELECT * FROM \"RejuvStatusEvent\"",
+    "SELECT * FROM \"ModifierAppliedEvent\"",
+    "SELECT * FROM \"MapPingEvent\"",
+    "SELECT * FROM \"TeamRewardsEvent\""
+  ]
+}

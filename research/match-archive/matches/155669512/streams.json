@@ -1,0 +1,251 @@
+[
+  {
+    "stream": "ability_changed",
+    "rows": 54,
+    "first_demo_tick": 4543,
+    "last_demo_tick": 13564,
+    "uncompressed_sha256": "2777532c49977bdae145489bdbd3d147a1e9155557e16045f6e54019ae17e686",
+    "parts": [
+      {
+        "path": "matches/155669512/events/ability_changed-0001.ndjson.gz",
+        "rows": 54,
+        "sha256_uncompressed": "2777532c49977bdae145489bdbd3d147a1e9155557e16045f6e54019ae17e686",
+        "compressed_bytes": 668
+      }
+    ]
+  },
+  {
+    "stream": "ability_notify",
+    "rows": 83,
+    "first_demo_tick": 472,
+    "last_demo_tick": 20886,
+    "uncompressed_sha256": "3c432075c90df98bfa592ec9f5e096ce594834a2f8ea2ab062a87c8c9e42a74d",
+    "parts": [
+      {
+        "path": "matches/155669512/events/ability_notify-0001.ndjson.gz",
+        "rows": 83,
+        "sha256_uncompressed": "3c432075c90df98bfa592ec9f5e096ce594834a2f8ea2ab062a87c8c9e42a74d",
+        "compressed_bytes": 830
+      }
+    ]
+  },
+  {
+    "stream": "boss_damaged",
+    "rows": 44,
+    "first_demo_tick": 3475,
+    "last_demo_tick": 20981,
+    "uncompressed_sha256": "c6611bfeff481a9bbe2099aaef6820647bd7843e4b6c3866fe7e4b96b76948a3",
+    "parts": [
+      {
+        "path": "matches/155669512/events/boss_damaged-0001.ndjson.gz",
+        "rows": 44,
+        "sha256_uncompressed": "c6611bfeff481a9bbe2099aaef6820647bd7843e4b6c3866fe7e4b96b76948a3",
+        "compressed_bytes": 332
+      }
+    ]
+  },
+  {
+    "stream": "boss_killed",
+    "rows": 3,
+    "first_demo_tick": 4402,
+    "last_demo_tick": 21124,
+    "uncompressed_sha256": "c0d26b212d40ade065a1a884db61084f09c5c5ecca2a992aad98ed7521f30fd6",
+    "parts": [
+      {
+        "path": "matches/155669512/events/boss_killed-0001.ndjson.gz",
+        "rows": 3,
+        "sha256_uncompressed": "c0d26b212d40ade065a1a884db61084f09c5c5ecca2a992aad98ed7521f30fd6",
+        "compressed_bytes": 330
+      }
+    ]
+  },
+  {
+    "stream": "currency_changed",
+    "rows": 117,
+    "first_demo_tick": 155,
+    "last_demo_tick": 14512,
+    "uncompressed_sha256": "da5bf1a56a3d1122beec8246b4550566dc4be4419240eb44ec89bd658cfb6a71",
+    "parts": [
+      {
+        "path": "matches/155669512/events/currency_changed-0001.ndjson.gz",
+        "rows": 117,
+        "sha256_uncompressed": "da5bf1a56a3d1122beec8246b4550566dc4be4419240eb44ec89bd658cfb6a71",
+        "compressed_bytes": 1082
+      }
+    ]
+  },
+  {
+    "stream": "damage",
+    "rows": 12140,
+    "first_demo_tick": 41,
+    "last_demo_tick": 21385,
+    "uncompressed_sha256": "f8cb93960f500119530c1ba0c007b5af306f22cde15124020c6c3e4dd173d4da",
+    "parts": [
+      {
+        "path": "matches/155669512/events/damage-0001.ndjson.gz",
+        "rows": 4183,
+        "sha256_uncompressed": "42d2a3b63acc87c6c4925645bfc908df9678aadc4a5e73b1ce509e823f2116c0",
+        "compressed_bytes": 261678
+      },
+      {
+        "path": "matches/155669512/events/damage-0002.ndjson.gz",
+        "rows": 4151,
+        "sha256_uncompressed": "000933bff78a3a3b053b81f3294c78a9512efed02e2435d9378e155741f5d292",
+        "compressed_bytes": 280288
+      },
+      {
+        "path": "matches/155669512/events/damage-0003.ndjson.gz",
+        "rows": 3806,
+        "sha256_uncompressed": "c3282894105377d4c4b476bb81c6f0da19f5b68c0dffa1303c27d0a698058542",
+        "compressed_bytes": 237813
+      }
+    ]
+  },
+  {
+    "stream": "game_over",
+    "rows": 1,
+    "first_demo_tick": 21148,
+    "last_demo_tick": 21148,
+    "uncompressed_sha256": "de4d70c3f3eadd5cfcb9da48697dd7968e7aa1ece9ff194c8855a39315f0d72c",
+    "parts": [
+      {
+        "path": "matches/155669512/events/game_over-0001.ndjson.gz",
+        "rows": 1,
+        "sha256_uncompressed": "de4d70c3f3eadd5cfcb9da48697dd7968e7aa1ece9ff194c8855a39315f0d72c",
+        "compressed_bytes": 79
+      }
+    ]
+  },
+  {
+    "stream": "hero_killed",
+    "rows": 30,
+    "first_demo_tick": 934,
+    "last_demo_tick": 21103,
+    "uncompressed_sha256": "09f163734d087e6001f3876bcef9a319dcc495dfbcb86b9567590484a31326b6",
+    "parts": [
+      {
+        "path": "matches/155669512/events/hero_killed-0001.ndjson.gz",
+        "rows": 30,
+        "sha256_uncompressed": "09f163734d087e6001f3876bcef9a319dcc495dfbcb86b9567590484a31326b6",
+        "compressed_bytes": 722
+      }
+    ]
+  },
+  {
+    "stream": "important_ability_used",
+    "rows": 560,
+    "first_demo_tick": 149,
+    "last_demo_tick": 21162,
+    "uncompressed_sha256": "9f42eb07e7c18d45d7458ebb72e779fb9161bb11cdedc6609e0e2ccc52f5dcbe",
+    "parts": [
+      {
+        "path": "matches/155669512/events/important_ability_used-0001.ndjson.gz",
+        "rows": 560,
+        "sha256_uncompressed": "9f42eb07e7c18d45d7458ebb72e779fb9161bb11cdedc6609e0e2ccc52f5dcbe",
+        "compressed_bytes": 3611
+      }
+    ]
+  },
+  {
+    "stream": "item_purchase_notification",
+    "rows": 48,
+    "first_demo_tick": 4543,
+    "last_demo_tick": 13564,
+    "uncompressed_sha256": "69c19bdcdef48648ac161abe63906742dbb54916f11c39d4119535b025dfb23c",
+    "parts": [
+      {
+        "path": "matches/155669512/events/item_purchase_notification-0001.ndjson.gz",
+        "rows": 48,
+        "sha256_uncompressed": "69c19bdcdef48648ac161abe63906742dbb54916f11c39d4119535b025dfb23c",
+        "compressed_bytes": 634
+      }
+    ]
+  },
+  {
+    "stream": "kill_streak",
+    "rows": 39,
+    "first_demo_tick": 934,
+    "last_demo_tick": 20950,
+    "uncompressed_sha256": "0884a7eb99dcfb757d27c9f69c7fb8fb87f8c89bb913455748104cae5a104745",
+    "parts": [
+      {
+        "path": "matches/155669512/events/kill_streak-0001.ndjson.gz",
+        "rows": 39,
+        "sha256_uncompressed": "0884a7eb99dcfb757d27c9f69c7fb8fb87f8c89bb913455748104cae5a104745",
+        "compressed_bytes": 418
+      }
+    ]
+  },
+  {
+    "stream": "map_ping",
+    "rows": 4,
+    "first_demo_tick": 4402,
+    "last_demo_tick": 21148,
+    "uncompressed_sha256": "bbb75521289a3c73a718db20e07ba21dc143fc1a1b67825fea5704a7abedcce2",
+    "parts": [
+      {
+        "path": "matches/155669512/events/map_ping-0001.ndjson.gz",
+        "rows": 4,
+        "sha256_uncompressed": "bbb75521289a3c73a718db20e07ba21dc143fc1a1b67825fea5704a7abedcce2",
+        "compressed_bytes": 226
+      }
+    ]
+  },
+  {
+    "stream": "player_respawned",
+    "rows": 27,
+    "first_demo_tick": 1734,
+    "last_demo_tick": 21675,
+    "uncompressed_sha256": "c26bc3d562580376f07294925b8b3b44f5847545671f8f6ef89e7df0cef68f17",
+    "parts": [
+      {
+        "path": "matches/155669512/events/player_respawned-0001.ndjson.gz",
+        "rows": 27,
+        "sha256_uncompressed": "c26bc3d562580376f07294925b8b3b44f5847545671f8f6ef89e7df0cef68f17",
+        "compressed_bytes": 304
+      }
+    ]
+  },
+  {
+    "stream": "street_brawl_scoring",
+    "rows": 2,
+    "first_demo_tick": 4426,
+    "last_demo_tick": 12944,
+    "uncompressed_sha256": "100de315147238d65d9d8294f7ef5e1d5d62cc7fd5d8b8dbafc8c5e09965d07d",
+    "parts": [
+      {
+        "path": "matches/155669512/events/street_brawl_scoring-0001.ndjson.gz",
+        "rows": 2,
+        "sha256_uncompressed": "100de315147238d65d9d8294f7ef5e1d5d62cc7fd5d8b8dbafc8c5e09965d07d",
+        "compressed_bytes": 146
+      }
+    ]
+  },
+  {
+    "stream": "state",
+    "rows": 350,
+    "first_demo_tick": 63,
+    "last_demo_tick": 22399,
+    "uncompressed_sha256": "1b14a6234002f7ef19ce2b3ff0bcaa380377c072debd1c4a968df7c86b198b33",
+    "parts": [
+      {
+        "path": "matches/155669512/state/state-0001.ndjson.gz",
+        "rows": 166,
+        "sha256_uncompressed": "492e67ba85d74483247394e2584a49c777863f766935202a45237354c36e0ca5",
+        "compressed_bytes": 56068
+      },
+      {
+        "path": "matches/155669512/state/state-0002.ndjson.gz",
+        "rows": 163,
+        "sha256_uncompressed": "93036543391719d31115a9f374b9f1e49570acc601f13a76a6355b641330ad4d",
+        "compressed_bytes": 52075
+      },
+      {
+        "path": "matches/155669512/state/state-0003.ndjson.gz",
+        "rows": 21,
+        "sha256_uncompressed": "097990fad0b112433ffd30f4ba35ffb90e8e386fca6477bd034922e808518f83",
+        "compressed_bytes": 6126
+      }
+    ]
+  }
+]
