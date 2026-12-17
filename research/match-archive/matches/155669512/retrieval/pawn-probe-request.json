@@ -1,0 +1,1 @@
+{"match_id":155669512,"format":"ndjson","query":"SELECT tick, entity_index FROM ccitadelplayerpawn LIMIT 10"}

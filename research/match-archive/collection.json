@@ -1,0 +1,144 @@
+{
+  "collected_on_utc": "2026-12-17",
+  "scope": "three player-provided bot matches; no unrelated account history",
+  "source": "community Deadlock API; original Valve replay HTTP URLs; local Deadem",
+  "reference_source_urls": {
+    "hero-identifiers.json": "https://api.deadlock-api.com/v1/assets/heroes",
+    "item-identifiers.json": "https://api.deadlock-api.com/v1/assets/items",
+    "patch-index.json": "https://api.deadlock-api.com/v2/patches",
+    "client-versions.json": "https://api.deadlock-api.com/v1/assets/client-versions",
+    "openapi.json.gz": "https://api.deadlock-api.com/openapi.json"
+  },
+  "reference_caveat": "ID/cost reference and patch index are retrieval-date snapshots, not proven match-build definitions; only factual identifier fields retained. Full end-user artwork/text not copied.",
+  "matches": [
+    {
+      "match_id": 153456172,
+      "index": "matches/153456172/index.json",
+      "streams": "matches/153456172/streams.json",
+      "raw_artifacts": [
+        {
+          "path": "matches/153456172/metadata.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/153456172/metadata",
+          "original_bytes": 2137877,
+          "original_sha256": "a851601134e137682c11c97cddd83431870bc1c2df37c0b9d2c5cd224526774d"
+        },
+        {
+          "path": "matches/153456172/schema.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/demo/schema?match_id=153456172",
+          "original_bytes": 5339062,
+          "original_sha256": "10f5685b125fbbaf1e862af5759a6f7f758905cc317f358edc3c54aa996f25ca"
+        },
+        {
+          "path": "matches/153456172/metadata-original.zst",
+          "source_url": "https://api.deadlock-api.com/v1/matches/153456172/metadata/raw",
+          "original_bytes": 343411,
+          "original_sha256": "9f77dc6f3ef413b4240b0112499ec52afcf0d34cc23bb6f64ebced3d07f9abbd"
+        },
+        {
+          "path": "matches/153456172/salts.json",
+          "source_url": "https://api.deadlock-api.com/v1/matches/153456172/salts",
+          "original_bytes": 246,
+          "original_sha256": "7ca772e62bde23fd5fc47decf91b820fabbb4586b7fb9e17f87c34de4f749922"
+        }
+      ],
+      "source_replay": {
+        "source_url": "http://replay121.valve.net/1422450/153456172_459700047.dem.bz2",
+        "backup_filename": "deadlock-153456172.dem.zst",
+        "compression": "zstd (original URL uses .bz2 suffix)",
+        "size_bytes": 247773690,
+        "sha256": "7c4e65669c9ab5d33a700f0f44908bdc16a1503c51ada84b4688d6b44fed83d7",
+        "storage": "private ChatGPT Library; not Git history",
+        "download_http_status": 200,
+        "zstd_integrity": "passed"
+      },
+      "event_rows": 173416,
+      "state_snapshots": 2303
+    },
+    {
+      "match_id": 155637990,
+      "index": "matches/155637990/index.json",
+      "streams": "matches/155637990/streams.json",
+      "raw_artifacts": [
+        {
+          "path": "matches/155637990/metadata.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155637990/metadata",
+          "original_bytes": 1159275,
+          "original_sha256": "27df3a13bc3e630974b78acf81ecc68d843c0fc791669c800b665b7ad93495e2"
+        },
+        {
+          "path": "matches/155637990/schema.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/demo/schema?match_id=155637990",
+          "original_bytes": 5339063,
+          "original_sha256": "aff913b2e4ba4b5d741765006b281f6667c4327747fc3ec93af2b766f9aff5f9"
+        },
+        {
+          "path": "matches/155637990/metadata-original.zst",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155637990/metadata/raw",
+          "original_bytes": 177058,
+          "original_sha256": "1f1313c45e2f7eb8eb1a04fcd7f7aa07e587786cf4b773406d8f1ed2338b0726"
+        },
+        {
+          "path": "matches/155637990/salts.json",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155637990/salts",
+          "original_bytes": 248,
+          "original_sha256": "92f5a97953343b06abcdddcf41270346542f617c54173de5eacd7accfec5b613"
+        }
+      ],
+      "source_replay": {
+        "source_url": "http://replay410.valve.net/1422450/155637990_1104187239.dem.bz2",
+        "backup_filename": "deadlock-155637990.dem.zst",
+        "compression": "zstd (original URL uses .bz2 suffix)",
+        "size_bytes": 107593318,
+        "sha256": "0cc0c88919ed50093857792f5e616a13916177fb4329cc92fc2dbff66d3e2c0c",
+        "storage": "private ChatGPT Library; not Git history",
+        "download_http_status": 200,
+        "zstd_integrity": "passed"
+      },
+      "event_rows": 73087,
+      "state_snapshots": 1101
+    },
+    {
+      "match_id": 155669512,
+      "index": "matches/155669512/index.json",
+      "streams": "matches/155669512/streams.json",
+      "raw_artifacts": [
+        {
+          "path": "matches/155669512/metadata.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155669512/metadata",
+          "original_bytes": 325081,
+          "original_sha256": "e38424ca6d8b1fe4d500186b715ec5da708631d193e9e13d0cee500a4ef67d12"
+        },
+        {
+          "path": "matches/155669512/schema.json.gz",
+          "source_url": "https://api.deadlock-api.com/v1/matches/demo/schema?match_id=155669512",
+          "original_bytes": 5339062,
+          "original_sha256": "5d447b777bd78220100d6c179d2852fd0efb2bbf7ba7ac0d1734712fff90af35"
+        },
+        {
+          "path": "matches/155669512/metadata-original.zst",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155669512/metadata/raw",
+          "original_bytes": 44928,
+          "original_sha256": "fa4a204805d2e636c2aec3bf280ca86d6d4d15f7b1419d17f2123532274b63f0"
+        },
+        {
+          "path": "matches/155669512/salts.json",
+          "source_url": "https://api.deadlock-api.com/v1/matches/155669512/salts",
+          "original_bytes": 246,
+          "original_sha256": "0048d25691ef52bf01e0633267308e1e76f9ff7312c1dc737b40e03aad638763"
+        }
+      ],
+      "source_replay": {
+        "source_url": "http://replay392.valve.net/1422450/155669512_463941909.dem.bz2",
+        "backup_filename": "deadlock-155669512.dem.zst",
+        "compression": "zstd (original URL uses .bz2 suffix)",
+        "size_bytes": 20506070,
+        "sha256": "eeaef4066a283a95750dc1fc00b659165542dc982edc5bc9327b9568282fd8c6",
+        "storage": "private ChatGPT Library; not Git history",
+        "download_http_status": 200,
+        "zstd_integrity": "passed"
+      },
+      "event_rows": 13152,
+      "state_snapshots": 350
+    }
+  ]
+}

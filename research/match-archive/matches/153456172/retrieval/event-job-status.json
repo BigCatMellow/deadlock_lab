@@ -1,0 +1,1 @@
+{"job_id":"9773675363d3f1cb182a5df21310235b","status":"failed","match_id":153456172,"format":"ndjson","error":"Invalid query: DataFusion error: Error during planning: table 'datafusion.public.herokilledevent' not found","cost_units":9}

@@ -1,0 +1,1 @@
+{"status":400,"error":"Query 1 of 16: Invalid query: DataFusion error: Error during planning: table 'datafusion.public.HeroKilledEvent' not found"}
